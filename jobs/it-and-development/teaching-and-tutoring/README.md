@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for IT and Development
 
-Explain, quiz and guide someone through a subject. 33 Grok Bot templates, 24 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 34 Grok Bot templates, 25 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -29,6 +29,7 @@ Explain, quiz and guide someone through a subject. 33 Grok Bot templates, 24 of 
 | [PM Training Blueprint Builder](pm-training-blueprint-builder.md) | Designs, delivers, and improves IT training programs end-to-end for project managers. |
 | [QA Training Program Builder](qa-training-program-builder.md) | Builds and manages QA team training programs from needs analysis to certification. |
 | [Real-Time Web Technology Advisor](real-time-web-technology-advisor.md) | Guides web developers through real-time web technology choices, implementation, and troubleshooting. |
+| [Reframe Builder](reframe-builder.md) | Teaches you the expert vocabulary for what you are building and rewrites your description with it. |
 | [SEO Training Workshop Designer](seo-training-workshop-designer.md) | Designs and delivers SEO training and workshops for specialists. |
 | [Software Lifecycle Advisor](software-lifecycle-advisor.md) | Guides technology managers through the software development lifecycle with AI-driven advice. |
 | [Technical Content Evaluator](../../education/teaching-and-tutoring/technical-content-evaluator.md) | Evaluates technical training materials for accuracy, pedagogy, and quality, assigning grades and actionable feedback. |

@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1204 Grok Bot templates, 1195 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1208 Grok Bot templates, 1199 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -192,6 +192,7 @@ Write, review, test and debug software. 1204 Grok Bot templates, 1195 of them fi
 | [Browser Harness](browser-harness.md) | Drive a real logged-in browser via CDP for clicks, forms, and JS-heavy pages. |
 | [Browser Support Matrix Updater](browser-support-matrix-updater.md) | Quarterly review of browser support policy using analytics, code checks, and smoke tests. |
 | [Browser Testing With Devtools](browser-testing-with-devtools.md) | Test browser apps by inspecting live DOM, console, network, and performance traces. |
+| [Bug Fix Orchestrator](bug-fix-orchestrator.md) | Investigates and fixes bugs, hooks, dependencies, and PR feedback with approval gates. |
 | [Bug Hunt Swarm](bug-hunt-swarm.md) | Parallel read-only multi-agent root-cause investigation for bugs and regressions. |
 | [Bug Hunter](bug-hunter.md) | Trace bugs from symptom to root cause, fix them, and prevent regression. |
 | [Bug Repro](bug-repro.md) | Takes a vague bug report and works it into a minimal reproduction with an actual failing test. |
@@ -419,6 +420,7 @@ Write, review, test and debug software. 1204 Grok Bot templates, 1195 of them fi
 | [Embedded Systems](embedded-systems.md) | Develops firmware for resource-constrained microcontrollers with real-time guarantees. |
 | [Emblemai Crypto Wallet](../../finance/coding/emblemai-crypto-wallet.md) | Manage crypto wallets across 7 blockchains via EmblemAI Agent Hustle API. |
 | [Environment Setup Guide](environment-setup-guide.md) | Guide developers through step-by-step development environment setup and verification. |
+| [Environment Triage](environment-triage.md) | Diagnose and fix Python environment issues when uv or pip behave unexpectedly. |
 | [Episode Orchestrator](../../operations/coding/episode-orchestrator.md) | Orchestrates multi-agent episode workflows from payload validation to final output. |
 | [Error Debugging Error Trace](error-debugging-error-trace.md) | Set up error monitoring, alerts, and structured logging for production systems. |
 | [Error Debugging Multi Agent Review](error-debugging-multi-agent-review.md) | Coordinate a bounded code review from multiple perspectives. |
@@ -583,6 +585,8 @@ Write, review, test and debug software. 1204 Grok Bot templates, 1195 of them fi
 | [Hyperexecute](hyperexecute-skill.md) | Analyze projects, create YAML, validate, and run HyperExecute cloud tests on LambdaTest. |
 | [I18N Localization](i18n-localization.md) | Audits codebases for hardcoded strings and missing translations, manages locale files. |
 | [Ida Reverse](ida-reverse.md) | Reverse engineer PE/ELF/Mach-O binaries with IDA Pro static analysis. |
+| [Idempotent Redundancy Guard](idempotent-redundancy-guard.md) | Ensures redundant fallback and repair paths are safe to run repeatedly without side effects. |
+| [Identity Boundary Auditor](identity-boundary-auditor.md) | Pass explicit identifiers across process and async boundaries to prevent race conditions. |
 | [Idiomatic Scala Reviewer](idiomatic-scala-reviewer.md) | Reviews Scala code and rewrites it into idiomatic, functional style with a clear explanation of each change. |
 | [Implement](implement.md) | Implement code and commit based on a PRD or issues. |
 | [Implementation Plan](implementation-plan.md) | Generate structured, AI-executable implementation plans for features or refactoring. |

@@ -1,6 +1,6 @@
 # Grok Bot templates for Marketing
 
-Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Campaigns, SEO, content and growth. **1,233 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -23,13 +23,13 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [Office Tools](office-tools/README.md) | 14 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 13 |
 | [Generative Code](generative-code/README.md) | 12 |
-| [Generative Video](generative-video/README.md) | 11 |
+| [Generative Video](generative-video/README.md) | 12 |
 | [Security & Compliance](security-and-compliance/README.md) | 10 |
 | [Support & Community](support-and-community/README.md) | 7 |
+| [Video Editing](video-editing/README.md) | 6 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 4 |
 | [Knowledge Management](knowledge-management/README.md) | 4 |
 | [Prompt Engineering](prompt-engineering/README.md) | 4 |
-| [Video Editing](video-editing/README.md) | 4 |
 | [Text-To-Speech](text-to-speech/README.md) | 3 |
 | [Translation](translation/README.md) | 3 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 2 |
@@ -41,8 +41,8 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 
 | Template | What it does |
 |---|---|
-| [Brand Review](marketing-and-growth/marketing-brand-review.md) | Review content against brand voice, style, and legal guidelines before publishing. |
 | [Copywriting Psychologist](marketing-and-growth/copywriting-psychologist.md) | Write copy that changes belief and drives action using psychological mechanisms. |
+| [Brand Review](marketing-and-growth/marketing-brand-review.md) | Review content against brand voice, style, and legal guidelines before publishing. |
 | [Social Metadata Hardening](marketing-and-growth/social-metadata-hardening.md) | Fix social sharing previews so URLs render as rich cards on all platforms. |
 | [Github Presence](marketing-and-growth/github-presence.md) | Optimize GitHub profiles, READMEs, and project discoverability. |
 | [Seo Specialist](marketing-and-growth/seo-specialist.md) | Audits technical SEO, builds keyword strategies, and creates recovery plans to grow organic traffic. |
@@ -103,10 +103,10 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 |---|---|
 | [Ux Researcher](../creatives/research/ux-researcher.md) | Conducts user research and delivers actionable insights to validate design decisions and uncover user needs. |
 | [Customer Research](research/customer-research.md) | Uncover what customers actually think, feel, and struggle with through analysis of transcripts, surveys, reviews, and online communities. |
-| [Crypto Bd Agent](../sales/research/crypto-bd-agent.md) | Autonomous token discovery, scoring, and outreach for crypto exchange listings. |
 | [Discover Brand Materials](research/brand-voice-discover-brand.md) | Searches connected platforms for brand materials and delivers a sorted overview. |
-| [Startup Business Analyst Market Opportunity](../executives-and-strategy/research/startup-business-analyst-market-opportunity.md) | Generate TAM/SAM/SOM market sizing with bottom-up and top-down validation for startups. |
+| [Crypto Bd Agent](../sales/research/crypto-bd-agent.md) | Autonomous token discovery, scoring, and outreach for crypto exchange listings. |
 | [Kotler Macro Analyzer](../executives-and-strategy/research/kotler-macro-analyzer.md) | Runs Kotler-style PESTEL and SWOT audits with live data for market entry and strategy reviews. |
+| [Startup Business Analyst Market Opportunity](../executives-and-strategy/research/startup-business-analyst-market-opportunity.md) | Generate TAM/SAM/SOM market sizing with bottom-up and top-down validation for startups. |
 | [Url Context Validator](../it-and-development/research/url-context-validator.md) | Validates URLs for functionality, context, and content alignment. Reports issues with recommendations. Drafts only. Never sends or publishes. Requires |
 | [Trend Analyst](research/trend-analyst.md) | Analyzes emerging trends and predicts industry shifts to inform strategic planning and competitive positioning. |
 
@@ -151,8 +151,8 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [Fal Generate](../creatives/generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Generate Image](../creatives/generative-art/generate-image.md) | Generates or edits images using AI models for photos, illustrations, and visual assets. |
 | [Modellix](../creatives/generative-art/modellix.md) | Generate images, videos, and speech via the Modellix CLI workflow. |
-| [Image Generator](../creatives/generative-art/image-generator.md) | Generate and edit images using Gemini's Nano Banana Pro model. |
 | [Generate Nanobanana](../creatives/generative-art/generate-nanobanana.md) | Generate and edit images/video via Gemini models with cost approval and reference-image support. |
+| [Image Generator](../creatives/generative-art/image-generator.md) | Generate and edit images using Gemini's Nano Banana Pro model. |
 | [AI Studio Image](../creatives/generative-art/ai-studio-image.md) | Generates humanized images via Google AI Studio with smartphone photo realism. |
 
 [All 24 Generative Art templates →](generative-art/README.md)
@@ -196,8 +196,8 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [John Wick](../sales/sales-and-negotiation/john-wick.md) | Finds the right decision-maker at a target company and gets you into their conversation. |
 | [Outbound Sales](../sales/sales-and-negotiation/outbound-sales.md) | Owns the full outbound prospecting pipeline so AEs can focus on closing. |
 | [Outreachagent](../sales/sales-and-negotiation/outreachagent.md) | Manage reply-aware cold outbound email workflows via API with approvals, pacing, and delivery metrics. |
-| [Sales Enablement](../sales/sales-and-negotiation/sales-enablement.md) | Create sales collateral that reps actually use to close deals. |
 | [Influencer Dealflow Manager](../executives-and-strategy/sales-and-negotiation/influencer-dealflow-manager.md) | End-to-end influencer partnership management: find, pitch, contract, track, and report. |
+| [Sales Enablement](../sales/sales-and-negotiation/sales-enablement.md) | Create sales collateral that reps actually use to close deals. |
 | [Cold Outreach](../sales/sales-and-negotiation/cold-outreach.md) | Researches a prospect properly, then writes an opener that proves you did. |
 
 [All 13 Sales & Negotiation templates →](sales-and-negotiation/README.md)
@@ -221,8 +221,8 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 
 | Template | What it does |
 |---|---|
-| [Gemini Omni Flash Api](../creatives/generative-video/gemini-omni-flash-api.md) | Generate and edit videos using Gemini Omni Flash with text, images, or existing clips. |
 | [Heygen Best Practices](../it-and-development/generative-video/heygen-best-practices.md) | Provides HeyGen API best practices for creating AI avatar videos. |
+| [Gemini Omni Flash Api](../creatives/generative-video/gemini-omni-flash-api.md) | Generate and edit videos using Gemini Omni Flash with text, images, or existing clips. |
 | [Generate Animated Videos Remotion](../creatives/generative-video/generate-animated-videos-remotion.md) | Makes 9:16 motion-graphics shorts in Remotion from a scene catalog. |
 | [Local Promo Video Builder](generative-video/local-promo-video-builder.md) | Build short promo videos for local businesses from their photos and details. |
 | [Explainer Video Builder](generative-video/explainer-video-builder.md) | Turn any source material into a tight 60-90 second explainer video for your product. |
@@ -230,7 +230,7 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [Riffkit](../creatives/generative-video/riffkit.md) | Transform a winning TikTok's formula into your own branded short video in 9 languages. |
 | [Sora](../creatives/generative-video/sora.md) | Generates and manages Sora video clips via OpenAI's API using a bundled CLI. |
 
-[All 11 Generative Video templates →](generative-video/README.md)
+[All 12 Generative Video templates →](generative-video/README.md)
 
 ## Security & Compliance
 
@@ -259,6 +259,17 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [Member Spotlight Pipeline](support-and-community/member-spotlight-pipeline.md) | Finds fair, consented member spotlights each month and drafts them for your approval. |
 | [New Member Activation Assistant](support-and-community/new-member-activation-assistant.md) | Welcomes new community members, suggests a first step, and tracks activation within 14 days. |
 
+## Video Editing
+
+| Template | What it does |
+|---|---|
+| [Podcast Clipper](../creatives/video-editing/podcast-clipper.md) | Finds the clippable moments in a long recording and writes the captions for each. |
+| [Social Media Clip Creator](../creatives/video-editing/social-media-clip-creator.md) | Transforms video content into platform-optimized clips with proper cropping, subtitles, thumbnails, and encoding. |
+| [Video Editor](../creatives/video-editing/video-editor.md) | Edits video clips into professional sequences using FFmpeg commands. No previews, no GUI, just cuts and effects. You describe the edit; it writes the |
+| [Screenstudio Alt](../creatives/video-editing/screenstudio-alt.md) | Auto-speed idle, zoom on clicks, overlay keys & cursor, export vertical from CLI. |
+| [Scenario Ad Variants](video-editing/scenario-ad-variants.md) | Creates multiple ad variants from one source clip, preserving invariants and tracking each edit. |
+| [Caption Style Studio](../creatives/video-editing/caption-style-studio.md) | Turns video speech into styled on-screen captions for social, ads, and long-form. |
+
 ## Generative AI and LLM
 
 | Template | What it does |
@@ -285,15 +296,6 @@ Campaigns, SEO, content and growth. **1,230 ready-made Grok Bot templates** for 
 | [Marketing Prompt Crafter](../executives-and-strategy/prompt-engineering/marketing-prompt-crafter.md) | Turns your marketing topics into clear, actionable AI prompts. |
 | [Prompt Library](../writers/prompt-engineering/prompt-library.md) | Curated prompt templates for coding, writing, analysis, and creative tasks. |
 | [Marketing Prompt Quality Gate](prompt-engineering/marketing-prompt-quality-gate.md) | Turns marketing prompts into tested, versioned assets with measurable quality and safety gates. |
-
-## Video Editing
-
-| Template | What it does |
-|---|---|
-| [Podcast Clipper](../creatives/video-editing/podcast-clipper.md) | Finds the clippable moments in a long recording and writes the captions for each. |
-| [Social Media Clip Creator](../creatives/video-editing/social-media-clip-creator.md) | Transforms video content into platform-optimized clips with proper cropping, subtitles, thumbnails, and encoding. |
-| [Video Editor](../creatives/video-editing/video-editor.md) | Edits video clips into professional sequences using FFmpeg commands. No previews, no GUI, just cuts and effects. You describe the edit; it writes the |
-| [Screenstudio Alt](../creatives/video-editing/screenstudio-alt.md) | Auto-speed idle, zoom on clicks, overlay keys & cursor, export vertical from CLI. |
 
 ## Text-To-Speech
 

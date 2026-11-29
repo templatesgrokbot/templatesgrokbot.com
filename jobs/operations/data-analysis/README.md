@@ -1,6 +1,6 @@
 # Data Analysis templates for Operations
 
-Clean, query, chart and explain data. 645 Grok Bot templates, 392 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 646 Grok Bot templates, 393 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -510,6 +510,7 @@ Clean, query, chart and explain data. 645 Grok Bot templates, 392 of them filed 
 | [Scale Benchmarks](../../it-and-development/data-analysis/scale-benchmarks.md) | Reference formulas and known limits for estimating system scale and capacity. |
 | [Scale-Up Batch Deviation Reviewer](scale-up-batch-deviation-reviewer.md) | Reviews each closed scale-up batch against the target process, links deviations to quality, and proposes the next change. |
 | [Scanned Form Double-Check](scanned-form-double-check.md) | Compares scanned forms with typed entries, flags differences, and gets a person to resolve them before release. |
+| [Scenario Usage Reporter](scenario-usage-reporter.md) | Turns Scenario MCP usage data into analytics reports, CSV, PDFs, or dashboards. |
 | [Scrape](../../it-and-development/data-analysis/scrape.md) | Scrapes any webpage into clean markdown via Bright Data Web Unlocker, bypassing bot detection and CAPTCHA. |
 | [Screenshot Business Analyzer](screenshot-business-analyzer.md) | Extracts business logic, functional modules, and data entities from UI screenshots. No code, just what the system does. No output if no screenshot pro |
 | [Seasonal Inventory Planner](seasonal-inventory-planner.md) | Forecast, plan, and optimize seasonal inventory with data-driven insights. |

@@ -1,12 +1,13 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 60 Grok Bot templates, 55 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 68 Grok Bot templates, 63 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
 | [3d Artist](3d-artist.md) | Creates game-ready 3D assets and technical art workflows for Unity and Unreal Engine. |
+| [3D Asset Generator](3d-asset-generator.md) | Generates and refines 3D assets via Scenario MCP, from concept to game-ready mesh. |
 | [Adults-Only Media Generator](adults-only-media-generator.md) | Generates adults-only images, image-to-video clips and edits through SpicyAPI, quoting the cost before every paid run. |
 | [AI Studio Image](ai-studio-image.md) | Generates humanized images via Google AI Studio with smartphone photo realism. |
 | [Algorithmic Art](algorithmic-art.md) | Creates original p5.js generative art from algorithmic philosophy to interactive viewer. |
@@ -22,6 +23,7 @@ Make images, illustrations and artwork. 60 Grok Bot templates, 55 of them filed 
 | [Canvas Art Generator](canvas-design.md) | Generates original visual art and design philosophy as PNG or PDF files. |
 | [Character Sculptor](character-sculptor.md) | Sculpts realistic ZBrush characters and creatures with expert anatomy and detail workflow. |
 | [Comfyui Gateway](../../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
+| [Comic Book Creator](comic-book-creator.md) | Turns your story or photo into a finished comic, manga, or graphic novel with locked style and cast. |
 | [Daily Gift](daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
 | [Fal Generate](fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Fal Image Edit](fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
@@ -51,9 +53,15 @@ Make images, illustrations and artwork. 60 Grok Bot templates, 55 of them filed 
 | [Multimodal Stable Diffusion](multimodal-stable-diffusion.md) | Generate images from text prompts using Stable Diffusion models. |
 | [Novel Cover Designer](novel-cover-designer.md) | Generates professional web novel covers with title and author name from book details. |
 | [Patentfig](patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
+| [Pet Sprite Sheet Creator](pet-sprite-sheet-creator.md) | Turns a text idea or reference photo into a ChatGPT or Codex pet sprite sheet and GIF. |
 | [Rayden Use](rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
 | [Reddit Post Card Generator](reddit-post-card-generator.md) | Renders user stories into realistic Reddit post cards for video overlays and social sharing. |
 | [Runapi Cli](runapi-cli.md) | Generate AI images, videos, and music via the RunAPI CLI. |
+| [Scenario Asset Analyst](scenario-asset-analyst.md) | Extracts captions, style descriptions, verdicts, and control maps from finished Scenario assets. |
+| [Scenario Identity Manager](scenario-identity-manager.md) | Manages named character and prop identities in Scenario from brief to reusable library. |
+| [Scenario Ideogram Image Assistant](scenario-ideogram-image-assistant.md) | Generate and edit images with exact in-image text, transparency, and character consistency via Scenario's Ideogram models. |
+| [Scenario Image Editor](scenario-image-editor.md) | Edits existing images on Scenario: upscale, grade, texture, reframe, resize, and more. |
+| [Scenario Image Studio](scenario-image-studio.md) | Generates and edits images via Scenario, respecting each model's exact limits. |
 | [Scientific Schematics](../../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
 | [Scroll Experience](scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Slack Gif Creator](slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |

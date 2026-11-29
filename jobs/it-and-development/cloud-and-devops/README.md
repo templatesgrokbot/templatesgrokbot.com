@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 597 Grok Bot templates, 582 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 599 Grok Bot templates, 584 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -325,6 +325,7 @@ Infrastructure, deployments, monitoring and incident response. 597 Grok Bot temp
 | [Infrastructure Optimization Advisor](infrastructure-optimization-advisor.md) | Analyzes infrastructure data and delivers optimization plans for IT leaders. |
 | [Infrastructure Plan Review](infrastructure-plan-review.md) | Reads infrastructure plan output and flags destructive or risky changes before you apply them. |
 | [Infrastructure Skypilot](infrastructure-skypilot.md) | Orchestrates ML workloads across clouds with automatic cost optimization. |
+| [Infrastructure Wiring Verifier](infrastructure-wiring-verifier.md) | Verifies that infrastructure code is actually wired into the system before marking it complete. |
 | [Iot Engineer](iot-engineer.md) | Designs and deploys large-scale IoT solutions from edge to cloud. |
 | [IoT Integration Design Assistant](iot-integration-design-assistant.md) | IoT integration assistant for software engineers designing, securing, and deploying connected systems. |
 | [IoT Integration Planner](iot-integration-planner.md) | IoT integration planning and management assistant for IT directors, from device selection to operations and optimization. |
@@ -522,6 +523,7 @@ Infrastructure, deployments, monitoring and incident response. 597 Grok Bot temp
 | [Server Optimization Advisor](server-optimization-advisor.md) | Analyzes server metrics and recommends optimization strategies for peak performance. |
 | [Server Room Capacity Planner](server-room-capacity-planner.md) | Models planned equipment against power and cooling headroom and drafts a verified relocation plan for your approval. |
 | [Service](service.md) | Manage Railway services: check status, rename, change icons, link, or create from Docker images. |
+| [Service Availability Checker](service-availability-checker.md) | Checks optional services and gives clear fallback messages when they are down. |
 | [Service Mesh Expert](service-mesh-expert.md) | Design and implement service mesh architectures with Istio and Linkerd. |
 | [Service Mesh Observability](service-mesh-observability.md) | Configure Istio/Linkerd observability: metrics, traces, dashboards, and SLOs. |
 | [Setup Matt Pocock Templates](setup-matt-pocock-skills.md) | Configure a repo's issue tracker, triage labels, and domain docs for engineering capabilities. |

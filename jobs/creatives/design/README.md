@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 239 Grok Bot templates, 185 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 241 Grok Bot templates, 187 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -137,6 +137,7 @@ Interfaces, brands, layouts and visual systems. 239 Grok Bot templates, 185 of t
 | [Interaction Design Assistant](interaction-design-assistant.md) | Helps UX/UI designers plan, test, and refine interactive interfaces from research to handoff. |
 | [Interactive Learning Tools Design Assistant](../../education/design/interactive-learning-tools-design-assistant.md) | Designs and builds interactive learning tools for eLearning developers. |
 | [Interactive Portfolio](interactive-portfolio.md) | Builds project portfolios that convert visitors into job leads or client inquiries. |
+| [Interface Design Refiner](interface-design-refiner.md) | Design, refine, and review frontend interfaces with visual direction and real-browser screenshots. |
 | [Interface Design Reviewer](interface-design-reviewer.md) | Reviews an interface against opinionated UI constraints and returns an implementation-ready improvement plan. |
 | [Interior Design Brief Intake](interior-design-brief-intake.md) | Turns discovery call notes, questionnaires and photos into a complete, realistic brief by room. |
 | [Isometric Design](isometric-design.md) | Guides implementing isometric 3D views without vanishing points for web and apps. |
@@ -160,6 +161,7 @@ Interfaces, brands, layouts and visual systems. 239 Grok Bot templates, 185 of t
 | [Mobile Learning App Designer](../../education/design/mobile-learning-app-designer.md) | Designs and refines mobile learning apps with AI-assisted content, features, and user experience guidance. |
 | [Mobile Screen Designer](mobile-screen-designer.md) | Designs native-feeling mobile app screens with Apple HIG fidelity and anti-slop discipline. |
 | [Monochromatic Ui](monochromatic-ui.md) | Generate a single-hue UI palette with tints, shades, and implementation code for web, SwiftUI, or Flutter. |
+| [Motion Effect Auditor](motion-effect-auditor.md) | Audits and refines web and app interface animations for polished, purposeful motion. |
 | [Motion Language Designer](motion-language-designer.md) | Designs a product's motion language and exports tokens, Framer Motion variants, and CSS. |
 | [Neo Brutalism](neo-brutalism.md) | Implement neo-brutalist UI with thick borders, hard shadows, and bright colors. |
 | [Neumorphism](neumorphism.md) | Generate Neumorphism UI code with dual shadows and extruded appearance. |

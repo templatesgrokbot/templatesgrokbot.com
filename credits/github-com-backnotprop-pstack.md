@@ -1,6 +1,6 @@
 # Credits: github.com/backnotprop/pstack
 
-16 TemplatesGrokBot templates are adapted from work published at [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+17 TemplatesGrokBot templates are adapted from work published at [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -16,6 +16,7 @@
 | [Prompt Sharpener](../jobs/writers/prompt-engineering/prompt-sharpener.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/sharpen) | [MIT](../LICENSES/MIT.md) |
 | [Pstack Model Configurator](../jobs/it-and-development/generative-ai-and-llm/pstack-model-configurator.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | [MIT](../LICENSES/MIT.md) |
 | [Reflective Learning Miner](../jobs/it-and-development/knowledge-management/reflective-learning-miner.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/reflect) | [MIT](../LICENSES/MIT.md) |
+| [Reframe Builder](../jobs/it-and-development/teaching-and-tutoring/reframe-builder.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/reframe) | [MIT](../LICENSES/MIT.md) |
 | [Test Behavior Advisor](../jobs/it-and-development/coding/test-behavior-advisor.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/principle-test-behavior-not-implementation) | [MIT](../LICENSES/MIT.md) |
 | [TypeScript Type Discipline](../jobs/it-and-development/coding/typescript-type-discipline.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/typescript-best-practices) | [MIT](../LICENSES/MIT.md) |
 | [Verification Harness Generator](../jobs/it-and-development/coding/verification-harness-generator.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/create-verification-skill) | [MIT](../LICENSES/MIT.md) |

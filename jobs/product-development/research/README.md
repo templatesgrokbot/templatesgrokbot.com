@@ -1,6 +1,6 @@
 # Research templates for Product Development
 
-Find sources, compare evidence and summarise what is known. 83 Grok Bot templates, 39 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 84 Grok Bot templates, 40 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -26,6 +26,7 @@ Find sources, compare evidence and summarise what is known. 83 Grok Bot template
 | [Customer Research](../../marketing/research/customer-research.md) | Uncover what customers actually think, feel, and struggle with through analysis of transcripts, surveys, reviews, and online communities. |
 | [Deep Research Notebooklm](../../science-and-research/research/deep-research-notebooklm.md) | Runs structured multi-source research via NotebookLM and delivers formatted briefs with optional studio artifacts. |
 | [Design Research Participant Pool](design-research-participant-pool.md) | Books qualified, consenting participants from your existing pool before you recruit externally. |
+| [Discovery Interviewer](discovery-interviewer.md) | Turns vague ideas into detailed, implementable specs through deep interviews. |
 | [Entropy Box](../../it-and-development/research/entropy-box.md) | Compiles embodied-AI knowledge into grounded, source-linked implementation paths. |
 | [Equipment Selection Guide](equipment-selection-guide.md) | Guides process engineers through equipment selection with research, analysis, and compliance checks. |
 | [Feature Assumption Stress-Tester](feature-assumption-stress-tester.md) | Surfaces and ranks the risky assumptions behind a feature idea in an existing product. |

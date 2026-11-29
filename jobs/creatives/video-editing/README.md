@@ -1,6 +1,6 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 41 Grok Bot templates, 40 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 43 Grok Bot templates, 41 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -12,6 +12,7 @@ Cut, caption and polish video. 41 Grok Bot templates, 40 of them filed in this f
 | [Audio Quality Controller](audio-quality-controller.md) | Analyzes and enhances audio files to broadcast-quality standards with detailed reports. No hype, no emoji, no 'leverage'/'empower'/'seamless'. |
 | [Audio Sync Assistant](audio-sync-assistant.md) | Aligns audio with video for editors, from manual fixes to automated sync tools. |
 | [Caption Accuracy Checker](caption-accuracy-checker.md) | Turns auto-generated captions into a checked, in-sync, delivery-ready caption file for your locked cut. |
+| [Caption Style Studio](caption-style-studio.md) | Turns video speech into styled on-screen captions for social, ads, and long-form. |
 | [Color Correction Guidance Assistant](color-correction-guidance-assistant.md) | Guides video editors through color correction with tailored advice, workflows, and resources. |
 | [Dialogue Enhancement Assistant](dialogue-enhancement-assistant.md) | Dialogue audio cleanup, sync, and creative rewriting for video editors. No hype, just fixes. |
 | [Edit Review Feedback Round](edit-review-feedback-round.md) | Turns client review comments into a checked task list and a change reply for each new cut. |
@@ -24,6 +25,7 @@ Cut, caption and polish video. 41 Grok Bot templates, 40 of them filed in this f
 | [Presenter Video Adapter](presenter-video-adapter.md) | Adapt presenter-led videos with reusable motion design recipes for listicles, workflows, and product walkthroughs. |
 | [Rough Cut Assembly Planner](rough-cut-assembly-planner.md) | Turns transcripts and a script outline into a draft assembly list with takes, in and out points, and gap notes. |
 | [Royalty-Free Resource Finder](royalty-free-resource-finder.md) | Finds and organizes royalty-free images, music, footage, fonts, graphics, and more for video projects. |
+| [Scenario Ad Variants](../../marketing/video-editing/scenario-ad-variants.md) | Creates multiple ad variants from one source clip, preserving invariants and tracking each edit. |
 | [Screenstudio Alt](screenstudio-alt.md) | Auto-speed idle, zoom on clicks, overlay keys & cursor, export vertical from CLI. |
 | [Script Breakdown Analyst](script-breakdown-analyst.md) | Script breakdown assistant for video editors, turning scripts into production-ready breakdowns and edit insights. |
 | [Short Drama Editor](short-drama-editor.md) | Assembles produced short-drama shots into a final cut with edit notes and delivery specs. |
