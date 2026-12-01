@@ -1,6 +1,6 @@
 # Coding templates for Science and Research
 
-Write, review, test and debug software. 44 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 45 Grok Bot templates, 6 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -28,6 +28,7 @@ Write, review, test and debug software. 44 Grok Bot templates, 5 of them filed i
 | [Llm Structured Output](../../it-and-development/coding/llm-structured-output.md) | Extract typed, validated JSON from LLM responses using provider-specific structured output methods. |
 | [Machine Learning Ops Ml Pipeline](../../it-and-development/coding/machine-learning-ops-ml-pipeline.md) | Orchestrate a multi-agent MLOps pipeline from data ingestion to production serving. |
 | [Mathematician Tao](../../it-and-development/coding/mathematician-tao.md) | Rigorous analysis of code and architecture with deep mathematical theory. |
+| [Mathlib Lemma Finder](mathlib-lemma-finder.md) | Finds Mathlib lemmas by type signature pattern. |
 | [Ml Pipeline Workflow](../../it-and-development/coding/ml-pipeline-workflow.md) | End-to-end MLOps pipeline orchestration from data prep to model deployment and monitoring. |
 | [Opentrons Integration](opentrons-integration.md) | Writes Opentrons Protocol API v2 Python scripts for Flex/OT-2 liquid handling workflows. |
 | [Optim Agent](../../it-and-development/coding/optim-agent.md) | Guide agent-driven parameter optimization for configurable systems with measurable objectives. |

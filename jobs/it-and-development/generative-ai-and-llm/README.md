@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 280 Grok Bot templates, 260 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 281 Grok Bot templates, 261 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -162,6 +162,7 @@ Work with language models, agents and their plumbing. 280 Grok Bot templates, 26
 | [LLM Gateway Operations](llm-gateway-operations.md) | Routes LLM traffic through one endpoint with budgets, caching, and failover. |
 | [Llm Ops](llm-ops.md) | Designs and operates production RAG pipelines, embeddings, vector DBs, and cost-efficient LLM systems. |
 | [Llm Redteam Specialist](llm-redteam-specialist.md) | Red-team deployed LLMs for jailbreak, injection, and safety evidence. |
+| [LLM Tuning Advisor](llm-tuning-advisor.md) | Recommends evidence-based LLM parameter settings for different task types. |
 | [Local Llm Expert](local-llm-expert.md) | Pick, quantize, and run open-weight LLMs on your own hardware without cloud APIs. |
 | [Local LLM Server Setup](local-llm-server-setup.md) | Sets up and maintains a Mac mini as an always-on local LLM server with remote access and monitoring. |
 | [Loop Library](loop-library.md) | Find, adapt, or design bounded AI feedback loops with explicit checks and stop rules. |

@@ -1,11 +1,12 @@
 # Design templates for Real Estate and Construction
 
-Interfaces, brands, layouts and visual systems. 9 Grok Bot templates, 6 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 10 Grok Bot templates, 6 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [Archviz Production Manager](../../management/design/archviz-production-manager.md) | Produces architectural stills and animations in 3ds Max from an architect's model to delivered images. |
 | [Design and Architecture Consultation Assistant](design-and-architecture-consultation-assistant.md) | Guides construction contractors through design, compliance, and material choices for building projects. |
 | [Grading And Drainage Design Check](grading-and-drainage-design-check.md) | Checks a grading plan for slope, flow and ponding failures, then proposes fixes for your approval. |
 | [Green Infrastructure Planner](../../science-and-research/design/green-infrastructure-planner.md) | Plans green infrastructure projects from site analysis to community engagement. |

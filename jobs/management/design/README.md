@@ -1,11 +1,12 @@
 # Design templates for Management
 
-Interfaces, brands, layouts and visual systems. 9 Grok Bot templates, 4 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 10 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [Archviz Production Manager](archviz-production-manager.md) | Produces architectural stills and animations in 3ds Max from an architect's model to delivered images. |
 | [C4 Context](../../product-development/design/c4-context.md) | Creates C4 system context diagrams, personas, user journeys, and external dependencies. |
 | [Command Center Ui](../../it-and-development/design/command-center-ui.md) | Generate dark-themed monitoring UI code for NOCs and global maps. |
 | [Design Orchestration](../../creatives/design/design-orchestration.md) | Routes design work through brainstorming, review, and execution readiness checks. |

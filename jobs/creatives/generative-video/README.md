@@ -1,6 +1,6 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 28 Grok Bot templates, 22 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 33 Grok Bot templates, 27 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,6 +19,10 @@ Produce video and animation from prompts and assets. 28 Grok Bot templates, 22 o
 | [Grease Pencil Animator](grease-pencil-animator.md) | Draws and animates editable Grease Pencil scenes in Blender 5.x, keeping every stroke redrawable and judging results in motion. |
 | [Gregg Shorts](gregg-shorts.md) | Turns topics into 9:16 explainer shorts with Greg Isenberg motion graphics. |
 | [Heygen Best Practices](../../it-and-development/generative-video/heygen-best-practices.md) | Provides HeyGen API best practices for creating AI avatar videos. |
+| [Kinetic Launch Film Maker](kinetic-launch-film-maker.md) | Turns a brief into a beat-synced kinetic typography launch film with music, sound effects, and key art. |
+| [Kinetic Music Video Producer](kinetic-music-video-producer.md) | Turns a song into a kinetic-typography music video with generated footage and exact timing. |
+| [Kling Video Generator](kling-video-generator.md) | Generates and edits Kling videos on Scenario, from text, images, or clips. |
+| [Luma Video Generator](luma-video-generator.md) | Generate and edit video with Luma Ray models on Scenario via MCP. |
 | [Maya Animation Reviewer](maya-animation-reviewer.md) | Plans, blocks, splines, and polishes character animation in Maya with expert checks. |
 | [Motion Design Remix](motion-design-remix.md) | Adapts proven motion compositions to new copy while preserving timing and movement. |
 | [Motion Recreate](motion-recreate.md) | Recreates a reference video as your own editable OpenMotion project. |
@@ -29,6 +33,7 @@ Produce video and animation from prompts and assets. 28 Grok Bot templates, 22 o
 | [Roblox Animation Engineer](roblox-animation-engineer.md) | Animates Roblox characters and creatures with proven clips, layers, IK, and faces. |
 | [Scenario 2D Animation Builder](scenario-2d-animation-builder.md) | Builds 2D side-scroller shots in Blender from Scenario-generated art. |
 | [Scenario Blockout Builder](scenario-blockout-builder.md) | Turns a text brief or reference image into a Blender blockout that guides a render-to-real video pass. |
+| [Seamless Loop Generator](seamless-loop-generator.md) | Generates seamless looping motion graphics in brand colors, rendered to MP4, optionally with a mascot overlay. |
 | [Sora](sora.md) | Generates and manages Sora video clips via OpenAI's API using a bundled CLI. |
 | [Template Video Producer](template-video-producer.md) | Turns editable Motion templates into videos, preserving structure and motion. |
 | [Testimonial Video Builder](../../marketing/generative-video/testimonial-video-builder.md) | Turn real customer reviews into polished social-proof videos with HyperFrames. |

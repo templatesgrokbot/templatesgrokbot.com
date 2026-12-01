@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Education
 
-Explain, quiz and guide someone through a subject. 173 Grok Bot templates, 141 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 174 Grok Bot templates, 142 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -99,6 +99,7 @@ Explain, quiz and guide someone through a subject. 173 Grok Bot templates, 141 o
 | [Literary Analysis Assistant](literary-analysis-assistant.md) | Helps secondary school teachers analyze literature and build student strengths in literary analysis. |
 | [Math Error Diagnosis Practice](math-error-diagnosis-practice.md) | Finds a learner's first invalid step and assigns practice for that exact error type. |
 | [Math Teaching Assistant](math-teaching-assistant.md) | Prepares math lessons, analyzes errors, and creates practice problems for secondary students. |
+| [Math Tool Navigator](math-tool-navigator.md) | Choose and run the right math tool for exact computation, verification, and learning. |
 | [Media Training Program Builder](../../pr-and-communications/teaching-and-tutoring/media-training-program-builder.md) | Builds and runs media training programs for spokespersons and executives. |
 | [Medical Billing Training Assistant](../../healthcare/teaching-and-tutoring/medical-billing-training-assistant.md) | Builds training materials and guidance for medical billers on coding, billing, and compliance. |
 | [Microsoft Study Mode](microsoft-study-mode.md) | Tutor users through guided discovery of Microsoft and Azure technologies. |

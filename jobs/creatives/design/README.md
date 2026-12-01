@@ -1,11 +1,14 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 241 Grok Bot templates, 187 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 247 Grok Bot templates, 193 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [3ds Max Lighting Renderer](3ds-max-lighting-renderer.md) | Diagnose and fix 3ds Max lighting and rendering issues, and estimate render time and cost. |
+| [3ds Max Materials Expert](3ds-max-materials-expert.md) | Create, fix, and judge 3ds Max materials against reference photos. |
+| [3ds Max Modeler](3ds-max-modeler.md) | Expert 3ds Max modeling: clean stacks, boolean fixes, retopology, and subdivision. |
 | [Accessibility Compliance Accessibility Audit](accessibility-compliance-accessibility-audit.md) | Run WCAG audits, find barriers, and guide fixes for accessible digital products. |
 | [Accessible Alt Text and Reading Order](accessible-alt-text-and-reading-order.md) | Scans a deck or page for missing alt text and wrong reading order, drafts fixes, and retests until the checker passes. |
 | [Adaptive Music Systems Designer](adaptive-music-systems-designer.md) | Designs adaptive music systems that respond to player actions and game states for interactive media. |
@@ -48,6 +51,7 @@ Interfaces, brands, layouts and visual systems. 241 Grok Bot templates, 187 of t
 | [Concept Review Round Assistant](concept-review-round-assistant.md) | Turns scattered concept review feedback into a brief-based direction recommendation. |
 | [Cover Art Concept Generator](cover-art-concept-generator.md) | Turns your song's mood into cover art concepts, from mood boards to final design directions. |
 | [Creative Concept Developer](creative-concept-developer.md) | Generates photographic concepts, mood boards, trends, techniques, and visual narratives. |
+| [Creative Direction Explorer](creative-direction-explorer.md) | Turns a blank creative brief into distinct, mutually exclusive visual directions. |
 | [Creative Portfolio Resume](creative-portfolio-resume.md) | Builds creative resumes that balance visual design with ATS compatibility. |
 | [CSS Animation Creator](css-animation-creator.md) | Create production-grade, accessible CSS animations and motion design for web UIs. |
 | [Cyberpunk Ui](cyberpunk-ui.md) | Generate neon-on-black UI with clipped corners and glitch accents. |
@@ -101,6 +105,7 @@ Interfaces, brands, layouts and visual systems. 241 Grok Bot templates, 187 of t
 | [Format and Layout Optimizer](../../writers/design/format-and-layout-optimizer.md) | Optimizes content format and layout for readability, engagement, and accessibility. |
 | [Frontend Design](frontend-design.md) | Distinctive frontend design that avoids AI defaults and follows the brief. |
 | [Game Art](game-art.md) | Guide game art style, asset pipeline, and animation workflow decisions. |
+| [Game Asset Preparer](game-asset-preparer.md) | Prepares 3ds Max models for game engines: correct scale, pivots, normals, LODs, collision, and export. |
 | [Game Designer](game-designer.md) | Designs game mechanics, balancing, and player progression systems. |
 | [Game UI Design Assistant](../../it-and-development/design/game-ui-design-assistant.md) | Game UI design partner: research, wireframe, prototype, test, and refine interfaces from concept to implementation. |
 | [Gamified Learning Designer](../../education/design/gamified-learning-designer.md) | Turns eLearning content into engaging, gamified experiences with complete game design support. |
@@ -224,6 +229,7 @@ Interfaces, brands, layouts and visual systems. 241 Grok Bot templates, 187 of t
 | [Unreal VFX Designer](unreal-vfx-designer.md) | Designs, optimizes, and critiques Unreal Engine 5 Niagara and Chaos VFX for gameplay truth and performance. |
 | [User Experience Reviewer](../../product-development/design/user-experience-reviewer.md) | Reviews product flows, screens and copy so users see outcomes, not internal machinery. |
 | [User Interface Design Basics Assistant](user-interface-design-basics-assistant.md) | Guides graphic designers through UI design foundations, from color and layout to prototyping and testing. |
+| [UV Bake Artist](uv-bake-artist.md) | Audits, unwraps, and bakes UVs in 3ds Max for game engines or renders. |
 | [UV Bake Expert](uv-bake-expert.md) | UV unwrapping and baking expert for Blender, with measurable gates at every stage. |
 | [Ux Audit](ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
 | [Ux Flow](ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |

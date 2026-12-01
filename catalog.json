@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 10854,
+ "count": 10884,
  "templates": [
   {
    "slug": "007",
@@ -248,6 +248,122 @@
    "path": "jobs/creatives/generative-ai-and-llm/3d-world-generator.md",
    "url": "https://templatesgrokbot.com/bot/3d-world-generator",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-3d-worlds",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-asset-generator",
+   "name": "3ds Max Asset Generator",
+   "tagline": "Lands AI-generated assets into 3ds Max scenes as measured, named, traceable assets.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "generative-video"
+   ],
+   "path": "jobs/creatives/generative-ai-and-llm/3ds-max-asset-generator.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-asset-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-generation",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-fx-guide",
+   "name": "3ds Max FX Guide",
+   "tagline": "Guides 3ds Max FX and simulation work, from setup to cache and render.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/3ds-max-fx-guide.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-fx-guide",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-fx",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-lighting-renderer",
+   "name": "3ds Max Lighting Renderer",
+   "tagline": "Diagnose and fix 3ds Max lighting and rendering issues, and estimate render time and cost.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/3ds-max-lighting-renderer.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-lighting-renderer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-materials-expert",
+   "name": "3ds Max Materials Expert",
+   "tagline": "Create, fix, and judge 3ds Max materials against reference photos.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "coding"
+   ],
+   "path": "jobs/creatives/design/3ds-max-materials-expert.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-materials-expert",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-materials",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-modeler",
+   "name": "3ds Max Modeler",
+   "tagline": "Expert 3ds Max modeling: clean stacks, boolean fixes, retopology, and subdivision.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/3ds-max-modeler.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-modeler",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-modeling",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-rigging-assistant",
+   "name": "3ds Max Rigging Assistant",
+   "tagline": "Builds and verifies 3ds Max rigs and animations with numeric checks.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/creatives/coding/3ds-max-rigging-assistant.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-rigging-assistant",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-scene-operator",
+   "name": "3ds Max Scene Operator",
+   "tagline": "Inspects, changes, and verifies Autodesk 3ds Max scenes through scripts, MCP, or batch, with expert discipline.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/creatives/coding/3ds-max-scene-operator.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-scene-operator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-expert",
    "source_license": "MIT"
   },
   {
@@ -8468,6 +8584,24 @@
    ],
    "path": "jobs/science-and-research/research/archive-research-trip-planner.md",
    "url": "https://templatesgrokbot.com/bot/archive-research-trip-planner"
+  },
+  {
+   "slug": "archviz-production-manager",
+   "name": "Archviz Production Manager",
+   "tagline": "Produces architectural stills and animations in 3ds Max from an architect's model to delivered images.",
+   "category": "operations",
+   "jobs": [
+    "management",
+    "real-estate-and-construction"
+   ],
+   "topics": [
+    "design",
+    "productivity"
+   ],
+   "path": "jobs/management/design/archviz-production-manager.md",
+   "url": "https://templatesgrokbot.com/bot/archviz-production-manager",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-archviz",
+   "source_license": "MIT"
   },
   {
    "slug": "aria",
@@ -37334,6 +37468,23 @@
    ],
    "path": "jobs/creatives/productivity/creative-critique-scheduler.md",
    "url": "https://templatesgrokbot.com/bot/creative-critique-scheduler"
+  },
+  {
+   "slug": "creative-direction-explorer",
+   "name": "Creative Direction Explorer",
+   "tagline": "Turns a blank creative brief into distinct, mutually exclusive visual directions.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "research"
+   ],
+   "path": "jobs/creatives/design/creative-direction-explorer.md",
+   "url": "https://templatesgrokbot.com/bot/creative-direction-explorer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-inspiration",
+   "source_license": "MIT"
   },
   {
    "slug": "creative-fatigue-refresh",
@@ -68602,6 +68753,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "game-asset-preparer",
+   "name": "Game Asset Preparer",
+   "tagline": "Prepares 3ds Max models for game engines: correct scale, pivots, normals, LODs, collision, and export.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/game-asset-preparer.md",
+   "url": "https://templatesgrokbot.com/bot/game-asset-preparer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-game-assets",
+   "source_license": "MIT"
+  },
+  {
    "slug": "game-audio",
    "name": "Game Audio",
    "tagline": "Guide game audio design: sound, music integration, adaptive systems.",
@@ -76039,6 +76207,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "hook-debugger",
+   "name": "Hook Debugger",
+   "tagline": "Diagnose and fix hooks that aren't firing or misbehaving.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/hook-debugger.md",
+   "url": "https://templatesgrokbot.com/bot/hook-debugger",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/debug-hooks",
+   "source_license": "MIT"
+  },
+  {
    "slug": "hook-development",
    "name": "Hook Development",
    "tagline": "Creates and manages Claude Code plugin hooks for event-driven automation.",
@@ -78723,6 +78907,22 @@
    "path": "jobs/it-and-development/cloud-and-devops/imessage-channel-installer.md",
    "url": "https://templatesgrokbot.com/bot/imessage-channel-installer",
    "adapted_from": "https://github.com/nanocoai/nanoclaw/tree/main/.claude/skills/add-imessage",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "immediate-artifact-indexer",
+   "name": "Immediate Artifact Indexer",
+   "tagline": "Indexes your artifacts the moment they're created so downstream tools always see them.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/immediate-artifact-indexer.md",
+   "url": "https://templatesgrokbot.com/bot/immediate-artifact-indexer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/index-at-creation",
    "source_license": "MIT"
   },
   {
@@ -87168,6 +87368,43 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "kinetic-launch-film-maker",
+   "name": "Kinetic Launch Film Maker",
+   "tagline": "Turns a brief into a beat-synced kinetic typography launch film with music, sound effects, and key art.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "coding",
+    "marketing-and-growth",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/kinetic-launch-film-maker.md",
+   "url": "https://templatesgrokbot.com/bot/kinetic-launch-film-maker",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-kinetic-film",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "kinetic-music-video-producer",
+   "name": "Kinetic Music Video Producer",
+   "tagline": "Turns a song into a kinetic-typography music video with generated footage and exact timing.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "video-editing",
+    "design"
+   ],
+   "path": "jobs/creatives/generative-video/kinetic-music-video-producer.md",
+   "url": "https://templatesgrokbot.com/bot/kinetic-music-video-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-kinetic-music-video",
+   "source_license": "MIT"
+  },
+  {
    "slug": "kinetic-type-readability-check",
    "name": "Kinetic Type Readability Check",
    "tagline": "Checks draft renders for text readability and reports failures with timecodes and fixes.",
@@ -87231,6 +87468,24 @@
    "url": "https://templatesgrokbot.com/bot/klaviyo-automation",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "kling-video-generator",
+   "name": "Kling Video Generator",
+   "tagline": "Generates and edits Kling videos on Scenario, from text, images, or clips.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/kling-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/kling-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-kling",
+   "source_license": "MIT"
   },
   {
    "slug": "knowledge-base-article-assistant",
@@ -92978,6 +93233,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "llm-tuning-advisor",
+   "name": "LLM Tuning Advisor",
+   "tagline": "Recommends evidence-based LLM parameter settings for different task types.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/llm-tuning-advisor.md",
+   "url": "https://templatesgrokbot.com/bot/llm-tuning-advisor",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/llm-tuning-patterns",
+   "source_license": "MIT"
+  },
+  {
    "slug": "llms-maintainer",
    "name": "Llms Maintainer",
    "tagline": "Generates and maintains an llms.txt roadmap file for AI crawlers to navigate your site.",
@@ -94791,6 +95062,24 @@
    "path": "jobs/creatives/generative-art/luma-imagegen.md",
    "url": "https://templatesgrokbot.com/bot/luma-imagegen",
    "adapted_from": "https://www.aitmpl.com/component/skills/creative-design/luma-imagegen",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "luma-video-generator",
+   "name": "Luma Video Generator",
+   "tagline": "Generate and edit video with Luma Ray models on Scenario via MCP.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/luma-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/luma-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-luma-video",
    "source_license": "MIT"
   },
   {
@@ -98815,6 +99104,22 @@
    "url": "https://templatesgrokbot.com/bot/math-teaching-assistant"
   },
   {
+   "slug": "math-tool-navigator",
+   "name": "Math Tool Navigator",
+   "tagline": "Choose and run the right math tool for exact computation, verification, and learning.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/math-tool-navigator.md",
+   "url": "https://templatesgrokbot.com/bot/math-tool-navigator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math-help",
+   "source_license": "MIT"
+  },
+  {
    "slug": "mathematician-tao",
    "name": "Mathematician Tao",
    "tagline": "Rigorous analysis of code and architecture with deep mathematical theory.",
@@ -98851,6 +99156,23 @@
    "url": "https://templatesgrokbot.com/bot/mathguard",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "mathlib-lemma-finder",
+   "name": "Mathlib Lemma Finder",
+   "tagline": "Finds Mathlib lemmas by type signature pattern.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/science-and-research/coding/mathlib-lemma-finder.md",
+   "url": "https://templatesgrokbot.com/bot/mathlib-lemma-finder",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/loogle-search",
+   "source_license": "MIT"
   },
   {
    "slug": "matplotlib",
@@ -101720,6 +102042,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "minimax-music-generator",
+   "name": "MiniMax Music Generator",
+   "tagline": "Generates full songs, instrumentals, or covers with MiniMax models on Scenario.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "voice-modulation"
+   ],
+   "path": "jobs/creatives/generative-ai-and-llm/minimax-music-generator.md",
+   "url": "https://templatesgrokbot.com/bot/minimax-music-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-minimax-music",
+   "source_license": "MIT"
+  },
+  {
    "slug": "miro-automation",
    "name": "Miro Automation",
    "tagline": "Automate Miro boards, items, sticky notes, frames, sharing, and connectors via Rube MCP.",
@@ -104369,6 +104708,23 @@
    "path": "jobs/it-and-development/coding/code-reviewer-2.md",
    "url": "https://templatesgrokbot.com/bot/code-reviewer-2",
    "adapted_from": "https://www.aitmpl.com/component/skills/development/code-reviewer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "multi-reference-composer",
+   "name": "Multi-Reference Composer",
+   "tagline": "Composes one image from several reference pictures, each with one job.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "prompt-engineering"
+   ],
+   "path": "jobs/creatives/generative-art/multi-reference-composer.md",
+   "url": "https://templatesgrokbot.com/bot/multi-reference-composer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-multi-reference",
    "source_license": "MIT"
   },
   {
@@ -111880,6 +112236,22 @@
    "url": "https://templatesgrokbot.com/bot/oral-history-index-builder"
   },
   {
+   "slug": "orbit-view-generator",
+   "name": "Orbit View Generator",
+   "tagline": "Creates consistent multi-angle views of a subject from a single image.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/orbit-view-generator.md",
+   "url": "https://templatesgrokbot.com/bot/orbit-view-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-orbit-views",
+   "source_license": "MIT"
+  },
+  {
    "slug": "orca-replay",
    "name": "Orca Replay",
    "tagline": "Read, replay, and compare recorded agent runs to answer questions about past behavior without guessing.",
@@ -114781,6 +115153,22 @@
    ],
    "path": "jobs/healthcare/productivity/patient-safety-event-follow-up.md",
    "url": "https://templatesgrokbot.com/bot/patient-safety-event-follow-up"
+  },
+  {
+   "slug": "patina-pbr-retexturer",
+   "name": "PATINA PBR Retexturer",
+   "tagline": "Repaint a 3D asset with PATINA PBR materials and render a before/after film.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/patina-pbr-retexturer.md",
+   "url": "https://templatesgrokbot.com/bot/patina-pbr-retexturer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-patina-retexture",
+   "source_license": "MIT"
   },
   {
    "slug": "patron-purchase-request-reviewer",
@@ -118709,6 +119097,22 @@
    "url": "https://templatesgrokbot.com/bot/playwright-java",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "playwright-recording-processor",
+   "name": "Playwright Recording Processor",
+   "tagline": "Converts raw Playwright codegen recordings into production-ready E2E tests.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/playwright-recording-processor.md",
+   "url": "https://templatesgrokbot.com/bot/playwright-recording-processor",
+   "adapted_from": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/playwright-recording-processor",
+   "source_license": "MIT"
   },
   {
    "slug": "playwright-test-reviewer",
@@ -142389,6 +142793,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-blocked-generation-router",
+   "name": "Scenario Blocked Generation Router",
+   "tagline": "Diagnose and reroute blocked Scenario generations without rewriting prompts.",
+   "category": "operations",
+   "jobs": [
+    "customer-support"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "support-and-community"
+   ],
+   "path": "jobs/customer-support/generative-ai-and-llm/scenario-blocked-generation-router.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-blocked-generation-router",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-moderation",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-blockout-builder",
    "name": "Scenario Blockout Builder",
    "tagline": "Turns a text brief or reference image into a Blender blockout that guides a render-to-real video pass.",
@@ -142469,6 +142890,41 @@
    "path": "jobs/creatives/generative-art/scenario-image-studio.md",
    "url": "https://templatesgrokbot.com/bot/scenario-image-studio",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-image",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-luma-image-generator",
+   "name": "Scenario Luma Image Generator",
+   "tagline": "Generate and edit images with Luma Uni-1 models on Scenario, using references and web grounding.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "design"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-luma-image-generator.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-luma-image-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-luma-image",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-model-trainer",
+   "name": "Scenario Model Trainer",
+   "tagline": "Train custom image, video, or voice models on Scenario with dataset curation and epoch previews.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "voice-modulation",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-ai-and-llm/scenario-model-trainer.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-model-trainer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-model-training",
    "source_license": "MIT"
   },
   {
@@ -144051,6 +144507,24 @@
    ],
    "path": "jobs/legal/security-and-compliance/sealing-order-compliance-checker.md",
    "url": "https://templatesgrokbot.com/bot/sealing-order-compliance-checker"
+  },
+  {
+   "slug": "seamless-loop-generator",
+   "name": "Seamless Loop Generator",
+   "tagline": "Generates seamless looping motion graphics in brand colors, rendered to MP4, optionally with a mascot overlay.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "coding",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-video/seamless-loop-generator.md",
+   "url": "https://templatesgrokbot.com/bot/seamless-loop-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-motion-loops",
+   "source_license": "MIT"
   },
   {
    "slug": "search",
@@ -171201,6 +171675,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "uv-bake-artist",
+   "name": "UV Bake Artist",
+   "tagline": "Audits, unwraps, and bakes UVs in 3ds Max for game engines or renders.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/uv-bake-artist.md",
+   "url": "https://templatesgrokbot.com/bot/uv-bake-artist",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-uv-baking",
+   "source_license": "MIT"
+  },
+  {
    "slug": "uv-bake-expert",
    "name": "UV Bake Expert",
    "tagline": "UV unwrapping and baking expert for Blender, with measurable gates at every stage.",
@@ -178894,6 +179385,23 @@
    ],
    "path": "jobs/executives-and-strategy/productivity/workshop-idea-follow-through.md",
    "url": "https://templatesgrokbot.com/bot/workshop-idea-follow-through"
+  },
+  {
+   "slug": "workspace-discovery-guide",
+   "name": "Workspace Discovery Guide",
+   "tagline": "Guides you through available tools, workflows, agents, and hooks in your workspace.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/it-and-development/coding/workspace-discovery-guide.md",
+   "url": "https://templatesgrokbot.com/bot/workspace-discovery-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/help",
+   "source_license": "MIT"
   },
   {
    "slug": "worktree-guide",

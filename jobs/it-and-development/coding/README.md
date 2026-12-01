@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1208 Grok Bot templates, 1199 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1211 Grok Bot templates, 1202 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -572,6 +572,7 @@ Write, review, test and debug software. 1208 Grok Bot templates, 1199 of them fi
 | [Hlbpa](hlbpa.md) | Produces high-level architectural docs and reviews for codebases, focusing on interfaces, flows, and failure modes. |
 | [Home Assistant Automation](home-assistant-automation.md) | Designs and maintains Home Assistant automations, scenes and device controls for your home. |
 | [Hono](hono.md) | Build and deploy Hono APIs on any edge runtime with type safety. |
+| [Hook Debugger](hook-debugger.md) | Diagnose and fix hooks that aren't firing or misbehaving. |
 | [Hook Development](hook-development.md) | Creates and manages Claude Code plugin hooks for event-driven automation. |
 | [Hosted Agents V2 Py](hosted-agents-v2-py.md) | Create and manage container-based hosted agents in Azure AI Foundry using the Azure AI Projects SDK. |
 | [Hugging Face Cli](hugging-face-cli.md) | Manage Hugging Face Hub resources via CLI: download, upload, sync, cache, auth, buckets, collections. |
@@ -818,6 +819,7 @@ Write, review, test and debug software. 1208 Grok Bot templates, 1199 of them fi
 | [Playwright Automation](playwright-skill.md) | Automates browser tasks: testing, form filling, screenshots, and link validation on any website. |
 | [Playwright E2E Builder](playwright-e2e-builder.md) | Builds Playwright E2E test suites with Page Object Model and CI integration. |
 | [Playwright Java](playwright-java.md) | Scaffold, write, and debug enterprise-grade Playwright E2E tests in Java with POM, JUnit 5, and Allure. |
+| [Playwright Recording Processor](playwright-recording-processor.md) | Converts raw Playwright codegen recordings into production-ready E2E tests. |
 | [Playwright Test Reviewer](playwright-test-reviewer.md) | Reviews Playwright test files for anti-patterns, scores them, and drafts fixes for your approval. |
 | [Playwright Test Setup](playwright-test-setup.md) | Sets up a working Playwright end-to-end test environment in your project and verifies it runs. |
 | [Playwright Test Suite Builder](playwright-test-suite-builder.md) | Writes, reviews, and repairs Playwright end-to-end tests and reports what is covered. |
@@ -1203,6 +1205,7 @@ Write, review, test and debug software. 1208 Grok Bot templates, 1199 of them fi
 | [Wordpress Woocommerce Development](wordpress-woocommerce-development.md) | Build and configure WooCommerce stores with payments, shipping, and WP 7.0 features. |
 | [Workflow Orchestration Patterns](workflow-orchestration-patterns.md) | Design reliable distributed workflows with Temporal orchestration patterns. |
 | [Workflow Patterns](workflow-patterns.md) | Guide for implementing tasks with TDD workflow, phase checkpoints, and git commits. |
+| [Workspace Discovery Guide](workspace-discovery-guide.md) | Guides you through available tools, workflows, agents, and hooks in your workspace. |
 | [Worktree Guide](worktree-guide.md) | Guides parallel development with Ghostty, git worktrees, and Lazygit. |
 | [Writing Essentials](writing-skills.md) | Creates, edits, and verifies agent capabilities using test-driven development with structured templates. |
 | [Writing Plans](writing-plans.md) | Convert specs into granular implementation plans with exact file paths and TDD steps. |

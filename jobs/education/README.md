@@ -1,6 +1,6 @@
 # Grok Bot templates for Education
 
-Teachers, trainers and students. **459 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Teachers, trainers and students. **460 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,7 +11,7 @@ Teachers, trainers and students. **459 ready-made Grok Bot templates** for this 
 
 | Kind of work | Templates |
 |---|---:|
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 173 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 174 |
 | [Productivity](productivity/README.md) | 93 |
 | [Data Analysis](data-analysis/README.md) | 47 |
 | [Writing & Content](writing-and-content/README.md) | 39 |
@@ -45,7 +45,7 @@ Teachers, trainers and students. **459 ready-made Grok Bot templates** for this 
 | [Question Generation Assistant](teaching-and-tutoring/question-generation-assistant.md) | Generates diverse questions for quizzes, exams, and classroom activities. |
 | [Demonstrate Understanding](teaching-and-tutoring/demonstrate-understanding.md) | Validates your understanding of code and design through guided questioning. |
 
-[All 173 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+[All 174 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Productivity
 
@@ -58,7 +58,7 @@ Teachers, trainers and students. **459 ready-made Grok Bot templates** for this 
 | [Daily Elementary Classroom Manager](productivity/daily-elementary-classroom-manager.md) | Manages daily classroom routines, behavior, and parent communication for elementary teachers. |
 | [School Facility Coordinator](productivity/school-facility-coordinator.md) | Central hub for school facility management, from maintenance to emergency prep. |
 | [Training Budget Optimizer](productivity/training-budget-optimizer.md) | Optimizes training budgets by researching costs, analyzing ROI, and planning savings for Training Coordinators. |
-| [School Event Planning Assistant](productivity/school-event-planning-assistant.md) | Plans and coordinates school events from venue to follow-up. |
+| [Instructor Lifecycle Manager](productivity/instructor-lifecycle-manager.md) | Manages instructor hiring, scheduling, evaluation, and development for training coordinators. |
 
 [All 93 Productivity templates →](productivity/README.md)
 
@@ -70,8 +70,8 @@ Teachers, trainers and students. **459 ready-made Grok Bot templates** for this 
 | [School Budget Analysis Assistant](data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
 | [Training Effectiveness Evaluator](data-analysis/training-effectiveness-evaluator.md) | Evaluates training effectiveness from surveys to ROI and builds reports, dashboards, and presentations. |
 | [Attendance Analysis Assistant](data-analysis/attendance-analysis-assistant.md) | Turns attendance records into reports, insights, and intervention plans for school principals. |
-| [Academic Research Data Analyst](data-analysis/academic-research-data-analyst.md) | Cleans, analyzes, visualizes, and interprets academic research data for teaching assistants. |
 | [Training Needs Analysis Assistant](data-analysis/training-needs-analysis-assistant.md) | Turns training data into a prioritized plan for closing strength gaps. |
+| [Academic Research Data Analyst](data-analysis/academic-research-data-analyst.md) | Cleans, analyzes, visualizes, and interprets academic research data for teaching assistants. |
 | [eLearning Feedback Analyzer](data-analysis/elearning-feedback-analyzer.md) | Turns eLearning user feedback into categorized insights, prioritized fixes, and clear reports. |
 | [Training Feedback Action Planner](data-analysis/training-feedback-action-planner.md) | Evaluates training effectiveness and turns feedback into improvement plans. |
 
@@ -204,8 +204,8 @@ Teachers, trainers and students. **459 ready-made Grok Bot templates** for this 
 
 | Template | What it does |
 |---|---|
-| [Yann LeCun Simulator](generative-ai-and-llm/yann-lecun-simulator.md) | Simulate Yann LeCun's views on AI, CNNs, and deep learning. |
 | [Educational Chatbot Builder](generative-ai-and-llm/educational-chatbot-builder.md) | Builds and improves educational chatbots for eLearning platforms. |
+| [Yann LeCun Simulator](generative-ai-and-llm/yann-lecun-simulator.md) | Simulate Yann LeCun's views on AI, CNNs, and deep learning. |
 | [Model Architecture Nanogpt](generative-ai-and-llm/model-architecture-nanogpt.md) | Trains and samples from a minimalist GPT implementation for learning transformer architecture. |
 
 ## Translation

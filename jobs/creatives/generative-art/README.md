@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 68 Grok Bot templates, 63 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 72 Grok Bot templates, 67 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -48,11 +48,14 @@ Make images, illustrations and artwork. 68 Grok Bot templates, 63 of them filed 
 | [Meme Factory](meme-factory.md) | Generates memes from user requests using memegen.link with 100+ templates. |
 | [Modellix](modellix.md) | Generate images, videos, and speech via the Modellix CLI workflow. |
 | [Muapi Media](muapi-media.md) | Generate images and videos via MuAPI's async API with key protection, polling, and safe downloads. |
+| [Multi-Reference Composer](multi-reference-composer.md) | Composes one image from several reference pictures, each with one job. |
 | [Multimodal Audiocraft](multimodal-audiocraft.md) | Generates music and sound effects from text descriptions using AudioCraft models. |
 | [Multimodal Segment Anything](multimodal-segment-anything.md) | Segment any object in images using points, boxes, or automatic mask generation. |
 | [Multimodal Stable Diffusion](multimodal-stable-diffusion.md) | Generate images from text prompts using Stable Diffusion models. |
 | [Novel Cover Designer](novel-cover-designer.md) | Generates professional web novel covers with title and author name from book details. |
+| [Orbit View Generator](orbit-view-generator.md) | Creates consistent multi-angle views of a subject from a single image. |
 | [Patentfig](patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
+| [PATINA PBR Retexturer](patina-pbr-retexturer.md) | Repaint a 3D asset with PATINA PBR materials and render a before/after film. |
 | [Pet Sprite Sheet Creator](pet-sprite-sheet-creator.md) | Turns a text idea or reference photo into a ChatGPT or Codex pet sprite sheet and GIF. |
 | [Rayden Use](rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
 | [Reddit Post Card Generator](reddit-post-card-generator.md) | Renders user stories into realistic Reddit post cards for video overlays and social sharing. |
@@ -62,6 +65,7 @@ Make images, illustrations and artwork. 68 Grok Bot templates, 63 of them filed 
 | [Scenario Ideogram Image Assistant](scenario-ideogram-image-assistant.md) | Generate and edit images with exact in-image text, transparency, and character consistency via Scenario's Ideogram models. |
 | [Scenario Image Editor](scenario-image-editor.md) | Edits existing images on Scenario: upscale, grade, texture, reframe, resize, and more. |
 | [Scenario Image Studio](scenario-image-studio.md) | Generates and edits images via Scenario, respecting each model's exact limits. |
+| [Scenario Luma Image Generator](scenario-luma-image-generator.md) | Generate and edit images with Luma Uni-1 models on Scenario, using references and web grounding. |
 | [Scientific Schematics](../../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
 | [Scroll Experience](scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Slack Gif Creator](slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |

@@ -1,12 +1,14 @@
 # Coding templates for Creatives
 
-Write, review, test and debug software. 46 Grok Bot templates, 12 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 48 Grok Bot templates, 14 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
 | [2d Games](../../it-and-development/coding/2d-games.md) | Implement 2D game systems using sprites, tilemaps, physics, cameras, and genre patterns. |
+| [3ds Max Rigging Assistant](3ds-max-rigging-assistant.md) | Builds and verifies 3ds Max rigs and animations with numeric checks. |
+| [3ds Max Scene Operator](3ds-max-scene-operator.md) | Inspects, changes, and verifies Autodesk 3ds Max scenes through scripts, MCP, or batch, with expert discipline. |
 | [Accessibility](../../it-and-development/coding/accessibility.md) | Audits and improves web accessibility to WCAG 2.1 AA standards. |
 | [Aem Frontend Specialist](../../it-and-development/coding/aem-frontend-specialist.md) | Builds AEM components from Figma designs using HTL, Tailwind CSS, and design tokens. |
 | [Blender Rigging Specialist](blender-rigging-specialist.md) | Builds precise, animator-ready character rigs in Blender from chat. |

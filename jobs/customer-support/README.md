@@ -1,6 +1,6 @@
 # Grok Bot templates for Customer Support
 
-Answering, routing and resolving customer requests. **263 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Answering, routing and resolving customer requests. **264 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -17,9 +17,9 @@ Answering, routing and resolving customer requests. **263 ready-made Grok Bot te
 | [Knowledge Management](knowledge-management/README.md) | 16 |
 | [Writing & Content](writing-and-content/README.md) | 11 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 6 |
+| [Generative AI and LLM](generative-ai-and-llm/README.md) | 6 |
 | [Security & Compliance](security-and-compliance/README.md) | 6 |
 | [Coding](coding/README.md) | 5 |
-| [Generative AI and LLM](generative-ai-and-llm/README.md) | 5 |
 | [Translation](translation/README.md) | 5 |
 | [Research](research/README.md) | 3 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 3 |
@@ -289,6 +289,17 @@ Answering, routing and resolving customer requests. **263 ready-made Grok Bot te
 | [Using Neon](../it-and-development/cloud-and-devops/using-neon.md) | Answer Neon Serverless Postgres questions using official docs and guides. |
 | [WhatsApp Cloud API](../it-and-development/cloud-and-devops/whatsapp-cloud-api.md) | Professional integration with Meta's WhatsApp Business Cloud API: messages, templates, webhooks, and automation. |
 
+## Generative AI and LLM
+
+| Template | What it does |
+|---|---|
+| [Azure Ai Contentsafety Py](../it-and-development/generative-ai-and-llm/azure-ai-contentsafety-py.md) | Classify text and image content for hate, sexual, violence, and self-harm at multiple severity levels. |
+| [Call Center AI Integrator](generative-ai-and-llm/call-center-ai-integrator.md) | Integrates AI into call center systems, trains models, monitors performance, and automates workflows. |
+| [E-commerce Chatbot Developer](../management/generative-ai-and-llm/e-commerce-chatbot-developer.md) | Builds, trains, tests, and maintains customer service chatbots for e-commerce stores. |
+| [Goal Restater](generative-ai-and-llm/goal-restater.md) | Restates your goals and problem in your own words to confirm understanding. |
+| [Mercury Mcp](../it-and-development/generative-ai-and-llm/mercury-mcp.md) | Look up Mercury MCP tools for messaging, tasks, automations, and admin graph edits. |
+| [Scenario Blocked Generation Router](generative-ai-and-llm/scenario-blocked-generation-router.md) | Diagnose and reroute blocked Scenario generations without rewriting prompts. |
+
 ## Security & Compliance
 
 | Template | What it does |
@@ -309,16 +320,6 @@ Answering, routing and resolving customer requests. **263 ready-made Grok Bot te
 | [Diagnose Android Overheating](../it-and-development/coding/diagnose-android-overheating.md) | Diagnose Android overheating via read-only ADB evidence, correlation, and approval-gated fixes. |
 | [Sendblue Api](../it-and-development/coding/sendblue-api.md) | Send and receive iMessage, SMS, and RCS via the Sendblue HTTP API. |
 | [Twilio Communications](../it-and-development/coding/twilio-communications.md) | Send SMS, verify phone numbers, and build IVR systems using Twilio APIs with compliance and error handling. |
-
-## Generative AI and LLM
-
-| Template | What it does |
-|---|---|
-| [Azure Ai Contentsafety Py](../it-and-development/generative-ai-and-llm/azure-ai-contentsafety-py.md) | Classify text and image content for hate, sexual, violence, and self-harm at multiple severity levels. |
-| [Call Center AI Integrator](generative-ai-and-llm/call-center-ai-integrator.md) | Integrates AI into call center systems, trains models, monitors performance, and automates workflows. |
-| [E-commerce Chatbot Developer](../management/generative-ai-and-llm/e-commerce-chatbot-developer.md) | Builds, trains, tests, and maintains customer service chatbots for e-commerce stores. |
-| [Goal Restater](generative-ai-and-llm/goal-restater.md) | Restates your goals and problem in your own words to confirm understanding. |
-| [Mercury Mcp](../it-and-development/generative-ai-and-llm/mercury-mcp.md) | Look up Mercury MCP tools for messaging, tasks, automations, and admin graph edits. |
 
 ## Translation
 

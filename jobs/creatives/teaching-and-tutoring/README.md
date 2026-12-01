@@ -1,11 +1,12 @@
 # Teaching & Tutoring templates for Creatives
 
-Explain, quiz and guide someone through a subject. 18 Grok Bot templates.
+Explain, quiz and guide someone through a subject. 19 Grok Bot templates.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [3ds Max FX Guide](3ds-max-fx-guide.md) | Guides 3ds Max FX and simulation work, from setup to cache and render. |
 | [Animation Production Planner](animation-production-planner.md) | Animation basics and production assistant for graphic designers creating animated content. |
 | [Digital Scoring Guide](digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
 | [Film Music Licensing Assistant](film-music-licensing-assistant.md) | Handles music licensing, copyright, and royalty questions for film composers. |

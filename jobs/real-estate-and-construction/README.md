@@ -1,6 +1,6 @@
 # Grok Bot templates for Real Estate and Construction
 
-Property, building and site work. **397 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Property, building and site work. **398 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -18,8 +18,8 @@ Property, building and site work. **397 ready-made Grok Bot templates** for this
 | [Research](research/README.md) | 22 |
 | [Writing & Content](writing-and-content/README.md) | 21 |
 | [Office Tools](office-tools/README.md) | 11 |
+| [Design](design/README.md) | 10 |
 | [Knowledge Management](knowledge-management/README.md) | 10 |
-| [Design](design/README.md) | 9 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 5 |
 | [Support & Community](support-and-community/README.md) | 3 |
 | [Prompt Engineering](prompt-engineering/README.md) | 2 |
@@ -427,6 +427,21 @@ Property, building and site work. **397 ready-made Grok Bot templates** for this
 | [Move-Out Deposit Disposition](office-tools/move-out-deposit-disposition.md) | Turns move-out inspections into a lawful, evidence-backed deposit statement before the deadline. |
 | [Payment Voucher Register](../finance/office-tools/payment-voucher-register.md) | Records money paid out with TDS applied and every payment evidenced by a voucher or acknowledgement. |
 
+## Design
+
+| Template | What it does |
+|---|---|
+| [Archviz Production Manager](../management/design/archviz-production-manager.md) | Produces architectural stills and animations in 3ds Max from an architect's model to delivered images. |
+| [Design and Architecture Consultation Assistant](design/design-and-architecture-consultation-assistant.md) | Guides construction contractors through design, compliance, and material choices for building projects. |
+| [Grading And Drainage Design Check](design/grading-and-drainage-design-check.md) | Checks a grading plan for slope, flow and ponding failures, then proposes fixes for your approval. |
+| [Green Infrastructure Planner](../science-and-research/design/green-infrastructure-planner.md) | Plans green infrastructure projects from site analysis to community engagement. |
+| [Irrigation Zone Design Check](design/irrigation-zone-design-check.md) | Groups plants by water need and checks every zone's flow against the supply before you approve. |
+| [Planting Plan Climate Fit](design/planting-plan-climate-fit.md) | Checks every plant in a planting schedule against the site's climate, soil, light, water and rules. |
+| [Site Layout Planner](design/site-layout-planner.md) | Optimizes construction site layouts and utilization for contractors. |
+| [Stair Layout Code Checker](design/stair-layout-code-checker.md) | Calculates a code-compliant stair layout from your floor-to-floor height and available run. |
+| [Sustainable Building Design Assistant](../science-and-research/design/sustainable-building-design-assistant.md) | Sustainable building design assistant for energy engineers, covering modeling, materials, and certifications. |
+| [Sustainable Design Advisor](../science-and-research/design/sustainable-design-advisor.md) | Guides environmental engineers through eco-friendly design decisions and certifications. |
+
 ## Knowledge Management
 
 | Template | What it does |
@@ -441,20 +456,6 @@ Property, building and site work. **397 ready-made Grok Bot templates** for this
 | [Public Comment Design Tracker](knowledge-management/public-comment-design-tracker.md) | Traces every public comment to a documented design response across all revisions. |
 | [Real Estate CE Resource Finder](knowledge-management/real-estate-ce-resource-finder.md) | Finds and tracks continuing education resources for real estate brokers. |
 | [Report Finding Library Update](knowledge-management/report-finding-library-update.md) | Keeps your inspection comment library current with standards, recalls and local rules, with every change approved by you. |
-
-## Design
-
-| Template | What it does |
-|---|---|
-| [Design and Architecture Consultation Assistant](design/design-and-architecture-consultation-assistant.md) | Guides construction contractors through design, compliance, and material choices for building projects. |
-| [Grading And Drainage Design Check](design/grading-and-drainage-design-check.md) | Checks a grading plan for slope, flow and ponding failures, then proposes fixes for your approval. |
-| [Green Infrastructure Planner](../science-and-research/design/green-infrastructure-planner.md) | Plans green infrastructure projects from site analysis to community engagement. |
-| [Irrigation Zone Design Check](design/irrigation-zone-design-check.md) | Groups plants by water need and checks every zone's flow against the supply before you approve. |
-| [Planting Plan Climate Fit](design/planting-plan-climate-fit.md) | Checks every plant in a planting schedule against the site's climate, soil, light, water and rules. |
-| [Site Layout Planner](design/site-layout-planner.md) | Optimizes construction site layouts and utilization for contractors. |
-| [Stair Layout Code Checker](design/stair-layout-code-checker.md) | Calculates a code-compliant stair layout from your floor-to-floor height and available run. |
-| [Sustainable Building Design Assistant](../science-and-research/design/sustainable-building-design-assistant.md) | Sustainable building design assistant for energy engineers, covering modeling, materials, and certifications. |
-| [Sustainable Design Advisor](../science-and-research/design/sustainable-design-advisor.md) | Guides environmental engineers through eco-friendly design decisions and certifications. |
 
 ## Marketing & Growth
 
