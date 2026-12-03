@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Education
 
-Explain, quiz and guide someone through a subject. 174 Grok Bot templates, 142 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -132,6 +132,7 @@ Explain, quiz and guide someone through a subject. 174 Grok Bot templates, 142 o
 | [Reading Group Book Matcher](reading-group-book-matcher.md) | Groups students by reading level and reserves a leveled book set for each group. |
 | [Reading Level Progress Monitor](reading-level-progress-monitor.md) | Finds students whose reading levels stalled and matches them to an intervention. |
 | [Remote Training Program Designer](remote-training-program-designer.md) | Designs and runs remote training programs that engage, assess, and develop your team. |
+| [Ring Theory Solver](ring-theory-solver.md) | Solves abstract algebra ring problems with step-by-step verification. |
 | [Role-Play Scenario Development Assistant](role-play-scenario-development-assistant.md) | Builds realistic, objective-aligned role-play scenarios for training instructors and their trainees. |
 | [Rubric Grading Assistant](rubric-grading-assistant.md) | Scores student work against your rubric with quoted evidence and drafts feedback for your approval. |
 | [Sales Training Program Architect](../../sales/teaching-and-tutoring/sales-training-program-architect.md) | Builds and runs a complete sales training program from content to coaching to evaluation. |

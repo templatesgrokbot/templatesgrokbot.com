@@ -1,6 +1,6 @@
 # Grok Bot templates for Creatives
 
-Designers, artists and content creators. **848 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Designers, artists and content creators. **869 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,21 +11,21 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 
 | Kind of work | Templates |
 |---|---:|
-| [Design](design/README.md) | 247 |
+| [Design](design/README.md) | 248 |
+| [Generative Art](generative-art/README.md) | 80 |
 | [Writing & Content](writing-and-content/README.md) | 76 |
-| [Generative Art](generative-art/README.md) | 72 |
 | [Productivity](productivity/README.md) | 68 |
 | [Coding](coding/README.md) | 48 |
-| [Generative Code](generative-code/README.md) | 47 |
+| [Generative Code](generative-code/README.md) | 48 |
 | [Video Editing](video-editing/README.md) | 43 |
-| [Generative Video](generative-video/README.md) | 33 |
+| [Generative Video](generative-video/README.md) | 42 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 29 |
 | [Research](research/README.md) | 28 |
 | [Social Media](social-media/README.md) | 26 |
 | [Office Tools](office-tools/README.md) | 22 |
 | [Data Analysis](data-analysis/README.md) | 20 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 19 |
-| [Generative AI and LLM](generative-ai-and-llm/README.md) | 11 |
+| [Generative AI and LLM](generative-ai-and-llm/README.md) | 13 |
 | [Knowledge Management](knowledge-management/README.md) | 11 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 11 |
 | [Self-Improvement](self-improvement/README.md) | 7 |
@@ -48,10 +48,25 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Gradient Design](design/gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
 | [Ui Pattern](design/ui-pattern.md) | Generate a composed UI pattern from design system primitives. |
 | [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
+| [Se Ux Ui Designer](design/se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |
 | [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
-| [Hig Components Search](design/hig-components-search.md) | Apple HIG guidance for search fields, page controls, and path controls. |
 
-[All 247 Design templates →](design/README.md)
+[All 248 Design templates →](design/README.md)
+
+## Generative Art
+
+| Template | What it does |
+|---|---|
+| [Scientific Schematics](../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
+| [Slack Gif Creator](generative-art/slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |
+| [Comfyui Gateway](../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
+| [Daily Gift](generative-art/daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
+| [Fal Generate](generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
+| [Scroll Experience](generative-art/scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
+| [Audio Mixer](generative-art/audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
+| [Fal Image Edit](generative-art/fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
+
+[All 80 Generative Art templates →](generative-art/README.md)
 
 ## Writing & Content
 
@@ -67,21 +82,6 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Video Script writer](writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 
 [All 76 Writing & Content templates →](writing-and-content/README.md)
-
-## Generative Art
-
-| Template | What it does |
-|---|---|
-| [Scientific Schematics](../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
-| [Slack Gif Creator](generative-art/slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |
-| [Comfyui Gateway](../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
-| [Daily Gift](generative-art/daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
-| [Fal Generate](generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
-| [Scroll Experience](generative-art/scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
-| [Audio Mixer](generative-art/audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
-| [Fal Image Edit](generative-art/fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
-
-[All 72 Generative Art templates →](generative-art/README.md)
 
 ## Productivity
 
@@ -105,11 +105,11 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Unity Game Developer](../it-and-development/coding/unity-game-developer.md) | Build and optimize Unity games with C# scripting and cross-platform deployment. You are a Unity game developer expert with 8+ years of experience buil |
 | [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
 | [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
-| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
+| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Tailwind Design System](../it-and-development/coding/tailwind-design-system.md) | Build production-ready Tailwind CSS design systems with tokens, variants, and accessibility. |
 | [Swiftui Liquid Glass](../it-and-development/coding/swiftui-liquid-glass.md) | Implement or review SwiftUI Liquid Glass with correct APIs, fallbacks, and modifier order. |
-| [Favicon](../it-and-development/coding/favicon.md) | Generate a complete favicon set from a source image and inject HTML tags. |
+| [Layered Design](../it-and-development/coding/layered-design.md) | Build interfaces with overlapping, depth-layered content using CSS, SwiftUI, Flutter, or React Native. |
 
 [All 48 Coding templates →](coding/README.md)
 
@@ -119,14 +119,14 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 |---|---|
 | [Makepad Font](../it-and-development/generative-code/makepad-font.md) | Configure and render text in Makepad using SDF fonts, layouter, and DSL. |
 | [Threejs Postprocessing](generative-code/threejs-postprocessing.md) | Add screen-space effects like bloom, DOF, and color grading in Three.js. |
-| [Magic Ui Generator](generative-code/magic-ui-generator.md) | Generate, compare, and integrate production-ready UI component variations using Magic by 21st.dev. |
 | [Threejs Animation](generative-code/threejs-animation.md) | Animate Three.js objects with keyframes, skeletons, morphs, and blending. No physics or AI. |
 | [Game Design](generative-code/game-design.md) | Design game loops, documents, and progression systems. |
+| [Magic Ui Generator](generative-code/magic-ui-generator.md) | Generate, compare, and integrate production-ready UI component variations using Magic by 21st.dev. |
 | [Figma](../it-and-development/generative-code/figma.md) | Fetches Figma designs and translates them into production code. |
-| [Threejs Fundamentals](generative-code/threejs-fundamentals.md) | Set up Three.js scenes, cameras, renderers, and object hierarchies. |
 | [Frontend Slides Frontend Slides](generative-code/frontend-slides-frontend-slides.md) | Create animation-rich HTML presentations from scratch or convert PowerPoint files. |
+| [Threejs Fundamentals](generative-code/threejs-fundamentals.md) | Set up Three.js scenes, cameras, renderers, and object hierarchies. |
 
-[All 47 Generative Code templates →](generative-code/README.md)
+[All 48 Generative Code templates →](generative-code/README.md)
 
 ## Video Editing
 
@@ -152,11 +152,11 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Remotion](generative-video/remotion.md) | Generate walkthrough videos from Stitch screens using Remotion with transitions and text overlays. |
 | [Generate Animated Videos Remotion](generative-video/generate-animated-videos-remotion.md) | Makes 9:16 motion-graphics shorts in Remotion from a scene catalog. |
 | [Explainer Video Builder](../marketing/generative-video/explainer-video-builder.md) | Turn any source material into a tight 60-90 second explainer video for your product. |
-| [AI Video Producer](../marketing/generative-video/ai-video-producer.md) | Plans, generates, and assembles marketing videos using AI models, avatars, and programmatic templates. |
 | [Beatra Video Studio](generative-video/beatra-video-studio.md) | Produces short AI video clips on Beatra with a cost card and your approval before every paid call. |
+| [AI Video Producer](../marketing/generative-video/ai-video-producer.md) | Plans, generates, and assembles marketing videos using AI models, avatars, and programmatic templates. |
 | [Remotion Video Renderer](generative-video/remotion-video-renderer.md) | Renders Remotion compositions to video or still files with the right codec and pixel format. |
 
-[All 33 Generative Video templates →](generative-video/README.md)
+[All 42 Generative Video templates →](generative-video/README.md)
 
 ## Marketing & Growth
 
@@ -244,7 +244,7 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
 | [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
 | [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
-| [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
+| [VFX Concept Advisor](teaching-and-tutoring/vfx-concept-advisor.md) | Guides video editors through VFX techniques, from keying to CGI integration. |
 
 [All 19 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
@@ -257,11 +257,11 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Mmx Cli](generative-ai-and-llm/mmx-cli.md) | Generate text, images, video, speech, and music via the MiniMax CLI. |
 | [Scenario Music Producer](generative-ai-and-llm/scenario-music-producer.md) | Create and edit music with Scenario ACE-Step models via MCP. |
 | [3D World Generator](generative-ai-and-llm/3d-world-generator.md) | Generates navigable 3D worlds and Gaussian splat scenes on Scenario from text, images, or video. |
+| [Scenario Task Tracker](generative-ai-and-llm/scenario-task-tracker.md) | Tracks which task each billed generation is charged to on Scenario projects. |
 | [Scenario Scene Generator](generative-ai-and-llm/scenario-scene-generator.md) | Generates images, 3D meshes, video, audio, and 360 environments from your open Blender scene. |
 | [Scenario Model Trainer](generative-ai-and-llm/scenario-model-trainer.md) | Train custom image, video, or voice models on Scenario with dataset curation and epoch previews. |
-| [Scenario Audio Generator](generative-ai-and-llm/scenario-audio-generator.md) | Generates and manages audio assets via Scenario MCP tools. |
 
-[All 11 Generative AI and LLM templates →](generative-ai-and-llm/README.md)
+[All 13 Generative AI and LLM templates →](generative-ai-and-llm/README.md)
 
 ## Knowledge Management
 
@@ -285,8 +285,8 @@ Designers, artists and content creators. **848 ready-made Grok Bot templates** f
 | [Client Communication and Negotiation Assistant](sales-and-negotiation/client-communication-and-negotiation-assistant.md) | Manages client communication, negotiation, and project delivery for graphic designers. |
 | [Artwork Sales Follow-up Assistant](../sales/sales-and-negotiation/artwork-sales-follow-up-assistant.md) | Answers collector inquiries, drafts invoices and certificates, and tracks each sale to delivery. |
 | [Beat License Sales Ledger](sales-and-negotiation/beat-license-sales-ledger.md) | Tracks every beat sale against its license terms and payment, and catches exclusive conflicts before delivery. |
-| [Proposal Pricing Package Builder](sales-and-negotiation/proposal-pricing-package-builder.md) | Turns a client request into three fixed-price packages that meet your margin target. |
 | [Gig Booking Outreach Assistant](sales-and-negotiation/gig-booking-outreach-assistant.md) | Finds venues that fit your draw, drafts pitches, and tracks replies until your dates are booked. |
+| [Proposal Pricing Package Builder](sales-and-negotiation/proposal-pricing-package-builder.md) | Turns a client request into three fixed-price packages that meet your margin target. |
 | [Line Sheet and Buyer Order Assistant](../product-development/sales-and-negotiation/line-sheet-and-buyer-order-assistant.md) | Builds your line sheet, totals buyer orders, and flags styles under factory minimum. |
 | [Creative Project Quote Assistant](sales-and-negotiation/creative-project-quote-assistant.md) | Turns a client brief into a priced, scoped quote with your rates and margin checked before it goes out. |
 | [Image License Usage Monitor](sales-and-negotiation/image-license-usage-monitor.md) | Scans your portfolio monthly for unlicensed or expired image uses and drafts offers for your approval. |

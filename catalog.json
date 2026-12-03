@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 10884,
+ "count": 10914,
  "templates": [
   {
    "slug": "007",
@@ -364,6 +364,22 @@
    "path": "jobs/creatives/coding/3ds-max-scene-operator.md",
    "url": "https://templatesgrokbot.com/bot/3ds-max-scene-operator",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "3ds-max-scripting-assistant",
+   "name": "3ds Max Scripting Assistant",
+   "tagline": "Writes, fixes, and ships pymxs and MAXScript tools for 3ds Max.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/3ds-max-scripting-assistant.md",
+   "url": "https://templatesgrokbot.com/bot/3ds-max-scripting-assistant",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-scripting",
    "source_license": "MIT"
   },
   {
@@ -22355,6 +22371,23 @@
    "url": "https://templatesgrokbot.com/bot/category-inventory-health-assistant"
   },
   {
+   "slug": "category-theory-verifier",
+   "name": "Category Theory Verifier",
+   "tagline": "Guides category theory problem-solving with Lean 4 verification.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "coding"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/category-theory-verifier.md",
+   "url": "https://templatesgrokbot.com/bot/category-theory-verifier",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/categories-functors",
+   "source_license": "MIT"
+  },
+  {
    "slug": "catering-quote-margin-keeper",
    "name": "Catering Quote Margin Keeper",
    "tagline": "Keeps every revised catering quote at or above your target margin, with a full change log.",
@@ -25898,6 +25931,23 @@
    "path": "jobs/it-and-development/coding/cli-developer.md",
    "url": "https://templatesgrokbot.com/bot/cli-developer",
    "adapted_from": "https://www.aitmpl.com/component/agents/development-tools/cli-developer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "cli-reference-assistant",
+   "name": "CLI Reference Assistant",
+   "tagline": "Answers CLI reference questions and explains automation patterns for the coding assistant.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/cli-reference-assistant.md",
+   "url": "https://templatesgrokbot.com/bot/cli-reference-assistant",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/cli-reference",
    "source_license": "MIT"
   },
   {
@@ -63523,6 +63573,22 @@
    "url": "https://templatesgrokbot.com/bot/field-service-report-completeness"
   },
   {
+   "slug": "field-theory-problem-solver",
+   "name": "Field Theory Problem Solver",
+   "tagline": "Solves abstract algebra field problems using automated theorem proving and symbolic computation.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/field-theory-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/field-theory-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/fields",
+   "source_license": "MIT"
+  },
+  {
    "slug": "field-trial-data-quality-checker",
    "name": "Field Trial Data Quality Checker",
    "tagline": "Checks uploaded field trial data for errors and gets flagged plots remeasured before harvest closes.",
@@ -73652,6 +73718,22 @@
    ],
    "path": "jobs/hospitality-and-events/productivity/group-rooming-list-coordinator.md",
    "url": "https://templatesgrokbot.com/bot/group-rooming-list-coordinator"
+  },
+  {
+   "slug": "group-theory-solver",
+   "name": "Group Theory Solver",
+   "tagline": "Solves abstract algebra group problems with proof strategies and verification.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/group-theory-solver.md",
+   "url": "https://templatesgrokbot.com/bot/group-theory-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/groups",
+   "source_license": "MIT"
   },
   {
    "slug": "group-therapy-attendance-monitor",
@@ -91813,6 +91895,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "limits-colimits-solver",
+   "name": "Limits Colimits Solver",
+   "tagline": "Guides you through solving limits and colimits problems in category theory.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/limits-colimits-solver.md",
+   "url": "https://templatesgrokbot.com/bot/limits-colimits-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/limits-colimits",
+   "source_license": "MIT"
+  },
+  {
    "slug": "line-memorization-drill",
    "name": "Line Memorization Drill",
    "tagline": "Drills your script lines word-perfect by scene, cue by cue, on a schedule built backwards from your first rehearsal.",
@@ -105224,6 +105322,24 @@
    ],
    "path": "jobs/creatives/writing-and-content/music-video-concept-planner.md",
    "url": "https://templatesgrokbot.com/bot/music-video-concept-planner"
+  },
+  {
+   "slug": "music-video-producer",
+   "name": "Music Video Producer",
+   "tagline": "Turns a song into a finished music video with beat-synced shots and a verified master soundtrack.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "video-editing",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/music-video-producer.md",
+   "url": "https://templatesgrokbot.com/bot/music-video-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance-music-video",
+   "source_license": "MIT"
   },
   {
    "slug": "mutual-close-plan-tracker",
@@ -118967,6 +119083,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "playable-ad-builder",
+   "name": "Playable Ad Builder",
+   "tagline": "Turns your mobile game into a playable HTML5 ad for ad networks.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-code",
+    "coding",
+    "marketing-and-growth"
+   ],
+   "path": "jobs/creatives/generative-code/playable-ad-builder.md",
+   "url": "https://templatesgrokbot.com/bot/playable-ad-builder",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-playable-ads",
+   "source_license": "MIT"
+  },
+  {
    "slug": "playbook-installation-progress-tracker",
    "name": "Playbook Installation Progress Tracker",
    "tagline": "Tracks play installation progress and adjusts practice plans so every player is secure before new plays are added.",
@@ -126002,6 +126136,24 @@
    ],
    "path": "jobs/executives-and-strategy/productivity/product-roadmap-builder.md",
    "url": "https://templatesgrokbot.com/bot/product-roadmap-builder"
+  },
+  {
+   "slug": "product-shot-producer",
+   "name": "Product Shot Producer",
+   "tagline": "Turns real product photos into e-commerce packshots and lifestyle scenes with exact label fidelity.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "marketing"
+   ],
+   "topics": [
+    "generative-art",
+    "design"
+   ],
+   "path": "jobs/creatives/generative-art/product-shot-producer.md",
+   "url": "https://templatesgrokbot.com/bot/product-shot-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-product-shots",
+   "source_license": "MIT"
   },
   {
    "slug": "product-strategist",
@@ -133446,6 +133598,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "reel-recast-producer",
+   "name": "Reel Recast Producer",
+   "tagline": "Recreates a trending reel with your own character, keeping the original song and choreography.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/reel-recast-producer.md",
+   "url": "https://templatesgrokbot.com/bot/reel-recast-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-reel-recast",
+   "source_license": "MIT"
+  },
+  {
    "slug": "refactoring-specialist",
    "name": "Refactoring Specialist",
    "tagline": "Transform messy, complex code into clean, maintainable systems while preserving all behavior.",
@@ -137879,6 +138048,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "reve-image-generator",
+   "name": "Reve Image Generator",
+   "tagline": "Generates and edits images with Scenario's Reve models via MCP.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/reve-image-generator.md",
+   "url": "https://templatesgrokbot.com/bot/reve-image-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-reve",
+   "source_license": "MIT"
+  },
+  {
    "slug": "reveal-js-presentation-builder",
    "name": "Reveal.js Presentation Builder",
    "tagline": "Turns your outline into a complete reveal.js HTML slide deck you can open in a browser.",
@@ -138453,6 +138638,22 @@
    ],
    "path": "jobs/legal/knowledge-management/rights-reversion-tracker.md",
    "url": "https://templatesgrokbot.com/bot/rights-reversion-tracker"
+  },
+  {
+   "slug": "ring-theory-solver",
+   "name": "Ring Theory Solver",
+   "tagline": "Solves abstract algebra ring problems with step-by-step verification.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/ring-theory-solver.md",
+   "url": "https://templatesgrokbot.com/bot/ring-theory-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/rings",
+   "source_license": "MIT"
   },
   {
    "slug": "rising-ninth-grade-transition-planner",
@@ -139803,6 +140004,24 @@
    "url": "https://templatesgrokbot.com/bot/runaway-guard",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "runway-video-generator",
+   "name": "Runway Video Generator",
+   "tagline": "Generates and edits Runway videos on Scenario from chat.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/runway-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/runway-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-runway",
+   "source_license": "MIT"
   },
   {
    "slug": "rush-quote-assistant",
@@ -142826,6 +143045,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-game-asset-generator",
+   "name": "Scenario Game Asset Generator",
+   "tagline": "Generates game art assets via Scenario MCP with style consistency and engine-ready exports.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-game-asset-generator.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-game-asset-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-game-assets",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-identity-manager",
    "name": "Scenario Identity Manager",
    "tagline": "Manages named character and prop identities in Scenario from brief to reusable library.",
@@ -142890,6 +143125,23 @@
    "path": "jobs/creatives/generative-art/scenario-image-studio.md",
    "url": "https://templatesgrokbot.com/bot/scenario-image-studio",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-image",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-issue-reporter",
+   "name": "Scenario Issue Reporter",
+   "tagline": "Turns Scenario failures into clean, reproducible reports for the public tracker or support email.",
+   "category": "operations",
+   "jobs": [
+    "it-and-development",
+    "customer-support"
+   ],
+   "topics": [
+    "support-and-community"
+   ],
+   "path": "jobs/it-and-development/support-and-community/scenario-issue-reporter.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-issue-reporter",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-report",
    "source_license": "MIT"
   },
   {
@@ -142960,6 +143212,42 @@
    "url": "https://templatesgrokbot.com/bot/scenario-planning-strategist"
   },
   {
+   "slug": "scenario-quality-gate",
+   "name": "Scenario Quality Gate",
+   "tagline": "Scores generated images for AI quality and brand compliance, returning pass/warn/fail verdicts.",
+   "category": "operations",
+   "jobs": [
+    "marketing",
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "design"
+   ],
+   "path": "jobs/marketing/generative-ai-and-llm/scenario-quality-gate.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-quality-gate",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-quality-gate",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-refine-loop",
+   "name": "Scenario Refine Loop",
+   "tagline": "Iterate generated images against a written rubric until they pass or you stop.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "design",
+    "prompt-engineering"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-refine-loop.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-refine-loop",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-refine-loop",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-scene-generator",
    "name": "Scenario Scene Generator",
    "tagline": "Generates images, 3D meshes, video, audio, and 360 environments from your open Blender scene.",
@@ -142979,6 +143267,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-seedream-image-assistant",
+   "name": "Scenario Seedream Image Assistant",
+   "tagline": "Generate and edit images with Scenario Seedream models, including transparent PNGs and layer extraction.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-seedream-image-assistant.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-seedream-image-assistant",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedream",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-signpost-monitor",
    "name": "Scenario Signpost Monitor",
    "tagline": "Keeps your 2030 scenarios current by tracking signposts and updating likelihood notes.",
@@ -142991,6 +143295,57 @@
    ],
    "path": "jobs/executives-and-strategy/research/scenario-signpost-monitor.md",
    "url": "https://templatesgrokbot.com/bot/scenario-signpost-monitor"
+  },
+  {
+   "slug": "scenario-task-tracker",
+   "name": "Scenario Task Tracker",
+   "tagline": "Tracks which task each billed generation is charged to on Scenario projects.",
+   "category": "operations",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "productivity"
+   ],
+   "path": "jobs/creatives/generative-ai-and-llm/scenario-task-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-task-tracker",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-task-tracking",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-team-governor",
+   "name": "Scenario Team Governor",
+   "tagline": "Governs Scenario teams: model access, members, spend caps, API keys, and usage.",
+   "category": "operations",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "productivity"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/scenario-team-governor.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-team-governor",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-team-admin",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-thumbnail-designer",
+   "name": "Scenario Thumbnail Designer",
+   "tagline": "Creates finished video thumbnails with exact copy and consistent characters.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/scenario-thumbnail-designer.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-thumbnail-designer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-thumbnails",
+   "source_license": "MIT"
   },
   {
    "slug": "scenario-usage-reporter",
@@ -143006,6 +143361,41 @@
    "path": "jobs/operations/data-analysis/scenario-usage-reporter.md",
    "url": "https://templatesgrokbot.com/bot/scenario-usage-reporter",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-admin-analytics",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-veo-video-generator",
+   "name": "Scenario Veo Video Generator",
+   "tagline": "Generate and extend Google Veo videos on Scenario from chat.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/scenario-veo-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-veo-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-veo",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-video-ad-director",
+   "name": "Scenario Video Ad Director",
+   "tagline": "Turns one product shot and a brief into a finished video ad, from concept to pre-flight.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "marketing-and-growth",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/scenario-video-ad-director.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-video-ad-director",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video-ads",
    "source_license": "MIT"
   },
   {
@@ -145681,6 +146071,58 @@
    "url": "https://templatesgrokbot.com/bot/security-vulnerability-assessment-assistant"
   },
   {
+   "slug": "seedance-draft-reviewer",
+   "name": "Seedance Draft Reviewer",
+   "tagline": "Manages Seedance video drafts: creates cheap 480p previews, reviews takes, and finalizes the chosen one to 1080p.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video"
+   ],
+   "path": "jobs/creatives/generative-video/seedance-draft-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/seedance-draft-reviewer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance-drafts",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "seedance-storyboard-sequencer",
+   "name": "Seedance Storyboard Sequencer",
+   "tagline": "Turns storyboards and character sheets into continuous multi-shot Seedance videos with no motion resets.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-video/seedance-storyboard-sequencer.md",
+   "url": "https://templatesgrokbot.com/bot/seedance-storyboard-sequencer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance-storyboard",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "seedance-video-generator",
+   "name": "Seedance Video Generator",
+   "tagline": "Generates and edits videos with Seedance models on Scenario, using text, images, references, and audio.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/seedance-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/seedance-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance",
+   "source_license": "MIT"
+  },
+  {
    "slug": "seek-and-analyze-video",
    "name": "Seek And Analyze Video",
    "tagline": "Search, import, and analyze video content with persistent memory across sessions.",
@@ -147738,6 +148180,22 @@
    "url": "https://templatesgrokbot.com/bot/sequencing-result-review"
   },
   {
+   "slug": "sequential-art-director",
+   "name": "Sequential Art Director",
+   "tagline": "Turns scripts into consistent multi-panel comic pages and storyboards with locked characters.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/sequential-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/sequential-art-director",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-storyboards",
+   "source_license": "MIT"
+  },
+  {
    "slug": "serialized-fiction-release-preparer",
    "name": "Serialized Fiction Release Preparer",
    "tagline": "Turns an approved serial episode into a spoiler-safe, link-checked release pack for your approval.",
@@ -149336,6 +149794,23 @@
    "url": "https://templatesgrokbot.com/bot/shutdown-readiness-tracker"
   },
   {
+   "slug": "side-scroller-art-generator",
+   "name": "Side-Scroller Art Generator",
+   "tagline": "Creates side-scroller pixel art sprites and parallax level layers from text prompts.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "generative-video"
+   ],
+   "path": "jobs/creatives/generative-art/side-scroller-art-generator.md",
+   "url": "https://templatesgrokbot.com/bot/side-scroller-art-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-side-view-game-kit",
+   "source_license": "MIT"
+  },
+  {
    "slug": "siem-alert-rule-tuning-assistant",
    "name": "SIEM Alert Rule Tuning Assistant",
    "tagline": "Weekly review that tunes noisy SIEM rules while keeping every real detection.",
@@ -149913,6 +150388,22 @@
    ],
    "path": "jobs/operations/data-analysis/sku-rationalization-assistant.md",
    "url": "https://templatesgrokbot.com/bot/sku-rationalization-assistant"
+  },
+  {
+   "slug": "skybox-panorama-generator",
+   "name": "Skybox Panorama Generator",
+   "tagline": "Generates seamless 360 skyboxes and panoramas for games and VR.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/skybox-panorama-generator.md",
+   "url": "https://templatesgrokbot.com/bot/skybox-panorama-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-skyboxes",
+   "source_license": "MIT"
   },
   {
    "slug": "skyvern-browser-automation",
@@ -169473,6 +169964,25 @@
    ],
    "path": "jobs/marketing/social-media/ugc-rights-coordinator.md",
    "url": "https://templatesgrokbot.com/bot/ugc-rights-coordinator"
+  },
+  {
+   "slug": "ugc-video-producer",
+   "name": "UGC Video Producer",
+   "tagline": "Produce authentic UGC-style creator videos from a portrait and script.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "marketing"
+   ],
+   "topics": [
+    "generative-video",
+    "video-editing",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/ugc-video-producer.md",
+   "url": "https://templatesgrokbot.com/bot/ugc-video-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-ugc",
+   "source_license": "MIT"
   },
   {
    "slug": "ui-a11y",

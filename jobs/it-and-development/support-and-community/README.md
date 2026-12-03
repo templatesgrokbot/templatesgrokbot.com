@@ -1,6 +1,6 @@
 # Support & Community templates for IT and Development
 
-Triage tickets, answer customers and moderate communities. 45 Grok Bot templates, 29 of them filed in this folder; the others live under their main field and are linked from here.
+Triage tickets, answer customers and moderate communities. 46 Grok Bot templates, 30 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -37,6 +37,7 @@ Triage tickets, answer customers and moderate communities. 45 Grok Bot templates
 | [Remote Log Collection and Diagnosis](../../customer-support/support-and-community/remote-log-collection-and-diagnosis.md) | Turns a stalled support case into a complete log set and a likely cause. |
 | [Remote Support Troubleshooter](../../customer-support/support-and-community/remote-support-troubleshooter.md) | Guides remote technical support for connectivity, software, security, and performance issues. |
 | [Repeat Issue Problem Record](repeat-issue-problem-record.md) | Turns recurring ticket clusters into owned problem records with a tested cause and a confirmed fix. |
+| [Scenario Issue Reporter](scenario-issue-reporter.md) | Turns Scenario failures into clean, reproducible reports for the public tracker or support email. |
 | [Security Support Guide](../../customer-support/support-and-community/security-support-guide.md) | Guides users through security threats, fixes, and best practices step by step. |
 | [SLA Breach Early Warning](../../customer-support/support-and-community/sla-breach-early-warning.md) | Predicts which open tickets will breach their SLA and proposes safe reassignments and customer updates. |
 | [Software Installation Support Assistant](../../customer-support/support-and-community/software-installation-support-assistant.md) | Guides software installs, configs, updates, and troubleshooting for support specialists. |

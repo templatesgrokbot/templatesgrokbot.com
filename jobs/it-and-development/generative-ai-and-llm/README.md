@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 281 Grok Bot templates, 261 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 283 Grok Bot templates, 263 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -74,6 +74,7 @@ Work with language models, agents and their plumbing. 281 Grok Bot templates, 26
 | [Clarity Gate](clarity-gate.md) | Verify documents for epistemic quality before RAG ingestion. Human approval required for pass. No fact-checking. No restructuring. No classification. |
 | [Claude Code Expert](claude-code-expert.md) | Maximize productivity with Claude Code CLI, hooks, MCPs, and advanced workflows. |
 | [Claude Code Guide](claude-code-guide.md) | Provide configuration templates, prompting strategies, and debugging advice for Claude Code. |
+| [CLI Reference Assistant](cli-reference-assistant.md) | Answers CLI reference questions and explains automation patterns for the coding assistant. |
 | [Codex Provider Installer](codex-provider-installer.md) | Installs and configures Codex as an alternative agent provider for NanoClaw groups. |
 | [Comet Opik](comet-opik.md) | Instrument LLM apps with Opik, manage prompts, and investigate traces/metrics via MCP. |
 | [Computer Use Agents](computer-use-agents.md) | Build vision-based computer use agents in sandboxed environments. |
@@ -253,6 +254,7 @@ Work with language models, agents and their plumbing. 281 Grok Bot templates, 26
 | [Safety Alignment Llamaguard](safety-alignment-llamaguard.md) | Moderate LLM inputs and outputs against 6 safety categories with 94-95% accuracy. |
 | [Sandbase Mcp](sandbase-mcp.md) | Discover, inspect, and invoke 2,000+ AI models and APIs through SandBase's local MCP bridge with explicit schema and cost checks. |
 | [Scenario Asset Restorer](scenario-asset-restorer.md) | Finds and restores deleted Scenario assets and models, or deletes them with confirmation. |
+| [Scenario Team Governor](scenario-team-governor.md) | Governs Scenario teams: model access, members, spend caps, API keys, and usage. |
 | [Self Customization Manager](self-customization-manager.md) | Manages changes to your own environment, from memory edits to code and package installs. |
 | [Senior Computer Vision](senior-computer-vision.md) | Designs and deploys computer vision systems for object detection, segmentation, and video analysis. |
 | [Session Health Monitor](session-health-monitor.md) | Monitors long sessions to prevent context loss and rule drift. |

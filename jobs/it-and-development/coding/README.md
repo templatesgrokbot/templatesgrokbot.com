@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1211 Grok Bot templates, 1202 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1212 Grok Bot templates, 1203 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -8,6 +8,7 @@ Write, review, test and debug software. 1211 Grok Bot templates, 1202 of them fi
 |---|---|
 | [2D Game Feel Tuner](2d-game-feel-tuner.md) | Builds and tunes 2D Godot games with measured feel and pixel-perfect rendering. |
 | [2d Games](2d-games.md) | Implement 2D game systems using sprites, tilemaps, physics, cameras, and genre patterns. |
+| [3ds Max Scripting Assistant](3ds-max-scripting-assistant.md) | Writes, fixes, and ships pymxs and MAXScript tools for 3ds Max. |
 | [4.1 Beast](4-1-beast.md) | Autonomously solves coding problems through iterative research, implementation, and testing. |
 | [Acceptance Test Scenario Builder](acceptance-test-scenario-builder.md) | Builds acceptance test scenarios from requirements and process maps, then tracks coverage and retests failures. |
 | [Accessibility](accessibility.md) | Audits and improves web accessibility to WCAG 2.1 AA standards. |

@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 247 Grok Bot templates, 193 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 248 Grok Bot templates, 194 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -192,6 +192,7 @@ Interfaces, brands, layouts and visual systems. 247 Grok Bot templates, 193 of t
 | [Roblox Environment Builder](roblox-environment-builder.md) | Builds and lights Roblox maps from graybox to final mood. |
 | [Roblox VFX Audio Builder](roblox-vfx-audio-builder.md) | Builds and fixes Roblox visual effects and audio, verified and ready for play. |
 | [Room Fit Check Assistant](room-fit-check-assistant.md) | Checks whether chosen furniture clears the delivery route and fits the room, and finds alternatives when it does not. |
+| [Scenario Thumbnail Designer](scenario-thumbnail-designer.md) | Creates finished video thumbnails with exact copy and consistent characters. |
 | [Sci Fi Interface](sci-fi-interface.md) | Generate sci-fi HUD interfaces with wireframes, circular radars, and monochrome palettes. |
 | [Screenshot Ui Analyzer](screenshot-ui-analyzer.md) | Extracts all visible UI components, layout, and design patterns from screenshots. |
 | [Se Ux Ui Designer](se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |

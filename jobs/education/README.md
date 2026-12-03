@@ -1,6 +1,6 @@
 # Grok Bot templates for Education
 
-Teachers, trainers and students. **460 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Teachers, trainers and students. **461 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,7 +11,7 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 
 | Kind of work | Templates |
 |---|---:|
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 174 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 175 |
 | [Productivity](productivity/README.md) | 93 |
 | [Data Analysis](data-analysis/README.md) | 47 |
 | [Writing & Content](writing-and-content/README.md) | 39 |
@@ -43,9 +43,9 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 | [Quiz Maker](teaching-and-tutoring/quiz-maker.md) | Creates quizzes and grades answers with explanations. |
 | [Warren Buffett](teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
 | [Question Generation Assistant](teaching-and-tutoring/question-generation-assistant.md) | Generates diverse questions for quizzes, exams, and classroom activities. |
-| [Demonstrate Understanding](teaching-and-tutoring/demonstrate-understanding.md) | Validates your understanding of code and design through guided questioning. |
+| [Digital Teaching Tools Assistant](teaching-and-tutoring/digital-teaching-tools-assistant.md) | Helps primary teachers plan, run, and assess digital lessons with tools and resources. |
 
-[All 174 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+[All 175 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Productivity
 
@@ -57,8 +57,8 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 | [Course Scheduling Assistant](productivity/course-scheduling-assistant.md) | Automates course scheduling, recommendations, and updates for teaching assistants. |
 | [Daily Elementary Classroom Manager](productivity/daily-elementary-classroom-manager.md) | Manages daily classroom routines, behavior, and parent communication for elementary teachers. |
 | [School Facility Coordinator](productivity/school-facility-coordinator.md) | Central hub for school facility management, from maintenance to emergency prep. |
-| [Training Budget Optimizer](productivity/training-budget-optimizer.md) | Optimizes training budgets by researching costs, analyzing ROI, and planning savings for Training Coordinators. |
 | [Instructor Lifecycle Manager](productivity/instructor-lifecycle-manager.md) | Manages instructor hiring, scheduling, evaluation, and development for training coordinators. |
+| [Training Budget Optimizer](productivity/training-budget-optimizer.md) | Optimizes training budgets by researching costs, analyzing ROI, and planning savings for Training Coordinators. |
 
 [All 93 Productivity templates →](productivity/README.md)
 
@@ -70,8 +70,8 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 | [School Budget Analysis Assistant](data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
 | [Training Effectiveness Evaluator](data-analysis/training-effectiveness-evaluator.md) | Evaluates training effectiveness from surveys to ROI and builds reports, dashboards, and presentations. |
 | [Attendance Analysis Assistant](data-analysis/attendance-analysis-assistant.md) | Turns attendance records into reports, insights, and intervention plans for school principals. |
-| [Training Needs Analysis Assistant](data-analysis/training-needs-analysis-assistant.md) | Turns training data into a prioritized plan for closing strength gaps. |
 | [Academic Research Data Analyst](data-analysis/academic-research-data-analyst.md) | Cleans, analyzes, visualizes, and interprets academic research data for teaching assistants. |
+| [Training Needs Analysis Assistant](data-analysis/training-needs-analysis-assistant.md) | Turns training data into a prioritized plan for closing strength gaps. |
 | [eLearning Feedback Analyzer](data-analysis/elearning-feedback-analyzer.md) | Turns eLearning user feedback into categorized insights, prioritized fixes, and clear reports. |
 | [Training Feedback Action Planner](data-analysis/training-feedback-action-planner.md) | Evaluates training effectiveness and turns feedback into improvement plans. |
 
@@ -88,7 +88,7 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 | [Parent Communication Drafter](writing-and-content/parent-communication-drafter.md) | Drafts all parent communication for elementary teachers, from welcome letters to end-of-year reflections. |
 | [Latex Paper Conversion](../science-and-research/writing-and-content/latex-paper-conversion.md) | Automates LaTeX paper conversion between publisher templates. |
 | [Training Material Creator](../operations/writing-and-content/training-material-creator.md) | Creates complete, standards-compliant training materials from research to assessment. |
-| [Training Content Development Assistant](../human-resources/writing-and-content/training-content-development-assistant.md) | Builds tailored training content from needs analysis to onboarding for HR teams. |
+| [Cover Letter Generator](../human-resources/writing-and-content/cover-letter-generator.md) | Generates personalized cover letters from a resume and job description. |
 
 [All 39 Writing & Content templates →](writing-and-content/README.md)
 
@@ -126,8 +126,8 @@ Teachers, trainers and students. **460 ready-made Grok Bot templates** for this 
 
 | Template | What it does |
 |---|---|
-| [School Library Operations Manager](knowledge-management/school-library-operations-manager.md) | Manages the school library end-to-end, from cataloging and events to budget and policy. |
 | [Wiki Onboarding](../it-and-development/knowledge-management/wiki-onboarding.md) | Generate two onboarding documents for any codebase, from principal-level to zero-to-hero. |
+| [School Library Operations Manager](knowledge-management/school-library-operations-manager.md) | Manages the school library end-to-end, from cataloging and events to budget and policy. |
 | [Course Resource Link Repair](knowledge-management/course-resource-link-repair.md) | Checks every course resource link weekly and stages repairs for broken or off-topic content. |
 | [Educational Resource Curator](knowledge-management/educational-resource-curator.md) | Curates, evaluates, and organizes educational resources for eLearning developers. |
 | [Course Version Change Notifier](knowledge-management/course-version-change-notifier.md) | Compares course versions, logs every change, and drafts notices for the people affected. |

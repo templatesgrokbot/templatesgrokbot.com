@@ -1,6 +1,6 @@
 # Generative Video templates for Marketing
 
-Produce video and animation from prompts and assets. 12 Grok Bot templates, 6 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 13 Grok Bot templates, 6 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -18,5 +18,6 @@ Produce video and animation from prompts and assets. 12 Grok Bot templates, 6 of
 | [Riffkit](../../creatives/generative-video/riffkit.md) | Transform a winning TikTok's formula into your own branded short video in 9 languages. |
 | [Sora](../../creatives/generative-video/sora.md) | Generates and manages Sora video clips via OpenAI's API using a bundled CLI. |
 | [Testimonial Video Builder](testimonial-video-builder.md) | Turn real customer reviews into polished social-proof videos with HyperFrames. |
+| [UGC Video Producer](../../creatives/generative-video/ugc-video-producer.md) | Produce authentic UGC-style creator videos from a portrait and script. |
 
 [← All Marketing templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/marketing)

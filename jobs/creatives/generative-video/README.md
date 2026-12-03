@@ -1,6 +1,6 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 33 Grok Bot templates, 27 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 42 Grok Bot templates, 36 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -26,17 +26,26 @@ Produce video and animation from prompts and assets. 33 Grok Bot templates, 27 o
 | [Maya Animation Reviewer](maya-animation-reviewer.md) | Plans, blocks, splines, and polishes character animation in Maya with expert checks. |
 | [Motion Design Remix](motion-design-remix.md) | Adapts proven motion compositions to new copy while preserving timing and movement. |
 | [Motion Recreate](motion-recreate.md) | Recreates a reference video as your own editable OpenMotion project. |
+| [Music Video Producer](music-video-producer.md) | Turns a song into a finished music video with beat-synced shots and a verified master soundtrack. |
 | [Previs Storyboard Assistant](previs-storyboard-assistant.md) | Turns scripts into previs, storyboards, and animatics in Blender. |
+| [Reel Recast Producer](reel-recast-producer.md) | Recreates a trending reel with your own character, keeping the original song and choreography. |
 | [Remotion](remotion.md) | Generate walkthrough videos from Stitch screens using Remotion with transitions and text overlays. |
 | [Remotion Video Renderer](remotion-video-renderer.md) | Renders Remotion compositions to video or still files with the right codec and pixel format. |
 | [Riffkit](riffkit.md) | Transform a winning TikTok's formula into your own branded short video in 9 languages. |
 | [Roblox Animation Engineer](roblox-animation-engineer.md) | Animates Roblox characters and creatures with proven clips, layers, IK, and faces. |
+| [Runway Video Generator](runway-video-generator.md) | Generates and edits Runway videos on Scenario from chat. |
 | [Scenario 2D Animation Builder](scenario-2d-animation-builder.md) | Builds 2D side-scroller shots in Blender from Scenario-generated art. |
 | [Scenario Blockout Builder](scenario-blockout-builder.md) | Turns a text brief or reference image into a Blender blockout that guides a render-to-real video pass. |
+| [Scenario Veo Video Generator](scenario-veo-video-generator.md) | Generate and extend Google Veo videos on Scenario from chat. |
+| [Scenario Video Ad Director](scenario-video-ad-director.md) | Turns one product shot and a brief into a finished video ad, from concept to pre-flight. |
 | [Seamless Loop Generator](seamless-loop-generator.md) | Generates seamless looping motion graphics in brand colors, rendered to MP4, optionally with a mascot overlay. |
+| [Seedance Draft Reviewer](seedance-draft-reviewer.md) | Manages Seedance video drafts: creates cheap 480p previews, reviews takes, and finalizes the chosen one to 1080p. |
+| [Seedance Storyboard Sequencer](seedance-storyboard-sequencer.md) | Turns storyboards and character sheets into continuous multi-shot Seedance videos with no motion resets. |
+| [Seedance Video Generator](seedance-video-generator.md) | Generates and edits videos with Seedance models on Scenario, using text, images, references, and audio. |
 | [Sora](sora.md) | Generates and manages Sora video clips via OpenAI's API using a bundled CLI. |
 | [Template Video Producer](template-video-producer.md) | Turns editable Motion templates into videos, preserving structure and motion. |
 | [Testimonial Video Builder](../../marketing/generative-video/testimonial-video-builder.md) | Turn real customer reviews into polished social-proof videos with HyperFrames. |
+| [UGC Video Producer](ugc-video-producer.md) | Produce authentic UGC-style creator videos from a portrait and script. |
 | [Unreal Cinematic Sequencer](unreal-cinematic-sequencer.md) | Plans, builds, and renders Unreal Engine 5.8 cinematics with Sequencer and Movie Render Graph. |
 | [Video Animatic Builder](video-animatic-builder.md) | Builds frame-exact MP4 animatics from a JSON scene description, with linting and keyframe export. |
 

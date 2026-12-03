@@ -1,6 +1,6 @@
 # Support & Community templates for Customer Support
 
-Triage tickets, answer customers and moderate communities. 128 Grok Bot templates, 95 of them filed in this folder; the others live under their main field and are linked from here.
+Triage tickets, answer customers and moderate communities. 129 Grok Bot templates, 95 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -101,6 +101,7 @@ Triage tickets, answer customers and moderate communities. 128 Grok Bot template
 | [Return and Refund Support Assistant](return-and-refund-support-assistant.md) | Handles customer returns and refunds from start to finish, with policy checks and escalation when needed. |
 | [Returns Reverse Logistics](../../operations/support-and-community/returns-reverse-logistics.md) | Manage the full product return lifecycle with inspection, disposition, and fraud detection. |
 | [Saved Reply Audit Assistant](saved-reply-audit-assistant.md) | Audits saved replies against current help pages and drafts corrections for approval. |
+| [Scenario Issue Reporter](../../it-and-development/support-and-community/scenario-issue-reporter.md) | Turns Scenario failures into clean, reproducible reports for the public tracker or support email. |
 | [Security Support Guide](security-support-guide.md) | Guides users through security threats, fixes, and best practices step by step. |
 | [Service Call Triage Assistant](service-call-triage-assistant.md) | Reads customer problem descriptions, narrows likely causes, and prepares bookings for electricians. |
 | [SLA Breach Early Warning](sla-breach-early-warning.md) | Predicts which open tickets will breach their SLA and proposes safe reassignments and customer updates. |

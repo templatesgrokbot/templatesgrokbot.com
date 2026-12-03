@@ -1,6 +1,6 @@
 # Generative Code templates for Creatives
 
-Scaffold apps, components and whole projects from a brief. 47 Grok Bot templates, 24 of them filed in this folder; the others live under their main field and are linked from here.
+Scaffold apps, components and whole projects from a brief. 48 Grok Bot templates, 25 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -35,6 +35,7 @@ Scaffold apps, components and whole projects from a brief. 47 Grok Bot templates
 | [Motion Canvas](../../it-and-development/generative-code/motion-canvas.md) | Sets up and troubleshoots Motion Canvas projects for programmatic video creation with TypeScript. |
 | [NYT Frame Chart Maker](../../writers/generative-code/nyt-frame-chart-maker.md) | Turns your data into a New York Times-style single-frame or animated chart for video or social cards. |
 | [Pixel Animation Frame Maker](pixel-animation-frame-maker.md) | Generates retro pixel-art educational animation frames as looping CSS for video capture. |
+| [Playable Ad Builder](playable-ad-builder.md) | Turns your mobile game into a playable HTML5 ad for ad networks. |
 | [Premium 3d Website](../../it-and-development/generative-code/premium-3d-website.md) | Build premium 3D websites with custom WebGL shaders, post-processing, and physics interactions. |
 | [Product Launch Email Builder](../../marketing/generative-code/product-launch-email-builder.md) | Builds a 600px single-column HTML product launch email with table fallback. |
 | [Remotion Best Practices](../../it-and-development/generative-code/remotion-best-practices.md) | Explain Remotion best practices by referencing rule files without writing code. |

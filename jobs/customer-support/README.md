@@ -1,6 +1,6 @@
 # Grok Bot templates for Customer Support
 
-Answering, routing and resolving customer requests. **264 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Answering, routing and resolving customer requests. **265 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,7 +11,7 @@ Answering, routing and resolving customer requests. **264 ready-made Grok Bot te
 
 | Kind of work | Templates |
 |---|---:|
-| [Support & Community](support-and-community/README.md) | 128 |
+| [Support & Community](support-and-community/README.md) | 129 |
 | [Data Analysis](data-analysis/README.md) | 38 |
 | [Productivity](productivity/README.md) | 30 |
 | [Knowledge Management](knowledge-management/README.md) | 16 |
@@ -129,6 +129,7 @@ Answering, routing and resolving customer requests. **264 ready-made Grok Bot te
 | [Return and Refund Support Assistant](support-and-community/return-and-refund-support-assistant.md) | Handles customer returns and refunds from start to finish, with policy checks and escalation when needed. |
 | [Returns Reverse Logistics](../operations/support-and-community/returns-reverse-logistics.md) | Manage the full product return lifecycle with inspection, disposition, and fraud detection. |
 | [Saved Reply Audit Assistant](support-and-community/saved-reply-audit-assistant.md) | Audits saved replies against current help pages and drafts corrections for approval. |
+| [Scenario Issue Reporter](../it-and-development/support-and-community/scenario-issue-reporter.md) | Turns Scenario failures into clean, reproducible reports for the public tracker or support email. |
 | [Security Support Guide](support-and-community/security-support-guide.md) | Guides users through security threats, fixes, and best practices step by step. |
 | [Service Call Triage Assistant](support-and-community/service-call-triage-assistant.md) | Reads customer problem descriptions, narrows likely causes, and prepares bookings for electricians. |
 | [SLA Breach Early Warning](support-and-community/sla-breach-early-warning.md) | Predicts which open tickets will breach their SLA and proposes safe reassignments and customer updates. |

@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 72 Grok Bot templates, 67 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 80 Grok Bot templates, 75 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -57,17 +57,25 @@ Make images, illustrations and artwork. 72 Grok Bot templates, 67 of them filed 
 | [Patentfig](patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
 | [PATINA PBR Retexturer](patina-pbr-retexturer.md) | Repaint a 3D asset with PATINA PBR materials and render a before/after film. |
 | [Pet Sprite Sheet Creator](pet-sprite-sheet-creator.md) | Turns a text idea or reference photo into a ChatGPT or Codex pet sprite sheet and GIF. |
+| [Product Shot Producer](product-shot-producer.md) | Turns real product photos into e-commerce packshots and lifestyle scenes with exact label fidelity. |
 | [Rayden Use](rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
 | [Reddit Post Card Generator](reddit-post-card-generator.md) | Renders user stories into realistic Reddit post cards for video overlays and social sharing. |
+| [Reve Image Generator](reve-image-generator.md) | Generates and edits images with Scenario's Reve models via MCP. |
 | [Runapi Cli](runapi-cli.md) | Generate AI images, videos, and music via the RunAPI CLI. |
 | [Scenario Asset Analyst](scenario-asset-analyst.md) | Extracts captions, style descriptions, verdicts, and control maps from finished Scenario assets. |
+| [Scenario Game Asset Generator](scenario-game-asset-generator.md) | Generates game art assets via Scenario MCP with style consistency and engine-ready exports. |
 | [Scenario Identity Manager](scenario-identity-manager.md) | Manages named character and prop identities in Scenario from brief to reusable library. |
 | [Scenario Ideogram Image Assistant](scenario-ideogram-image-assistant.md) | Generate and edit images with exact in-image text, transparency, and character consistency via Scenario's Ideogram models. |
 | [Scenario Image Editor](scenario-image-editor.md) | Edits existing images on Scenario: upscale, grade, texture, reframe, resize, and more. |
 | [Scenario Image Studio](scenario-image-studio.md) | Generates and edits images via Scenario, respecting each model's exact limits. |
 | [Scenario Luma Image Generator](scenario-luma-image-generator.md) | Generate and edit images with Luma Uni-1 models on Scenario, using references and web grounding. |
+| [Scenario Refine Loop](scenario-refine-loop.md) | Iterate generated images against a written rubric until they pass or you stop. |
+| [Scenario Seedream Image Assistant](scenario-seedream-image-assistant.md) | Generate and edit images with Scenario Seedream models, including transparent PNGs and layer extraction. |
 | [Scientific Schematics](../../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
 | [Scroll Experience](scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
+| [Sequential Art Director](sequential-art-director.md) | Turns scripts into consistent multi-panel comic pages and storyboards with locked characters. |
+| [Side-Scroller Art Generator](side-scroller-art-generator.md) | Creates side-scroller pixel art sprites and parallax level layers from text prompts. |
+| [Skybox Panorama Generator](skybox-panorama-generator.md) | Generates seamless 360 skyboxes and panoramas for games and VR. |
 | [Slack Gif Creator](slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |
 | [Social Image Card Series](../../marketing/generative-art/social-image-card-series.md) | Turns an article or idea into a ready-to-post series of social media image cards. |
 | [Stability AI Image Bot](stability-ai.md) | Generate professional images via Stability AI: text-to-image, editing, and upscale. |
