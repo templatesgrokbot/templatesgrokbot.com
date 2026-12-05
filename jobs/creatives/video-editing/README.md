@@ -1,6 +1,6 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 43 Grok Bot templates, 41 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 46 Grok Bot templates, 44 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -26,6 +26,8 @@ Cut, caption and polish video. 43 Grok Bot templates, 41 of them filed in this f
 | [Rough Cut Assembly Planner](rough-cut-assembly-planner.md) | Turns transcripts and a script outline into a draft assembly list with takes, in and out points, and gap notes. |
 | [Royalty-Free Resource Finder](royalty-free-resource-finder.md) | Finds and organizes royalty-free images, music, footage, fonts, graphics, and more for video projects. |
 | [Scenario Ad Variants](../../marketing/video-editing/scenario-ad-variants.md) | Creates multiple ad variants from one source clip, preserving invariants and tracking each edit. |
+| [Scenario Video Assembler](scenario-video-assembler.md) | Assembles generated clips into finished videos on Scenario via MCP. |
+| [Scenario Video Editor](scenario-video-editor.md) | Edits existing Scenario footage with tool models: grading, cuts, keying, and more. |
 | [Screenstudio Alt](screenstudio-alt.md) | Auto-speed idle, zoom on clicks, overlay keys & cursor, export vertical from CLI. |
 | [Script Breakdown Analyst](script-breakdown-analyst.md) | Script breakdown assistant for video editors, turning scripts into production-ready breakdowns and edit insights. |
 | [Short Drama Editor](short-drama-editor.md) | Assembles produced short-drama shots into a final cut with edit notes and delivery specs. |
@@ -41,6 +43,7 @@ Cut, caption and polish video. 43 Grok Bot templates, 41 of them filed in this f
 | [Transition Effects Advisor](transition-effects-advisor.md) | Suggests and guides video transition effects to match your project's tone and flow. |
 | [Vertical Shorts Editor](vertical-shorts-editor.md) | Turns a local recording into a captioned 9:16 vertical short inside Palmier Pro. |
 | [Video Beat Timer](video-beat-timer.md) | Times video scripts beat-by-beat at 150/180 wpm and tells you exactly what to cut. |
+| [Video Color Grader](video-color-grader.md) | Color grade videos and stills with deterministic, editable looks and LUTs. |
 | [Video Compression Optimizer](video-compression-optimizer.md) | Optimizes video compression for quality, file size, and platform requirements. |
 | [Video Conform](video-conform.md) | Mixes voice-over and music, normalizes loudness, burns captions, and exports a QC-checked MP4. |
 | [Video Deliverable Versioning](video-deliverable-versioning.md) | Builds the version matrix, checks every render against spec, and drafts the delivery note for your approval. |

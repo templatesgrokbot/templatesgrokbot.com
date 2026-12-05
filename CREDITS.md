@@ -1,6 +1,6 @@
 # Credits
 
-4,395 of the 10,914 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
+4,425 of the 10,944 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
 
 Every adapted template also names its original (`adapted_from`) and its license (`source_license`) in its front matter, and links back here at the end of the file.
 
@@ -9,20 +9,20 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 1,845 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-sickn33-agentic-awesome-skills.md) |
 | [aitmpl.com](https://www.aitmpl.com) | 817 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md), [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/aitmpl-com.md) |
 | [github.com/bestagentkits/agency-skills](https://github.com/bestagentkits/agency-skills) | 306 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-bestagentkits-agency-skills.md) |
-| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 141 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-scenario-labs-skills.md) |
+| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 152 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-scenario-labs-skills.md) |
 | [github.com/OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) | 118 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-onewave-ai-claude-skills.md) |
 | [github.com/browser-act/skills](https://github.com/browser-act/skills) | 72 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-browser-act-skills.md) |
 | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 67 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-elementalsouls-claude-bughunter.md) |
 | [collectivebrain.de](https://collectivebrain.de) | 61 | [see the original](LICENSES/README.md) | [list](credits/collectivebrain-de.md) |
-| [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 54 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-alirezarezvani-claude-skills.md) |
+| [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 55 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-alirezarezvani-claude-skills.md) |
 | [github.com/claude-office-skills/skills](https://github.com/claude-office-skills/skills) | 52 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-claude-office-skills-skills.md) |
 | [github.com/nexu-io/html-anything](https://github.com/nexu-io/html-anything) | 49 | [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/github-com-nexu-io-html-anything.md) |
+| [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) | 49 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-parcadei-continuous-claude-v3.md) |
 | [github.com/nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 46 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-nanocoai-nanoclaw.md) |
 | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 43 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-zhaoxuya520-reverse-skill.md) |
 | [github.com/SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 40 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-snailsploit-claude-red.md) |
 | [github.com/michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | 36 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-michael-denyer-pstack-claude.md) |
 | [github.com/wshobson/agents](https://github.com/wshobson/agents) | 33 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-wshobson-agents.md) |
-| [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) | 32 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-parcadei-continuous-claude-v3.md) |
 | [github.com/whyashthakker/agent-skills-marketing](https://github.com/whyashthakker/agent-skills-marketing) | 25 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-whyashthakker-agent-skills-marketing.md) |
 | [github.com/jonathimer/devmarketing-skills](https://github.com/jonathimer/devmarketing-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-jonathimer-devmarketing-skills.md) |
 | [github.com/LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-lambdatest-agent-skills.md) |
@@ -47,13 +47,13 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/neondatabase/agent-skills](https://github.com/neondatabase/agent-skills) | 8 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-neondatabase-agent-skills.md) |
 | [github.com/czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills) | 7 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-czlonkowski-n8n-skills.md) |
 | [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) | 7 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-davepoon-buildwithclaude.md) |
+| [github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 7 | [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/github-com-google-elephant-goldfish-model.md) |
 | [github.com/JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 7 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-jimliu-baoyu-skills.md) |
 | [github.com/sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills) | 7 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-sanjay3290-ai-skills.md) |
 | [github.com/zxkane/aws-skills](https://github.com/zxkane/aws-skills) | 7 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-zxkane-aws-skills.md) |
 | [github.com/ChrisWiles/claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase) | 6 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-chriswiles-claude-code-showcase.md) |
 | [github.com/Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 6 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-egonex-ai-understand-anything.md) |
 | [github.com/fal-ai-community/skills](https://github.com/fal-ai-community/skills) | 6 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-fal-ai-community-skills.md) |
-| [github.com/google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 6 | [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/github-com-google-elephant-goldfish-model.md) |
 | [github.com/hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | 6 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-hyhmrright-brooks-lint.md) |
 | [github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 6 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-vercel-labs-agent-skills.md) |
 | [x.ai](https://x.ai) | 6 | [see the original](LICENSES/README.md) | [list](credits/x-ai.md) |

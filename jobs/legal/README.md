@@ -1,6 +1,6 @@
 # Grok Bot templates for Legal
 
-Contracts, research, compliance and review. **509 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Contracts, research, compliance and review. **510 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -16,7 +16,7 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 | [Productivity](productivity/README.md) | 49 |
 | [Data Analysis](data-analysis/README.md) | 35 |
 | [Knowledge Management](knowledge-management/README.md) | 30 |
-| [Writing & Content](writing-and-content/README.md) | 29 |
+| [Writing & Content](writing-and-content/README.md) | 30 |
 | [Office Tools](office-tools/README.md) | 24 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 11 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 8 |
@@ -39,9 +39,9 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 | [Incident Reporting Navigator](../it-and-development/security-and-compliance/incident-reporting-navigator.md) | Screens one security incident across EU reporting regimes and produces a cited notification map. |
 | [Regulatory Affairs Head](../operations/security-and-compliance/regulatory-affairs-head.md) | Manages regulatory strategy and submissions for HealthTech and MedTech devices. |
 | [Regulatory Compliance Review Assistant](../finance/security-and-compliance/regulatory-compliance-review-assistant.md) | Regulatory compliance review and monitoring for insurance risk analysts. |
-| [Incident Response Planning Assistant](security-and-compliance/incident-response-planning-assistant.md) | Guides compliance analysts through incident response planning, from detection to review. |
 | [Protected Disclosure Compass](security-and-compliance/protected-disclosure-compass.md) | Manages whistleblower policy, complaints, investigations, training, and compliance reporting. |
-| [Shipping Rule Compliance Drafts](../operations/security-and-compliance/shipping-rule-compliance-drafts.md) | Ensures shipping compliance by researching rules, drafting documents, and monitoring risks. |
+| [Incident Response Planning Assistant](security-and-compliance/incident-response-planning-assistant.md) | Guides compliance analysts through incident response planning, from detection to review. |
+| [Compliance and Regulatory Assistant](../management/security-and-compliance/compliance-and-regulatory-assistant.md) | Guides project managers through compliance research, documentation, audits, training, and regulatory updates. |
 
 [All 206 Security & Compliance templates →](security-and-compliance/README.md)
 
@@ -67,8 +67,8 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 | [Markitdown](../operations/productivity/markitdown.md) | Converts files and office documents to clean Markdown for LLM processing. |
 | [PDF Workflows](../operations/productivity/anthropic-pdf.md) | Manipulate PDFs: create, merge, split, OCR, fill forms, and extract content without Adobe. |
 | [Royalty and Rights Manager](../creatives/productivity/royalty-and-rights-manager.md) | Tracks royalties, licenses, and rights for vocal artists and singer-songwriters. |
-| [Inventor Disclosure Intake](productivity/inventor-disclosure-intake.md) | Reads inventor disclosures, finds the gaps, and drafts the questions and filing recommendation for your approval. |
 | [Refusal Reasons Analysis Planner](productivity/refusal-reasons-analysis-planner.md) | Turns a refusal letter into a ranked route plan with deadlines and evidence, ready for your approval. |
+| [Inventor Disclosure Intake](productivity/inventor-disclosure-intake.md) | Reads inventor disclosures, finds the gaps, and drafts the questions and filing recommendation for your approval. |
 | [Immigration Appeal Deadline Tracker](productivity/immigration-appeal-deadline-tracker.md) | Tracks every appeal deadline and warns you early when tasks slip, before you file. |
 | [Transcript Delivery Package Checker](productivity/transcript-delivery-package-checker.md) | Checks every court transcript delivery package against the order before it goes out. |
 | [Clerkship Application Tracker](productivity/clerkship-application-tracker.md) | Keeps every judicial clerkship application complete, correctly named and submitted on time. |
@@ -80,8 +80,8 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 | Template | What it does |
 |---|---|
 | [Azure Ai Contentunderstanding Py](../it-and-development/data-analysis/azure-ai-contentunderstanding-py.md) | Extract structured content from documents, images, audio, and video using Azure AI. |
-| [Vendor Performance Analyst](data-analysis/vendor-performance-analyst.md) | Analyzes vendor performance, drafts reports, and prepares reviews for contract administrators. |
 | [Deal Room Risk Analyst](../finance/data-analysis/deal-room-risk-analyst.md) | Analyzes deal room documents to deliver due diligence, risk scoring, and negotiation recommendations. |
+| [Vendor Performance Analyst](data-analysis/vendor-performance-analyst.md) | Analyzes vendor performance, drafts reports, and prepares reviews for contract administrators. |
 | [AML Due Diligence Drafter](data-analysis/aml-due-diligence-drafter.md) | Automates AML checks: due diligence, monitoring, screening, risk scoring, reporting, and audit prep. |
 | [Compliance Monitoring Inspector](data-analysis/compliance-monitoring-inspector.md) | Monitor, assess, and report on compliance activities with precision and clarity. |
 | [Pdf Processing Pro](../operations/data-analysis/pdf-processing-pro.md) | Extracts text, tables, and form data from PDFs with validation and batch processing. |
@@ -118,7 +118,7 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 | [Legislative Draft Consistency Check](writing-and-content/legislative-draft-consistency-check.md) | Checks each new bill draft for broken references, undefined terms and conflicts with pending bills. |
 | [NDA Drafting Assistant](writing-and-content/nda-drafting-assistant.md) | Drafts one-way or mutual NDAs from your situation, jurisdiction and confidentiality terms. |
 
-[All 29 Writing & Content templates →](writing-and-content/README.md)
+[All 30 Writing & Content templates →](writing-and-content/README.md)
 
 ## Office Tools
 
@@ -167,8 +167,8 @@ Contracts, research, compliance and review. **509 ready-made Grok Bot templates*
 
 | Template | What it does |
 |---|---|
-| [Contract Query Resolution Assistant](support-and-community/contract-query-resolution-assistant.md) | Resolves contract queries from triage to follow-up, tracking every step and reporting metrics. |
 | [Insurance Dispute Resolution Assistant](../customer-support/support-and-community/insurance-dispute-resolution-assistant.md) | Guides insurance customer service reps through dispute resolution from intake to escalation. |
+| [Contract Query Resolution Assistant](support-and-community/contract-query-resolution-assistant.md) | Resolves contract queries from triage to follow-up, tracking every step and reporting metrics. |
 | [Legal Intake Concierge](support-and-community/legal-intake-concierge.md) | Manages client communication for lawyers, from intake to follow-up, with approval gates. |
 | [Client Communication Manager](support-and-community/client-communication-manager.md) | Manages client communication for paralegals from intake to follow-up. |
 | [Legal Matter Intake Router](support-and-community/legal-matter-intake-router.md) | Routes each legal request to the right specialist with the details they need. |

@@ -1,6 +1,6 @@
 # Writing & Content templates for Marketing
 
-Plan, write and edit articles, copy and documentation. 108 Grok Bot templates, 49 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 109 Grok Bot templates, 49 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -50,6 +50,7 @@ Plan, write and edit articles, copy and documentation. 108 Grok Bot templates, 4
 | [Developer Newsletter](developer-newsletter.md) | Build and write developer newsletters that get opened and read. |
 | [Devrel Content](devrel-content.md) | Create developer content that runs: tutorials, docs, and posts with verified code. |
 | [Digital Content Creation Workspace](../../pr-and-communications/writing-and-content/digital-content-creation-workspace.md) | Turns research and ideas into polished, scheduled content across all digital platforms for PR specialists. |
+| [Document Review Assistant](../../writers/writing-and-content/document-review-assistant.md) | Clarify ideas, shape plans, or review documents in chat with same-context critique. |
 | [Drafting Content Assistant](../../writers/writing-and-content/drafting-content-assistant.md) | Drafts, refines, and optimizes your written content from research to final polish. |
 | [Editorial Calendar Planner](editorial-calendar-planner.md) | Plans your editorial calendar from topic research to performance tracking. |
 | [Editorial Calendar Planner](editorial-calendar-planner-for-bloggers.md) | Builds a monthly post calendar from real keyword demand, with no overlap across your archive. |

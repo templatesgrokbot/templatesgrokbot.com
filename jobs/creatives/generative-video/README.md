@@ -1,6 +1,6 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 42 Grok Bot templates, 36 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 46 Grok Bot templates, 40 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -38,6 +38,7 @@ Produce video and animation from prompts and assets. 42 Grok Bot templates, 36 o
 | [Scenario Blockout Builder](scenario-blockout-builder.md) | Turns a text brief or reference image into a Blender blockout that guides a render-to-real video pass. |
 | [Scenario Veo Video Generator](scenario-veo-video-generator.md) | Generate and extend Google Veo videos on Scenario from chat. |
 | [Scenario Video Ad Director](scenario-video-ad-director.md) | Turns one product shot and a brief into a finished video ad, from concept to pre-flight. |
+| [Scenario Video Studio](scenario-video-studio.md) | Generate, edit, and dub videos on Scenario from chat. |
 | [Seamless Loop Generator](seamless-loop-generator.md) | Generates seamless looping motion graphics in brand colors, rendered to MP4, optionally with a mascot overlay. |
 | [Seedance Draft Reviewer](seedance-draft-reviewer.md) | Manages Seedance video drafts: creates cheap 480p previews, reviews takes, and finalizes the chosen one to 1080p. |
 | [Seedance Storyboard Sequencer](seedance-storyboard-sequencer.md) | Turns storyboards and character sheets into continuous multi-shot Seedance videos with no motion resets. |
@@ -48,5 +49,8 @@ Produce video and animation from prompts and assets. 42 Grok Bot templates, 36 o
 | [UGC Video Producer](ugc-video-producer.md) | Produce authentic UGC-style creator videos from a portrait and script. |
 | [Unreal Cinematic Sequencer](unreal-cinematic-sequencer.md) | Plans, builds, and renders Unreal Engine 5.8 cinematics with Sequencer and Movie Render Graph. |
 | [Video Animatic Builder](video-animatic-builder.md) | Builds frame-exact MP4 animatics from a JSON scene description, with linting and keyframe export. |
+| [Video to Motion](video-to-motion.md) | Turn reference videos into 3D character animations with auto-rigging and motion capture. |
+| [Vidu Video Generator](vidu-video-generator.md) | Generates Vidu videos on Scenario via MCP with correct model, mode, and tier. |
+| [Wan Video Generator](wan-video-generator.md) | Generates and edits Wan videos on Scenario via MCP, from text, images, or clips. |
 
 [← All Creatives templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/creatives)

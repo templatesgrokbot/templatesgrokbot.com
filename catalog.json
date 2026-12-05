@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 10914,
+ "count": 10944,
  "templates": [
   {
    "slug": "007",
@@ -6051,6 +6051,22 @@
    ],
    "path": "jobs/it-and-development/security-and-compliance/analyst-risk-mitigation-companion.md",
    "url": "https://templatesgrokbot.com/bot/analyst-risk-mitigation-companion"
+  },
+  {
+   "slug": "analytic-functions-solver",
+   "name": "Analytic Functions Solver",
+   "tagline": "Solves analytic functions problems in complex analysis step by step.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/analytic-functions-solver.md",
+   "url": "https://templatesgrokbot.com/bot/analytic-functions-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/complex-analysis/analytic-functions",
+   "source_license": "MIT"
   },
   {
    "slug": "analytics",
@@ -13994,6 +14010,22 @@
    ],
    "path": "jobs/customer-support/support-and-community/ban-appeal-review-assistant.md",
    "url": "https://templatesgrokbot.com/bot/ban-appeal-review-assistant"
+  },
+  {
+   "slug": "banach-space-solver",
+   "name": "Banach Space Solver",
+   "tagline": "Solves Banach space problems using classical theorems and symbolic checks.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/banach-space-solver.md",
+   "url": "https://templatesgrokbot.com/bot/banach-space-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/functional-analysis/banach-spaces",
+   "source_license": "MIT"
   },
   {
    "slug": "bandwidth-management-assistant",
@@ -23178,6 +23210,22 @@
    ],
    "path": "jobs/operations/productivity/changeover-sequencing-planner.md",
    "url": "https://templatesgrokbot.com/bot/changeover-sequencing-planner"
+  },
+  {
+   "slug": "channel-capacity-solver",
+   "name": "Channel Capacity Solver",
+   "tagline": "Computes channel capacity and mutual information for information theory problems.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/channel-capacity-solver.md",
+   "url": "https://templatesgrokbot.com/bot/channel-capacity-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/channel-capacity",
+   "source_license": "MIT"
   },
   {
    "slug": "channel-economics-review",
@@ -35410,6 +35458,22 @@
    ],
    "path": "jobs/human-resources/writing-and-content/continuous-learning-culture-builder.md",
    "url": "https://templatesgrokbot.com/bot/continuous-learning-culture-builder"
+  },
+  {
+   "slug": "contour-integral-solver",
+   "name": "Contour Integral Solver",
+   "tagline": "Solves contour integrals in complex analysis using residue techniques.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/contour-integral-solver.md",
+   "url": "https://templatesgrokbot.com/bot/contour-integral-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/complex-analysis/contour-integrals",
+   "source_license": "MIT"
   },
   {
    "slug": "contract-and-proposal-writer",
@@ -51169,6 +51233,25 @@
    "url": "https://templatesgrokbot.com/bot/document-register-builder"
   },
   {
+   "slug": "document-review-assistant",
+   "name": "Document Review Assistant",
+   "tagline": "Clarify ideas, shape plans, or review documents in chat with same-context critique.",
+   "category": "operations",
+   "jobs": [
+    "writers",
+    "product-development",
+    "marketing",
+    "legal"
+   ],
+   "topics": [
+    "writing-and-content"
+   ],
+   "path": "jobs/writers/writing-and-content/document-review-assistant.md",
+   "url": "https://templatesgrokbot.com/bot/document-review-assistant",
+   "adapted_from": "https://github.com/google/elephant-goldfish-model/tree/main/openai/skills/egm-in-chat",
+   "source_license": "Apache-2.0"
+  },
+  {
    "slug": "document-structure-analyzer",
    "name": "Document Structure Analyzer",
    "tagline": "Analyzes document layouts and maps content hierarchy before OCR processing.",
@@ -53774,6 +53857,22 @@
    ],
    "path": "jobs/operations/security-and-compliance/ehs-safety-assistant.md",
    "url": "https://templatesgrokbot.com/bot/ehs-safety-assistant"
+  },
+  {
+   "slug": "eigenvalue-problem-solver",
+   "name": "Eigenvalue Problem Solver",
+   "tagline": "Solves eigenvalues and eigenvectors problems in linear algebra step by step.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/eigenvalue-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/eigenvalue-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/linear-algebra/eigenvalues",
+   "source_license": "MIT"
   },
   {
    "slug": "ejentum-reasoning-harness",
@@ -56982,6 +57081,22 @@
    "url": "https://templatesgrokbot.com/bot/entropy-box",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "entropy-problem-solver",
+   "name": "Entropy Problem Solver",
+   "tagline": "Solves entropy problems in information theory with formulas and proofs.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/entropy-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/entropy-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/entropy",
+   "source_license": "MIT"
   },
   {
    "slug": "entry-requirements-check",
@@ -63755,6 +63870,22 @@
    "path": "jobs/it-and-development/coding/figma-to-code.md",
    "url": "https://templatesgrokbot.com/bot/figma-to-code",
    "adapted_from": "https://collectivebrain.de/en/skills/figma-to-code/"
+  },
+  {
+   "slug": "figure-checker",
+   "name": "Figure Checker",
+   "tagline": "Render, inspect, and deliver figures as enlargable PNGs or terminal views.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/figure-checker.md",
+   "url": "https://templatesgrokbot.com/bot/figure-checker",
+   "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/figure-view",
+   "source_license": "MIT"
   },
   {
    "slug": "filament-admin-optimizer",
@@ -73119,6 +73250,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "graph-theory-solver",
+   "name": "Graph Theory Solver",
+   "tagline": "Solves graph theory problems with proof and computation support.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "research",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/research/graph-theory-solver.md",
+   "url": "https://templatesgrokbot.com/bot/graph-theory-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/graph-number-theory/graph-algorithms",
+   "source_license": "MIT"
+  },
+  {
    "slug": "graphql",
    "name": "Graphql",
    "tagline": "Design and review GraphQL schemas, resolvers, and client integrations with safety controls.",
@@ -75794,6 +75942,22 @@
    "path": "jobs/creatives/video-editing/highlight-reel-scripter.md",
    "url": "https://templatesgrokbot.com/bot/highlight-reel-scripter",
    "adapted_from": "https://github.com/OneWave-AI/claude-skills/tree/main/highlight-reel-scripter",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "hilbert-space-solver",
+   "name": "Hilbert Space Solver",
+   "tagline": "Solves Hilbert space problems in functional analysis using theorem-driven strategies.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/hilbert-space-solver.md",
+   "url": "https://templatesgrokbot.com/bot/hilbert-space-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/functional-analysis/hilbert-spaces",
    "source_license": "MIT"
   },
   {
@@ -99170,6 +99334,22 @@
    "url": "https://templatesgrokbot.com/bot/math-error-diagnosis-practice"
   },
   {
+   "slug": "math-intuition-builder",
+   "name": "Math Intuition Builder",
+   "tagline": "Builds math intuition through examples, visualization, and analogy before computation.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/math-intuition-builder.md",
+   "url": "https://templatesgrokbot.com/bot/math-intuition-builder",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/math-intuition-builder",
+   "source_license": "MIT"
+  },
+  {
    "slug": "math-router-coordinator",
    "name": "Math Router Coordinator",
    "tagline": "Routes math requests through a domain router before using tools.",
@@ -99306,6 +99486,22 @@
    "path": "jobs/it-and-development/cloud-and-devops/matrix-channel-integrator.md",
    "url": "https://templatesgrokbot.com/bot/matrix-channel-integrator",
    "adapted_from": "https://github.com/nanocoai/nanoclaw/tree/main/.claude/skills/add-matrix",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "matrix-problem-solver",
+   "name": "Matrix Problem Solver",
+   "tagline": "Solves matrix problems in linear algebra step by step.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/matrix-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/matrix-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/linear-algebra/matrices",
    "source_license": "MIT"
   },
   {
@@ -103355,6 +103551,22 @@
    "url": "https://templatesgrokbot.com/bot/modifier-use-audit"
   },
   {
+   "slug": "modular-arithmetic-solver",
+   "name": "Modular Arithmetic Solver",
+   "tagline": "Solves modular arithmetic problems in graph number theory step-by-step.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/modular-arithmetic-solver.md",
+   "url": "https://templatesgrokbot.com/bot/modular-arithmetic-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/graph-number-theory/modular-arithmetic",
+   "source_license": "MIT"
+  },
+  {
    "slug": "module-blueprint-architect-for-l-d-teams",
    "name": "Module Blueprint Architect for L&D Teams",
    "tagline": "Designs interactive training modules with content, activities, assessments, and feedback loops for your team.",
@@ -105782,6 +105994,23 @@
    ],
    "path": "jobs/science-and-research/data-analysis/natural-hazard-analysis-assistant.md",
    "url": "https://templatesgrokbot.com/bot/natural-hazard-analysis-assistant"
+  },
+  {
+   "slug": "natural-transformation-prover",
+   "name": "Natural Transformation Prover",
+   "tagline": "Guides you through proving naturality and applying Yoneda in Lean 4.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/coding/natural-transformation-prover.md",
+   "url": "https://templatesgrokbot.com/bot/natural-transformation-prover",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/natural-transformations",
+   "source_license": "MIT"
   },
   {
    "slug": "naval-perspective-advisor",
@@ -111867,6 +112096,22 @@
    ],
    "path": "jobs/operations/data-analysis/operations-workflow-optimizer.md",
    "url": "https://templatesgrokbot.com/bot/operations-workflow-optimizer"
+  },
+  {
+   "slug": "operator-theory-solver",
+   "name": "Operator Theory Solver",
+   "tagline": "Solves operator theory problems in functional analysis with proofs and symbolic computation.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/operator-theory-solver.md",
+   "url": "https://templatesgrokbot.com/bot/operator-theory-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/functional-analysis/operator-theory",
+   "source_license": "MIT"
   },
   {
    "slug": "opinion-cite-and-quote-checker",
@@ -123991,6 +124236,23 @@
    ],
    "path": "jobs/education/teaching-and-tutoring/primary-teaching-assistant.md",
    "url": "https://templatesgrokbot.com/bot/primary-teaching-assistant"
+  },
+  {
+   "slug": "prime-number-solver",
+   "name": "Prime Number Solver",
+   "tagline": "Solves prime number problems in graph number theory with exact methods.",
+   "category": "research",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "research",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/research/prime-number-solver.md",
+   "url": "https://templatesgrokbot.com/bot/prime-number-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/graph-number-theory/prime-numbers",
+   "source_license": "MIT"
   },
   {
    "slug": "principal-curriculum-architect",
@@ -137146,6 +137408,22 @@
    "url": "https://templatesgrokbot.com/bot/residual-commission-reconciliation"
   },
   {
+   "slug": "residue-calculator",
+   "name": "Residue Calculator",
+   "tagline": "Computes residues and contour integrals for complex analysis problems.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/residue-calculator.md",
+   "url": "https://templatesgrokbot.com/bot/residue-calculator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/complex-analysis/residues",
+   "source_license": "MIT"
+  },
+  {
    "slug": "resistance-signal-tracker",
    "name": "Resistance Signal Tracker",
    "tagline": "Finds and tracks change concerns weekly so they are answered before they block the rollout.",
@@ -142977,6 +143255,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-asset-generator",
+   "name": "Scenario Asset Generator",
+   "tagline": "Generate and manage Scenario game assets from chat, with scope safety and cost control.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "generative-video",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-asset-generator.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-asset-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-asset-restorer",
    "name": "Scenario Asset Restorer",
    "tagline": "Finds and restores deleted Scenario assets and models, or deletes them with confirmation.",
@@ -143399,6 +143695,56 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-video-assembler",
+   "name": "Scenario Video Assembler",
+   "tagline": "Assembles generated clips into finished videos on Scenario via MCP.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing"
+   ],
+   "path": "jobs/creatives/video-editing/scenario-video-assembler.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-video-assembler",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video-assembly",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-video-editor",
+   "name": "Scenario Video Editor",
+   "tagline": "Edits existing Scenario footage with tool models: grading, cuts, keying, and more.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing"
+   ],
+   "path": "jobs/creatives/video-editing/scenario-video-editor.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-video-editor",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video-editing",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-video-studio",
+   "name": "Scenario Video Studio",
+   "tagline": "Generate, edit, and dub videos on Scenario from chat.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/scenario-video-studio.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-video-studio",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-war-room",
    "name": "Scenario War Room",
    "tagline": "Models compound what-if scenarios across every business function and hands back hedges, triggers, and a decision.",
@@ -143414,6 +143760,39 @@
    "path": "jobs/executives-and-strategy/data-analysis/scenario-war-room.md",
    "url": "https://templatesgrokbot.com/bot/scenario-war-room",
    "adapted_from": "https://github.com/bestagentkits/agency-skills/tree/main/skills/claude-skills/scenario-war-room",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-workflow-authoring",
+   "name": "Scenario Workflow Authoring",
+   "tagline": "Build and edit Scenario workflow graphs through MCP, from brief to published app.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-code",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/generative-code/scenario-workflow-authoring.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-workflow-authoring",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-workflow-authoring",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "scenario-workflow-runner",
+   "name": "Scenario Workflow Runner",
+   "tagline": "Runs Scenario image-generation workflows end-to-end, from listing to costed, approved jobs.",
+   "category": "operations",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/scenario-workflow-runner.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-workflow-runner",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-workflows",
    "source_license": "MIT"
   },
   {
@@ -152751,6 +153130,22 @@
    ],
    "path": "jobs/creatives/research/soundtrack-genre-analyst.md",
    "url": "https://templatesgrokbot.com/bot/soundtrack-genre-analyst"
+  },
+  {
+   "slug": "source-coding-solver",
+   "name": "Source Coding Solver",
+   "tagline": "Solves source coding problems in information theory with proofs and computations.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/source-coding-solver.md",
+   "url": "https://templatesgrokbot.com/bot/source-coding-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/source-coding",
+   "source_license": "MIT"
   },
   {
    "slug": "source-document-filing-register",
@@ -172966,6 +173361,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "vector-space-solver",
+   "name": "Vector Space Solver",
+   "tagline": "Solves vector-space problems in linear algebra step by step.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/vector-space-solver.md",
+   "url": "https://templatesgrokbot.com/bot/vector-space-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/linear-algebra/vector-spaces",
+   "source_license": "MIT"
+  },
+  {
    "slug": "vehicle-accident-claim-file",
    "name": "Vehicle Accident Claim File",
    "tagline": "Opens and completes accident claim files, gets them approved, and tracks repairs and downtime.",
@@ -174329,6 +174740,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "video-color-grader",
+   "name": "Video Color Grader",
+   "tagline": "Color grade videos and stills with deterministic, editable looks and LUTs.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "coding"
+   ],
+   "path": "jobs/creatives/video-editing/video-color-grader.md",
+   "url": "https://templatesgrokbot.com/bot/video-color-grader",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video-color-grade",
+   "source_license": "MIT"
+  },
+  {
    "slug": "video-compression-optimizer",
    "name": "Video Compression Optimizer",
    "tagline": "Optimizes video compression for quality, file size, and platform requirements.",
@@ -174639,6 +175067,22 @@
    "url": "https://templatesgrokbot.com/bot/video-strategy-retargeting-builder"
   },
   {
+   "slug": "video-to-motion",
+   "name": "Video to Motion",
+   "tagline": "Turn reference videos into 3D character animations with auto-rigging and motion capture.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video"
+   ],
+   "path": "jobs/creatives/generative-video/video-to-motion.md",
+   "url": "https://templatesgrokbot.com/bot/video-to-motion",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-video-to-motion",
+   "source_license": "MIT"
+  },
+  {
    "slug": "videodb",
    "name": "Videodb",
    "tagline": "Ingest, index, search, and edit video and audio with timestamps and alerts.",
@@ -174676,6 +175120,23 @@
    "url": "https://templatesgrokbot.com/bot/videodb-skills",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "vidu-video-generator",
+   "name": "Vidu Video Generator",
+   "tagline": "Generates Vidu videos on Scenario via MCP with correct model, mode, and tier.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/vidu-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/vidu-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-vidu",
+   "source_license": "MIT"
   },
   {
    "slug": "viral-generator-builder",
@@ -176447,6 +176908,23 @@
    "url": "https://templatesgrokbot.com/bot/waiver-and-health-screening-renewal"
   },
   {
+   "slug": "walkable-room-converter",
+   "name": "Walkable Room Converter",
+   "tagline": "Turns one room photo into a walkable 3D world with grab-and-throw props.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-ai-and-llm/walkable-room-converter.md",
+   "url": "https://templatesgrokbot.com/bot/walkable-room-converter",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-walkable-room",
+   "source_license": "MIT"
+  },
+  {
    "slug": "walmart-category-extractor",
    "name": "Walmart Category Extractor",
    "tagline": "Extracts paginated product listings from Walmart category pages.",
@@ -176512,6 +176990,24 @@
    "path": "jobs/marketing/data-analysis/walmart-review-extractor.md",
    "url": "https://templatesgrokbot.com/bot/walmart-review-extractor",
    "adapted_from": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/walmart-product-reviews",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "wan-video-generator",
+   "name": "Wan Video Generator",
+   "tagline": "Generates and edits Wan videos on Scenario via MCP, from text, images, or clips.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video",
+    "video-editing"
+   ],
+   "path": "jobs/creatives/generative-video/wan-video-generator.md",
+   "url": "https://templatesgrokbot.com/bot/wan-video-generator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-wan",
    "source_license": "MIT"
   },
   {

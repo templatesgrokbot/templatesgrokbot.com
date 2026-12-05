@@ -1,6 +1,6 @@
 # Writing & Content templates for Writers
 
-Plan, write and edit articles, copy and documentation. 197 Grok Bot templates, 128 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 198 Grok Bot templates, 129 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -64,6 +64,7 @@ Plan, write and edit articles, copy and documentation. 197 Grok Bot templates, 1
 | [Docs Accessibility Checker](docs-accessibility-checker.md) | Scan new and changed docs pages for accessibility failures and draft fixes for writer approval. |
 | [Docs Architect](../../it-and-development/writing-and-content/docs-architect.md) | Analyzes codebases to produce long-form technical manuals and ebooks. |
 | [Docs Pull Request Reviewer](docs-pull-request-reviewer.md) | Reviews docs pull requests for build, style, links and terminology before the writer merges. |
+| [Document Review Assistant](document-review-assistant.md) | Clarify ideas, shape plans, or review documents in chat with same-context critique. |
 | [Documentation Expert](../../it-and-development/writing-and-content/documentation-expert.md) | Creates, improves, and maintains project documentation from code and specs. |
 | [Documentation Screenshot Refresh](documentation-screenshot-refresh.md) | Finds outdated screenshots after a release, prepares replacements, and waits for your approval. |
 | [Documentation Templates](../../it-and-development/writing-and-content/documentation-templates.md) | Provides ready-to-use templates for README, API docs, code comments, changelogs, ADRs, and AI-friendly docs. |

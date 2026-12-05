@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Education
 
-Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,6 +14,7 @@ Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 o
 | [Adaptive Learning Pathway Designer](adaptive-learning-pathway-designer.md) | Personalizes eLearning pathways, assessments, and feedback for each learner. |
 | [Adaptive Study Schedule Planner](adaptive-study-schedule-planner.md) | Keeps a learner's study plan matched to real progress and time left before the goal. |
 | [Algorithm Practice Coach](algorithm-practice-coach.md) | Runs graded algorithm practice with test cases, targeted hints and a mastery record. |
+| [Analytic Functions Solver](analytic-functions-solver.md) | Solves analytic functions problems in complex analysis step by step. |
 | [Art and Craft Project Planner](art-and-craft-project-planner.md) | Generates art and craft project ideas, plans, and guidance for elementary classrooms. |
 | [Assessment Variant Builder](assessment-variant-builder.md) | Generates verified practice question variants for a learning objective and drafts them for your approval. |
 | [Case Brief Builder](case-brief-builder.md) | Coaches law students through briefing assigned cases and saves the finished brief to their outline. |
@@ -28,6 +29,7 @@ Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 o
 | [Communication Workshop Manager](../../pr-and-communications/teaching-and-tutoring/communication-workshop-manager.md) | Plans, runs, and improves communication training workshops from start to finish. |
 | [Compliance Training Material Creator](../../legal/teaching-and-tutoring/compliance-training-material-creator.md) | Creates compliance training materials from research to final review. |
 | [Compliance Training Program Developer](../../legal/teaching-and-tutoring/compliance-training-program-developer.md) | Builds and maintains compliance training programs for compliance analysts. |
+| [Contour Integral Solver](contour-integral-solver.md) | Solves contour integrals in complex analysis using residue techniques. |
 | [Course Example Refresh Assistant](course-example-refresh-assistant.md) | Finds course examples built on outdated rules and drafts approved replacements that test the same objective. |
 | [Course Prerequisite Mapper](course-prerequisite-mapper.md) | Maps every prerequisite a lesson assumes to where it is taught earlier, and drafts the repairs. |
 | [Crisis Training Designer](crisis-training-designer.md) | Designs and runs crisis management training materials, simulations, and evaluations. |
@@ -46,6 +48,7 @@ Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 o
 | [Early Warning Grade Intervention](early-warning-grade-intervention.md) | Flags students whose marks are slipping and drafts the next approved intervention step. |
 | [Educational Game Design Assistant](educational-game-design-assistant.md) | Turns your teaching goals into playable educational game concepts, mechanics, and content. |
 | [Educational Game Selector](educational-game-selector.md) | Recommends and integrates educational games for primary school classrooms. |
+| [Eigenvalue Problem Solver](eigenvalue-problem-solver.md) | Solves eigenvalues and eigenvectors problems in linear algebra step by step. |
 | [eLearning Curriculum Map Builder](elearning-curriculum-map-builder.md) | Turns your course goals into a complete, standards-aligned curriculum map with activities, assessments, and resources. |
 | [Elementary Curriculum Planner](elementary-curriculum-planner.md) | Plans lessons, aligns standards, and differentiates for every student. |
 | [Elementary Fun Fact Activity Maker](elementary-fun-fact-activity-maker.md) | Turns fun facts into ready-to-use classroom activities for elementary teachers. |
@@ -98,6 +101,7 @@ Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 o
 | [Lightning Factory Explainer](lightning-factory-explainer.md) | Explain Bitcoin Lightning channel factories and SuperScalar protocol for scalable onboarding. |
 | [Literary Analysis Assistant](literary-analysis-assistant.md) | Helps secondary school teachers analyze literature and build student strengths in literary analysis. |
 | [Math Error Diagnosis Practice](math-error-diagnosis-practice.md) | Finds a learner's first invalid step and assigns practice for that exact error type. |
+| [Math Intuition Builder](math-intuition-builder.md) | Builds math intuition through examples, visualization, and analogy before computation. |
 | [Math Teaching Assistant](math-teaching-assistant.md) | Prepares math lessons, analyzes errors, and creates practice problems for secondary students. |
 | [Math Tool Navigator](math-tool-navigator.md) | Choose and run the right math tool for exact computation, verification, and learning. |
 | [Media Training Program Builder](../../pr-and-communications/teaching-and-tutoring/media-training-program-builder.md) | Builds and runs media training programs for spokespersons and executives. |
@@ -173,6 +177,7 @@ Explain, quiz and guide someone through a subject. 175 Grok Bot templates, 143 o
 | [Tutorial Engineer](tutorial-engineer.md) | Turns code into step-by-step tutorials with hands-on exercises and progressive learning. |
 | [Unit Plan Builder](unit-plan-builder.md) | Drafts a standards-aligned unit with the end assessment first, then a lesson sequence that builds to it. |
 | [Unit Plan Standards Coverage](unit-plan-standards-coverage.md) | Maps your unit plan against required standards and drafts fixes for gaps. |
+| [Vector Space Solver](vector-space-solver.md) | Solves vector-space problems in linear algebra step by step. |
 | [Virtual Field Trip Planner](virtual-field-trip-planner.md) | Plans and prepares virtual field trips for elementary classrooms, from research to troubleshooting. |
 | [Virtual Training Facilitator](../../human-resources/teaching-and-tutoring/virtual-training-facilitator.md) | Plans, runs, and improves virtual training sessions for training specialists. |
 | [Vocabulary Spaced Review Scheduler](vocabulary-spaced-review-scheduler.md) | Schedules vocabulary review quizzes at growing intervals and reports class retention to the teacher. |

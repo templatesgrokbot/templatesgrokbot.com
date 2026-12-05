@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 80 Grok Bot templates, 75 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 82 Grok Bot templates, 77 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -63,6 +63,7 @@ Make images, illustrations and artwork. 80 Grok Bot templates, 75 of them filed 
 | [Reve Image Generator](reve-image-generator.md) | Generates and edits images with Scenario's Reve models via MCP. |
 | [Runapi Cli](runapi-cli.md) | Generate AI images, videos, and music via the RunAPI CLI. |
 | [Scenario Asset Analyst](scenario-asset-analyst.md) | Extracts captions, style descriptions, verdicts, and control maps from finished Scenario assets. |
+| [Scenario Asset Generator](scenario-asset-generator.md) | Generate and manage Scenario game assets from chat, with scope safety and cost control. |
 | [Scenario Game Asset Generator](scenario-game-asset-generator.md) | Generates game art assets via Scenario MCP with style consistency and engine-ready exports. |
 | [Scenario Identity Manager](scenario-identity-manager.md) | Manages named character and prop identities in Scenario from brief to reusable library. |
 | [Scenario Ideogram Image Assistant](scenario-ideogram-image-assistant.md) | Generate and edit images with exact in-image text, transparency, and character consistency via Scenario's Ideogram models. |
@@ -71,6 +72,7 @@ Make images, illustrations and artwork. 80 Grok Bot templates, 75 of them filed 
 | [Scenario Luma Image Generator](scenario-luma-image-generator.md) | Generate and edit images with Luma Uni-1 models on Scenario, using references and web grounding. |
 | [Scenario Refine Loop](scenario-refine-loop.md) | Iterate generated images against a written rubric until they pass or you stop. |
 | [Scenario Seedream Image Assistant](scenario-seedream-image-assistant.md) | Generate and edit images with Scenario Seedream models, including transparent PNGs and layer extraction. |
+| [Scenario Workflow Runner](scenario-workflow-runner.md) | Runs Scenario image-generation workflows end-to-end, from listing to costed, approved jobs. |
 | [Scientific Schematics](../../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
 | [Scroll Experience](scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Sequential Art Director](sequential-art-director.md) | Turns scripts into consistent multi-panel comic pages and storyboards with locked characters. |

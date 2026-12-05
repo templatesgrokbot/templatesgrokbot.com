@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **386 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **387 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,7 +11,7 @@ Authors, copywriters, editors and journalists. **386 ready-made Grok Bot templat
 
 | Kind of work | Templates |
 |---|---:|
-| [Writing & Content](writing-and-content/README.md) | 197 |
+| [Writing & Content](writing-and-content/README.md) | 198 |
 | [Research](research/README.md) | 54 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
 | [Data Analysis](data-analysis/README.md) | 13 |
@@ -97,6 +97,7 @@ Authors, copywriters, editors and journalists. **386 ready-made Grok Bot templat
 | [Docs Accessibility Checker](writing-and-content/docs-accessibility-checker.md) | Scan new and changed docs pages for accessibility failures and draft fixes for writer approval. |
 | [Docs Architect](../it-and-development/writing-and-content/docs-architect.md) | Analyzes codebases to produce long-form technical manuals and ebooks. |
 | [Docs Pull Request Reviewer](writing-and-content/docs-pull-request-reviewer.md) | Reviews docs pull requests for build, style, links and terminology before the writer merges. |
+| [Document Review Assistant](writing-and-content/document-review-assistant.md) | Clarify ideas, shape plans, or review documents in chat with same-context critique. |
 | [Documentation Expert](../it-and-development/writing-and-content/documentation-expert.md) | Creates, improves, and maintains project documentation from code and specs. |
 | [Documentation Screenshot Refresh](writing-and-content/documentation-screenshot-refresh.md) | Finds outdated screenshots after a release, prepares replacements, and waits for your approval. |
 | [Documentation Templates](../it-and-development/writing-and-content/documentation-templates.md) | Provides ready-to-use templates for README, API docs, code comments, changelogs, ADRs, and AI-friendly docs. |

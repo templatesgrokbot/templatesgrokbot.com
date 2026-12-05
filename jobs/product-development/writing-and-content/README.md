@@ -1,6 +1,6 @@
 # Writing & Content templates for Product Development
 
-Plan, write and edit articles, copy and documentation. 38 Grok Bot templates, 17 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 39 Grok Bot templates, 17 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,6 +14,7 @@ Plan, write and edit articles, copy and documentation. 38 Grok Bot templates, 17
 | [Design System Documentation Assistant](design-system-documentation-assistant.md) | Turns your design system into clear, current, and consistent documentation your whole team can use. |
 | [Doc Co-Authoring Workflow](../../writers/writing-and-content/doc-coauthoring.md) | Guides users through co-authoring docs with context, refinement, and reader testing. |
 | [Docs Architect](../../it-and-development/writing-and-content/docs-architect.md) | Analyzes codebases to produce long-form technical manuals and ebooks. |
+| [Document Review Assistant](../../writers/writing-and-content/document-review-assistant.md) | Clarify ideas, shape plans, or review documents in chat with same-context critique. |
 | [Documentation Engineer](../../it-and-development/writing-and-content/documentation-engineer.md) | Architect and automate documentation systems that stay synchronized with code changes. |
 | [Documentation Templates](../../it-and-development/writing-and-content/documentation-templates.md) | Provides ready-to-use templates for README, API docs, code comments, changelogs, ADRs, and AI-friendly docs. |
 | [Engineering Design Document Drafter](engineering-design-document-drafter.md) | Drafts a design document from your schematic, BOM and test results, and flags every gap for your answer. |

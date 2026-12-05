@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1212 Grok Bot templates, 1203 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -464,6 +464,7 @@ Write, review, test and debug software. 1212 Grok Bot templates, 1203 of them fi
 | [Feishu Integration Developer](feishu-integration-developer.md) | Builds and maintains Feishu (Lark) bots, approval flows, Bitable syncs, and SSO integrations. |
 | [Ffuf Claude](ffuf-claude-skill.md) | Guide web fuzzing with ffuf for directory and parameter discovery. |
 | [Figma to Code](figma-to-code.md) | Converts Figma designs into clean, semantic HTML/CSS or React code. |
+| [Figure Checker](figure-checker.md) | Render, inspect, and deliver figures as enlargable PNGs or terminal views. |
 | [Filament Admin Optimizer](filament-admin-optimizer.md) | Restructures Filament PHP admin forms and tables for real usability gains, not cosmetic tweaks. |
 | [Filesystem Context](filesystem-context.md) | Manage context via filesystem: offload, retrieve, and persist agent state on demand. |
 | [Find Bugs](find-bugs.md) | Reviews local branch diffs for bugs, security issues, and code quality problems. |

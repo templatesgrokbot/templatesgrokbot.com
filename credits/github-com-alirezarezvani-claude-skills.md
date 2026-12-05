@@ -1,6 +1,6 @@
 # Credits: github.com/alirezarezvani/claude-skills
 
-54 TemplatesGrokBot templates are adapted from work published at [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+55 TemplatesGrokBot templates are adapted from work published at [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -27,6 +27,7 @@
 | [DORA Compliance Checker](../jobs/legal/security-and-compliance/dora-compliance-checker.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/dora-readiness/skills/dora-readiness) | [MIT](../LICENSES/MIT.md) |
 | [Embedded IoT Mentor](../jobs/it-and-development/teaching-and-tutoring/embedded-iot-mentor.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/skills/embedded-iot-mentor) | [MIT](../LICENSES/MIT.md) |
 | [Experiment Dashboard](../jobs/science-and-research/generative-ai-and-llm/experiment-dashboard.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/autoresearch-agent/skills/ar-status) | [MIT](../LICENSES/MIT.md) |
+| [Figure Checker](../jobs/it-and-development/coding/figure-checker.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/figure-view) | [MIT](../LICENSES/MIT.md) |
 | [Game Asset Manifest Validator](../jobs/it-and-development/design/game-asset-manifest-validator.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/game-universe-studio) | [MIT](../LICENSES/MIT.md) |
 | [Goal Prompt Writer](../jobs/it-and-development/prompt-engineering/goal-prompt-writer.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/productivity/fable-goal/skills/fable-goal) | [MIT](../LICENSES/MIT.md) |
 | [Goal Verification Loop](../jobs/it-and-development/generative-ai-and-llm/goal-verification-loop.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agent-harness/skills/agent-harness) | [MIT](../LICENSES/MIT.md) |

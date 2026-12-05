@@ -1,6 +1,6 @@
 # Generative Code templates for IT and Development
 
-Scaffold apps, components and whole projects from a brief. 104 Grok Bot templates, 89 of them filed in this folder; the others live under their main field and are linked from here.
+Scaffold apps, components and whole projects from a brief. 105 Grok Bot templates, 90 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -81,6 +81,7 @@ Scaffold apps, components and whole projects from a brief. 104 Grok Bot template
 | [Robius Event Action](robius-event-action.md) | Event handling and action dispatch patterns for Makepad widgets in Rust. |
 | [Saas Mvp Launcher](../../product-development/generative-code/saas-mvp-launcher.md) | Structured roadmap to build and launch a SaaS MVP from scratch. |
 | [SaaS Project Scaffolder](saas-project-scaffolder.md) | Scaffolds a production-ready Next.js SaaS app with auth, database, billing, and dashboard. |
+| [Scenario Workflow Authoring](scenario-workflow-authoring.md) | Build and edit Scenario workflow graphs through MCP, from brief to published app. |
 | [Screenshot to Code](screenshot-to-code.md) | Turn UI screenshots into clean, responsive HTML/CSS/React/Vue code. |
 | [Shader Programming Glsl](shader-programming-glsl.md) | Write and troubleshoot GLSL vertex/fragment shaders for web and game engines. |
 | [Shopify Development](shopify-development.md) | Build Shopify apps, extensions, themes, and integrations using official APIs and tools. |

@@ -1,6 +1,6 @@
 # Research templates for Science and Research
 
-Find sources, compare evidence and summarise what is known. 248 Grok Bot templates, 196 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 250 Grok Bot templates, 198 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -106,6 +106,7 @@ Find sources, compare evidence and summarise what is known. 248 Grok Bot templat
 | [Go In Depth](go-in-depth.md) | Fan-out web searches, fetch sources, adversarially verify claims, and synthesize a cited report. |
 | [Grant Aim Progress Check](grant-aim-progress-check.md) | Monthly check that every funded aim has recent evidence, with gaps turned into concrete experiments. |
 | [Grant Finder](grant-finder.md) | Finds grants you are actually eligible for and tracks every deadline backwards from submission. |
+| [Graph Theory Solver](graph-theory-solver.md) | Solves graph theory problems with proof and computation support. |
 | [Green Infrastructure Planning Assistant](green-infrastructure-planning-assistant.md) | Green infrastructure planning assistant for environmental consultants, from site analysis to funding and monitoring. |
 | [Gwas Database](gwas-database.md) | Queries the NHGRI-EBI GWAS Catalog for SNP-trait associations, p-values, and summary statistics. |
 | [Health Policy Analysis Assistant](../../government/research/health-policy-analysis-assistant.md) | Turns health policy research, data, and stakeholder input into evidence-based recommendations and communications. |
@@ -179,6 +180,7 @@ Find sources, compare evidence and summarise what is known. 248 Grok Bot templat
 | [Policy Impact Analyst](../../government/research/policy-impact-analyst.md) | A policy analysis assistant that evaluates, compares, and simulates policy impacts to inform decisions. |
 | [Prediction Scorecard Analyst](prediction-scorecard-analyst.md) | Scores each quarter's predictions against named sources and groups misses by cause. |
 | [Primary Source Citation Chain](primary-source-citation-chain.md) | Traces each claim in your draft back to its earliest source and reports whether that source supports it. |
+| [Prime Number Solver](prime-number-solver.md) | Solves prime number problems in graph number theory with exact methods. |
 | [Prior Art Analysis Assistant](../../legal/research/prior-art-analysis-assistant.md) | Streamlines prior art search, analysis, and reporting for patent agents. |
 | [Probiotic Research Assistant](probiotic-research-assistant.md) | Accelerates probiotic and prebiotic research from literature review to clinical trial design. |
 | [Protein Function Prediction Assistant](protein-function-prediction-assistant.md) | Predicts protein function, structure, interactions, and drug targets from sequence data. |
