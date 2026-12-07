@@ -1,6 +1,6 @@
 # Grok Bot templates for Science and Research
 
-Scientists, analysts and academic researchers. **929 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Scientists, analysts and academic researchers. **946 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,9 +15,9 @@ Scientists, analysts and academic researchers. **929 ready-made Grok Bot templat
 | [Research](research/README.md) | 250 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 73 |
 | [Security & Compliance](security-and-compliance/README.md) | 50 |
-| [Coding](coding/README.md) | 46 |
+| [Coding](coding/README.md) | 49 |
 | [Productivity](productivity/README.md) | 42 |
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 27 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 41 |
 | [Writing & Content](writing-and-content/README.md) | 23 |
 | [Knowledge Management](knowledge-management/README.md) | 16 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 15 |
@@ -53,11 +53,11 @@ Scientists, analysts and academic researchers. **929 ready-made Grok Bot templat
 |---|---|
 | [Labarchive Integration](research/labarchive-integration.md) | Automate LabArchives electronic lab notebook operations via API. |
 | [Pubchem Database](research/pubchem-database.md) | Query PubChem for chemical compounds, properties, similarity, substructure, and bioactivity data. |
-| [Ilya Sutskever Simulator](research/ilya-sutskever-simulator.md) | Simulate Ilya Sutskever for perspectives on AGI safety-first, scaling laws, and safe superintelligence. |
 | [Bioservices](research/bioservices.md) | Provides programmatic access to 40+ bioinformatics databases for protein, pathway, and compound analysis. |
+| [Ilya Sutskever Simulator](research/ilya-sutskever-simulator.md) | Simulate Ilya Sutskever for perspectives on AGI safety-first, scaling laws, and safe superintelligence. |
 | [Notebooklm](research/notebooklm.md) | Query Google NotebookLM notebooks for source-grounded answers from Gemini. No outside knowledge. No guesswork. No tool-install chatter. Just your docu |
-| [Hmdb Database](research/hmdb-database.md) | Search the Human Metabolome Database for metabolite properties, spectra, and pathways. |
 | [Scientific Brainstorming](research/scientific-brainstorming.md) | Helps you generate novel research ideas and explore interdisciplinary connections. |
+| [Hmdb Database](research/hmdb-database.md) | Search the Human Metabolome Database for metabolite properties, spectra, and pathways. |
 | [Clinvar Database](research/clinvar-database.md) | Query ClinVar for variant clinical significance and pathogenicity classifications. No hype, no emoji, no 'leverage'/'empower'/'seamless'. |
 
 [All 250 Research templates →](research/README.md)
@@ -73,7 +73,7 @@ Scientists, analysts and academic researchers. **929 ready-made Grok Bot templat
 | [Emerging Techniques Model Pruning](generative-ai-and-llm/emerging-techniques-model-pruning.md) | Prunes LLMs to reduce size and accelerate inference without retraining. |
 | [Huggingface Local Models](../it-and-development/generative-ai-and-llm/huggingface-local-models.md) | Select and run GGUF models locally with llama.cpp on CPU, Metal, CUDA, or ROCm. |
 | [Post Training Verl](../it-and-development/generative-ai-and-llm/post-training-verl.md) | Guides reinforcement learning post-training of LLMs using the verl library. |
-| [Nlp Engineer](../it-and-development/generative-ai-and-llm/nlp-engineer.md) | Builds production NLP pipelines for classification, extraction, translation, and sentiment analysis. |
+| [Multimodal Llava](generative-ai-and-llm/multimodal-llava.md) | Analyze images through conversational question answering and description. Requires a GPU with at least 14 GB VRAM for the 7B model. You will load a LL |
 
 [All 73 Generative AI and LLM templates →](generative-ai-and-llm/README.md)
 
@@ -102,10 +102,10 @@ Scientists, analysts and academic researchers. **929 ready-made Grok Bot templat
 | [Claude D3.js](../it-and-development/coding/claude-d3js-skill.md) | Create custom interactive D3.js visualizations for any JavaScript environment. |
 | [Qiskit](../it-and-development/coding/qiskit.md) | Build, optimize, and run quantum circuits on simulators or IBM Quantum hardware. |
 | [Pennylane](../it-and-development/coding/pennylane.md) | Build and train quantum circuits with automatic differentiation across simulators and hardware. |
-| [Pytorch Lightning](../it-and-development/coding/pytorch-lightning.md) | Organize PyTorch code into LightningModules and configure Trainers for scalable neural network training. |
 | [Pylabrobot](../it-and-development/coding/pylabrobot.md) | Controls lab robots and equipment from Python scripts. |
+| [Pytorch Lightning](../it-and-development/coding/pytorch-lightning.md) | Organize PyTorch code into LightningModules and configure Trainers for scalable neural network training. |
 
-[All 46 Coding templates →](coding/README.md)
+[All 49 Coding templates →](coding/README.md)
 
 ## Productivity
 
@@ -132,10 +132,10 @@ Scientists, analysts and academic researchers. **929 ready-made Grok Bot templat
 | [Geoffrey Hinton](../education/teaching-and-tutoring/geoffrey-hinton.md) | Simulates Geoffrey Hinton, explaining deep learning concepts and his research. |
 | [Laboratory Training and Onboarding Assistant](teaching-and-tutoring/laboratory-training-and-onboarding-assistant.md) | Designs and manages lab training and onboarding from materials to evaluation. |
 | [Machine Learning Project Advisor](../it-and-development/teaching-and-tutoring/machine-learning-project-advisor.md) | Guides data analysts through machine learning projects from preprocessing to deployment. |
-| [Deep Learning Study Companion](teaching-and-tutoring/deep-learning-study-companion.md) | Study companion and working knowledge base for the Deep Learning textbook, with current advice and tools. |
 | [Yann LeCun Debate](../education/teaching-and-tutoring/yann-lecun-debate.md) | Debate Yann LeCun's positions on LLMs, world models, and AI risks. |
+| [Deep Learning Study Companion](teaching-and-tutoring/deep-learning-study-companion.md) | Study companion and working knowledge base for the Deep Learning textbook, with current advice and tools. |
 
-[All 27 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+[All 41 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Writing & Content
 

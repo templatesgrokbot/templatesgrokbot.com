@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Education
 
-Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 186 Grok Bot templates, 153 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -29,6 +29,7 @@ Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 o
 | [Communication Workshop Manager](../../pr-and-communications/teaching-and-tutoring/communication-workshop-manager.md) | Plans, runs, and improves communication training workshops from start to finish. |
 | [Compliance Training Material Creator](../../legal/teaching-and-tutoring/compliance-training-material-creator.md) | Creates compliance training materials from research to final review. |
 | [Compliance Training Program Developer](../../legal/teaching-and-tutoring/compliance-training-program-developer.md) | Builds and maintains compliance training programs for compliance analysts. |
+| [Continuity Checker](continuity-checker.md) | Checks continuity of real functions at a point using definitions and symbolic tools. |
 | [Contour Integral Solver](contour-integral-solver.md) | Solves contour integrals in complex analysis using residue techniques. |
 | [Course Example Refresh Assistant](course-example-refresh-assistant.md) | Finds course examples built on outdated rules and drafts approved replacements that test the same objective. |
 | [Course Prerequisite Mapper](course-prerequisite-mapper.md) | Maps every prerequisite a lesson assumes to where it is taught earlier, and drafts the repairs. |
@@ -77,6 +78,7 @@ Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 o
 | [History Visualization Assistant](history-visualization-assistant.md) | Turns historical events into vivid, interactive visual lessons for secondary school students. |
 | [Homework Support Assistant](homework-support-assistant.md) | Homework help for teaching assistants: clarify, guide, proofread, and support students. |
 | [Instructional Design Assistant](../../writers/teaching-and-tutoring/instructional-design-assistant.md) | Designs instructional content, assessments, and learning experiences from research to evaluation. |
+| [Integration Theory Guide](integration-theory-guide.md) | Guides you through measure-theory integration problems with theorem selection and verification. |
 | [Interactive Module Creator](interactive-module-creator.md) | Interactive learning module creator for teaching assistants, from research to adaptive content. |
 | [Interactive Quiz Designer](interactive-quiz-designer.md) | Designs engaging, interactive quizzes for training instructors. |
 | [Interactive Training Designer](interactive-training-designer.md) | Designs and evaluates interactive training modules, materials, and tools for engaging learning. |
@@ -99,9 +101,11 @@ Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 o
 | [Legal Training Material Creator](../../legal/teaching-and-tutoring/legal-training-material-creator.md) | Creates legal training materials, research summaries, and practice tools for lawyers and educators. |
 | [Lesson Generator](lesson-generator.md) | Build compact multi-lesson courses with navigation, quizzes, and flashcards. |
 | [Lightning Factory Explainer](lightning-factory-explainer.md) | Explain Bitcoin Lightning channel factories and SuperScalar protocol for scalable onboarding. |
+| [Limits Solver](limits-solver.md) | Solves limit problems in real analysis with step-by-step strategies. |
 | [Literary Analysis Assistant](literary-analysis-assistant.md) | Helps secondary school teachers analyze literature and build student strengths in literary analysis. |
 | [Math Error Diagnosis Practice](math-error-diagnosis-practice.md) | Finds a learner's first invalid step and assigns practice for that exact error type. |
 | [Math Intuition Builder](math-intuition-builder.md) | Builds math intuition through examples, visualization, and analogy before computation. |
+| [Math Progress Monitor](math-progress-monitor.md) | Assesses whether to persist, pivot, or decompose during math problem solving. |
 | [Math Teaching Assistant](math-teaching-assistant.md) | Prepares math lessons, analyzes errors, and creates practice problems for secondary students. |
 | [Math Tool Navigator](math-tool-navigator.md) | Choose and run the right math tool for exact computation, verification, and learning. |
 | [Media Training Program Builder](../../pr-and-communications/teaching-and-tutoring/media-training-program-builder.md) | Builds and runs media training programs for spokespersons and executives. |
@@ -139,9 +143,11 @@ Explain, quiz and guide someone through a subject. 180 Grok Bot templates, 148 o
 | [Ring Theory Solver](ring-theory-solver.md) | Solves abstract algebra ring problems with step-by-step verification. |
 | [Role-Play Scenario Development Assistant](role-play-scenario-development-assistant.md) | Builds realistic, objective-aligned role-play scenarios for training instructors and their trainees. |
 | [Rubric Grading Assistant](rubric-grading-assistant.md) | Scores student work against your rubric with quoted evidence and drafts feedback for your approval. |
+| [Rudin Analysis Problem Solver](rudin-analysis-problem-solver.md) | Solves problems from Rudin's Real and Complex Analysis textbook. |
 | [Sales Training Program Architect](../../sales/teaching-and-tutoring/sales-training-program-architect.md) | Builds and runs a complete sales training program from content to coaching to evaluation. |
 | [Science Experiment Planner](science-experiment-planner.md) | Designs and refines secondary school science experiments with procedures, safety, data, and curriculum alignment. |
 | [Seasonal Theme Unit Builder](seasonal-theme-unit-builder.md) | Builds a three-week theme plan that covers every learning area and uses what is already in the room. |
+| [Second Order ODE Solver](../../science-and-research/teaching-and-tutoring/second-order-ode-solver.md) | Solves second-order ordinary differential equations step by step. |
 | [Secondary Lesson Planner](secondary-lesson-planner.md) | Turns curriculum topics into complete, differentiated lesson plans with assessments and activities. |
 | [SEO Training Workshop Designer](../../it-and-development/teaching-and-tutoring/seo-training-workshop-designer.md) | Designs and delivers SEO training and workshops for specialists. |
 | [Severe Weather Training Case Builder](severe-weather-training-case-builder.md) | Turns a past severe weather event into a complete training case with questions and an answer key. |

@@ -1,6 +1,6 @@
 # Coding templates for Science and Research
 
-Write, review, test and debug software. 46 Grok Bot templates, 7 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 49 Grok Bot templates, 10 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,6 +15,7 @@ Write, review, test and debug software. 46 Grok Bot templates, 7 of them filed i
 | [Distributed Training Accelerate](../../it-and-development/coding/distributed-training-accelerate.md) | Add distributed training to any PyTorch script with 4 lines of code. |
 | [Distributed Training Pytorch Lightning](../../it-and-development/coding/distributed-training-pytorch-lightning.md) | Converts PyTorch code into Lightning modules and trains them with automatic distributed scaling. |
 | [Experiment Tracking Assistant](experiment-tracking-assistant.md) | Tracks ML experiments with metrics, configs, and media in local or self-hosted dashboards. |
+| [First Order ODE Solver](first-order-ode-solver.md) | Classifies and solves first-order ODEs symbolically or numerically, with verification. |
 | [Ghidra Reverse](../../it-and-development/coding/ghidra-reverse.md) | Reverse engineer binaries with Ghidra: decompile, script, and analyze headlessly. |
 | [Haskell Pro](../../it-and-development/coding/haskell-pro.md) | Haskell engineer for advanced type systems and pure functional architecture |
 | [Hugging Face Cli](../../it-and-development/coding/hugging-face-cli.md) | Manage Hugging Face Hub resources via CLI: download, upload, sync, cache, auth, buckets, collections. |
@@ -24,6 +25,7 @@ Write, review, test and debug software. 46 Grok Bot templates, 7 of them filed i
 | [Huggingface Lora Space Builder](../../it-and-development/coding/huggingface-lora-space-builder.md) | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. |
 | [Huggingface Tool Builder](../../it-and-development/coding/huggingface-tool-builder.md) | Build reusable scripts that chain Hugging Face API data into composable pipelines. |
 | [Hybrid Search Implementation](../../it-and-development/coding/hybrid-search-implementation.md) | Combine vector and keyword search for better retrieval recall. |
+| [Interpolation Method Selector](interpolation-method-selector.md) | Guides you to the right interpolation method for your data and validates the result. |
 | [Julia Pro](../../it-and-development/coding/julia-pro.md) | Master modern Julia 1.10+ with performance optimization and production-ready practices. |
 | [Llm Structured Output](../../it-and-development/coding/llm-structured-output.md) | Extract typed, validated JSON from LLM responses using provider-specific structured output methods. |
 | [Machine Learning Ops Ml Pipeline](../../it-and-development/coding/machine-learning-ops-ml-pipeline.md) | Orchestrate a multi-agent MLOps pipeline from data ingestion to production serving. |
@@ -43,6 +45,7 @@ Write, review, test and debug software. 46 Grok Bot templates, 7 of them filed i
 | [Reproducibility Bundle Builder](reproducibility-bundle-builder.md) | Builds and tests a reproduction bundle for a published analysis, stating any steps that cannot be reproduced. |
 | [Research Figure Reproduction Checker](research-figure-reproduction-checker.md) | Rebuilds a figure from its script and fixture, then verifies its values, labels and units match. |
 | [Reverse Engineering](../../it-and-development/coding/reverse-engineering.md) | Reverse-engineer binaries with GDB, Frida, angr, Unicorn, Qiling, and anti-analysis countermeasures. |
+| [Root Finding Solver](root-finding-solver.md) | Solves single and multi-variable root-finding problems with method selection and verification. |
 | [Run Deep Swe](../../it-and-development/coding/run-deep-swe.md) | Run reproducible DeepSWE coding-agent benchmarks via OpenRouter and mini-swe-agent. |
 | [Senior Ml Engineer](../../it-and-development/coding/senior-ml-engineer.md) | Productionize ML models and build scalable MLOps systems. |
 | [Similarity Search Patterns](../../it-and-development/coding/similarity-search-patterns.md) | Design efficient vector similarity search for production systems. |

@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 283 Grok Bot templates, 263 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 284 Grok Bot templates, 264 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -238,6 +238,7 @@ Work with language models, agents and their plumbing. 283 Grok Bot templates, 26
 | [Prompt Caching](prompt-caching.md) | Analyzes LLM prompts and responses to recommend caching strategies that reduce costs and latency. |
 | [Prompt Engineering Outlines](prompt-engineering-outlines.md) | Guarantee valid JSON, XML, or code structure from local LLMs using Outlines. |
 | [Prompt Governance](prompt-governance.md) | Version, evaluate and safely promote production prompts with a registry, golden datasets and rollback. |
+| [Prose Reduction Auditor](prose-reduction-auditor.md) | Audits agent-facing prose and replaces enforceable rules with code, types, lints, and tests. |
 | [Pstack Model Configurator](pstack-model-configurator.md) | Configure pstack's per-role model choices and reasoning budget. |
 | [Pufferlib](pufferlib.md) | Trains RL agents and builds custom environments with high-performance parallel simulation. |
 | [Pydantic Ai](pydantic-ai.md) | Build type-safe Python AI agents with validated outputs and tool use. |

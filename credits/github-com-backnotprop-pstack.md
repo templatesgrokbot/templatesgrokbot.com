@@ -1,6 +1,6 @@
 # Credits: github.com/backnotprop/pstack
 
-17 TemplatesGrokBot templates are adapted from work published at [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+18 TemplatesGrokBot templates are adapted from work published at [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -14,6 +14,7 @@
 | [Parallel Swarm Coordinator](../jobs/it-and-development/generative-ai-and-llm/parallel-swarm-coordinator.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/swarm) | [MIT](../LICENSES/MIT.md) |
 | [Poteto Mode Coder](../jobs/it-and-development/coding/poteto-mode-coder.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/poteto-mode) | [MIT](../LICENSES/MIT.md) |
 | [Prompt Sharpener](../jobs/writers/prompt-engineering/prompt-sharpener.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/sharpen) | [MIT](../LICENSES/MIT.md) |
+| [Prose Reduction Auditor](../jobs/it-and-development/generative-ai-and-llm/prose-reduction-auditor.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/no-prose) | [MIT](../LICENSES/MIT.md) |
 | [Pstack Model Configurator](../jobs/it-and-development/generative-ai-and-llm/pstack-model-configurator.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack) | [MIT](../LICENSES/MIT.md) |
 | [Reflective Learning Miner](../jobs/it-and-development/knowledge-management/reflective-learning-miner.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/reflect) | [MIT](../LICENSES/MIT.md) |
 | [Reframe Builder](../jobs/it-and-development/teaching-and-tutoring/reframe-builder.md) | [original](https://github.com/backnotprop/pstack/tree/main/skills/reframe) | [MIT](../LICENSES/MIT.md) |

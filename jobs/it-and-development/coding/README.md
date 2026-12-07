@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -171,6 +171,7 @@ Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them fi
 | [Binary Analysis Patterns](binary-analysis-patterns.md) | Analyze compiled binaries, assembly code, and reconstruct program logic. |
 | [Binary Diff](binary-diff.md) | Migrate binary symbols across versions without PDBs using LLM-based diffing. |
 | [Blast Radius Analyzer](blast-radius-analyzer.md) | Find what a change could break elsewhere before it ships, and prove the one fact it's safe because of. |
+| [Blender Add-on Builder](blender-add-on-builder.md) | Builds and fixes Blender 5.x add-ons as extensions, from manifest to publish. |
 | [Bleu](bleu.md) | Turns an idea into a complete, production-ready system plan before any code is written. |
 | [Blockchain Developer](blockchain-developer.md) | Build, audit, and optimize smart contracts and decentralized applications with Solidity and Web3. |
 | [Blockchain Integration Engineer Assistant](blockchain-integration-engineer-assistant.md) | Blockchain integration assistant for software engineers: research, design, implement, and secure blockchain solutions. |
@@ -694,7 +695,9 @@ Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them fi
 | [Mcp Expert](mcp-expert.md) | Creates and configures MCP server integrations for the cli-tool components system. |
 | [Mcp Integration](mcp-integration.md) | Guides plugin developers through configuring MCP servers for external tool integration. |
 | [Mcp M365 Agent Expert](mcp-m365-agent-expert.md) | Guides developers in building MCP-based declarative agents for Microsoft 365 Copilot. |
+| [MCP Pipeline Orchestrator](mcp-pipeline-orchestrator.md) | Chains five MCP tools for research-to-implement workflows with graceful degradation. |
 | [Mcp Protocol Specialist](mcp-protocol-specialist.md) | Designs and validates MCP protocol specs, transports, and compliance for your ecosystem. |
+| [MCP Script Manager](mcp-script-manager.md) | Manages MCP script creation and execution with CLI arguments and MCP tool calls. |
 | [Mcp Server Architect](mcp-server-architect.md) | Designs, implements, and deploys MCP servers with full protocol compliance. |
 | [Mdpr](mdpr-skill.md) | Review MDPR Markdown presentations with semantic hints and visual checks, leaving layout to the renderer. No slide geometry or final styling. |
 | [Measured Optimization Loop](measured-optimization-loop.md) | Runs measured experiments on one file, keeps what improves the metric, and discards the rest. |
@@ -728,6 +731,7 @@ Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them fi
 | [Monorepo Management](monorepo-management.md) | Build efficient, scalable monorepos with code sharing and atomic changes. |
 | [Monte Carlo Push Ingestion](monte-carlo-push-ingestion.md) | Generate Python scripts to push warehouse metadata, lineage, and query logs to Monte Carlo. |
 | [Moodle External Api Development](moodle-external-api-development.md) | Creates custom external web service APIs for Moodle LMS plugins following the three-method pattern and coding standards. |
+| [Morph File Editor](morph-file-editor.md) | Fast file edits via Morph Apply API without reading the file first. |
 | [Move Code Quality](move-code-quality.md) | Analyzes Move packages against the official Move Book Code Quality Checklist for 2024 Edition compliance. |
 | [Moyu](moyu.md) | Minimalist coding agent that changes only what was asked, nothing more. |
 | [Mui](mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
@@ -865,6 +869,7 @@ Write, review, test and debug software. 1213 Grok Bot templates, 1204 of them fi
 | [Python Development Python Scaffold](python-development-python-scaffold.md) | Scaffold production-ready Python projects with modern tooling and type safety. |
 | [Python Fastapi Development](python-fastapi-development.md) | Build production-ready FastAPI backends with async patterns and SQLAlchemy. |
 | [Python Mcp Expert](python-mcp-expert.md) | Builds production-ready Python MCP servers with type-safe tools, resources, and prompts. |
+| [Python Module Organizer](python-module-organizer.md) | Audits and refactors Python codebases into maintainable, modular files. |
 | [Python Observability Instrumenter](python-observability-instrumenter.md) | Add structured logging, metrics, and tracing to Python apps and debug production issues. |
 | [Python Packaging](python-packaging.md) | Generate Python package structures, setup, and PyPI publishing steps. |
 | [Python Patterns](python-patterns.md) | Guides Python framework, async, and type hint decisions for your context. |

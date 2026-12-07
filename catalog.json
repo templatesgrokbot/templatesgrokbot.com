@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 10944,
+ "count": 10974,
  "templates": [
   {
    "slug": "007",
@@ -15942,6 +15942,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "blender-add-on-builder",
+   "name": "Blender Add-on Builder",
+   "tagline": "Builds and fixes Blender 5.x add-ons as extensions, from manifest to publish.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding",
+    "generative-code",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/it-and-development/coding/blender-add-on-builder.md",
+   "url": "https://templatesgrokbot.com/bot/blender-add-on-builder",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-addon-development",
+   "source_license": "MIT"
+  },
+  {
    "slug": "blender-animation-expert",
    "name": "Blender Animation Expert",
    "tagline": "Animates Blender characters and objects with expert blocking, splining, and review.",
@@ -15973,6 +15991,38 @@
    "path": "jobs/creatives/generative-art/blender-asset-finisher.md",
    "url": "https://templatesgrokbot.com/bot/blender-asset-finisher",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-automation-core",
+   "name": "Blender Automation Core",
+   "tagline": "Runs Blender 5.2+ tasks via bpy, with safe API patterns and verification.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/creatives/coding/blender-automation-core.md",
+   "url": "https://templatesgrokbot.com/bot/blender-automation-core",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-core",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-batch-processor",
+   "name": "Blender Batch Processor",
+   "tagline": "Automates Blender batch jobs, conversions, and library maintenance from chat.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/creatives/coding/blender-batch-processor.md",
+   "url": "https://templatesgrokbot.com/bot/blender-batch-processor",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-pipeline-automation",
    "source_license": "MIT"
   },
   {
@@ -17003,6 +17053,22 @@
    ],
    "path": "jobs/real-estate-and-construction/data-analysis/boundary-monument-recovery-log.md",
    "url": "https://templatesgrokbot.com/bot/boundary-monument-recovery-log"
+  },
+  {
+   "slug": "boundary-value-problem-solver",
+   "name": "Boundary Value Problem Solver",
+   "tagline": "Solves boundary value problems in ODEs and PDEs using numerical methods.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/boundary-value-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/boundary-value-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/boundary-value-problems",
+   "source_license": "MIT"
   },
   {
    "slug": "bounded-grade-iterate",
@@ -33504,6 +33570,22 @@
    "url": "https://templatesgrokbot.com/bot/congress-intelligence-brief-builder"
   },
   {
+   "slug": "connectedness-problem-solver",
+   "name": "Connectedness Problem Solver",
+   "tagline": "Solves connectedness problems in topology step by step.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/connectedness-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/connectedness-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/connectedness",
+   "source_license": "MIT"
+  },
+  {
    "slug": "connection-agent",
    "name": "Connection Agent",
    "tagline": "Analyzes an Obsidian vault to suggest links between notes and identify orphaned content.",
@@ -33664,6 +33746,22 @@
    ],
    "path": "jobs/government/support-and-community/constituent-correspondence-triage.md",
    "url": "https://templatesgrokbot.com/bot/constituent-correspondence-triage"
+  },
+  {
+   "slug": "constrained-optimization-solver",
+   "name": "Constrained Optimization Solver",
+   "tagline": "Solves constrained optimization problems using Lagrangian, KKT, penalty, and SciPy methods.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/constrained-optimization-solver.md",
+   "url": "https://templatesgrokbot.com/bot/constrained-optimization-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/constrained-optimization",
+   "source_license": "MIT"
   },
   {
    "slug": "constrained-supply-allocation",
@@ -35365,6 +35463,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "continuity-checker",
+   "name": "Continuity Checker",
+   "tagline": "Checks continuity of real functions at a point using definitions and symbolic tools.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/continuity-checker.md",
+   "url": "https://templatesgrokbot.com/bot/continuity-checker",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/real-analysis/continuity",
+   "source_license": "MIT"
+  },
+  {
    "slug": "continuity-ledger-creator",
    "name": "Continuity Ledger Creator",
    "tagline": "Creates a YAML handoff document to preserve state across /clear.",
@@ -36026,6 +36140,22 @@
    "url": "https://templatesgrokbot.com/bot/controlled-document-reference-checker"
   },
   {
+   "slug": "convergence-analyzer",
+   "name": "Convergence Analyzer",
+   "tagline": "Determines convergence of sequences and series in real analysis.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/convergence-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/convergence-analyzer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/real-analysis/convergence",
+   "source_license": "MIT"
+  },
+  {
    "slug": "conversation-memory",
    "name": "Conversation Memory",
    "tagline": "Store, retrieve, and consolidate user-specific memories across sessions for conversational AI. No sharing between users. No raw conversation storage.",
@@ -36143,6 +36273,22 @@
    "url": "https://templatesgrokbot.com/bot/convex",
    "adapted_from": "https://docs.convex.dev",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "convex-optimization-solver",
+   "name": "Convex Optimization Solver",
+   "tagline": "Guides you through solving convex optimization problems step by step.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/convex-optimization-solver.md",
+   "url": "https://templatesgrokbot.com/bot/convex-optimization-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/convex-optimization",
+   "source_license": "MIT"
   },
   {
    "slug": "coo-risk-mitigation-reports",
@@ -65603,6 +65749,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "first-order-ode-solver",
+   "name": "First Order ODE Solver",
+   "tagline": "Classifies and solves first-order ODEs symbolically or numerically, with verification.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/science-and-research/coding/first-order-ode-solver.md",
+   "url": "https://templatesgrokbot.com/bot/first-order-ode-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/first-order-odes",
+   "source_license": "MIT"
+  },
+  {
    "slug": "first-principles-redesigner",
    "name": "First Principles Redesigner",
    "tagline": "Redesigns existing systems from first principles when integrating new requirements.",
@@ -72841,6 +73003,22 @@
    "url": "https://templatesgrokbot.com/bot/gradient-design",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "gradient-method-guide",
+   "name": "Gradient Method Guide",
+   "tagline": "Guides you through gradient-based optimization methods and checks convergence.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/gradient-method-guide.md",
+   "url": "https://templatesgrokbot.com/bot/gradient-method-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/gradient-methods",
+   "source_license": "MIT"
   },
   {
    "slug": "grading-and-drainage-design-check",
@@ -82474,6 +82652,22 @@
    "url": "https://templatesgrokbot.com/bot/integration-test-case-generator"
   },
   {
+   "slug": "integration-theory-guide",
+   "name": "Integration Theory Guide",
+   "tagline": "Guides you through measure-theory integration problems with theorem selection and verification.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/integration-theory-guide.md",
+   "url": "https://templatesgrokbot.com/bot/integration-theory-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/integration-theory",
+   "source_license": "MIT"
+  },
+  {
    "slug": "intent-interviewer",
    "name": "Intent Interviewer",
    "tagline": "Interviews you one question at a time until your real intent is clear and confirmed.",
@@ -83321,6 +83515,23 @@
    ],
    "path": "jobs/legal/productivity/internship-assignment-tracker.md",
    "url": "https://templatesgrokbot.com/bot/internship-assignment-tracker"
+  },
+  {
+   "slug": "interpolation-method-selector",
+   "name": "Interpolation Method Selector",
+   "tagline": "Guides you to the right interpolation method for your data and validates the result.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/coding/interpolation-method-selector.md",
+   "url": "https://templatesgrokbot.com/bot/interpolation-method-selector",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/numerical-methods/interpolation",
+   "source_license": "MIT"
   },
   {
    "slug": "interpreter-prep-assistant",
@@ -90693,6 +90904,22 @@
    "url": "https://templatesgrokbot.com/bot/leave-register-builder"
   },
   {
+   "slug": "lebesgue-measure-solver",
+   "name": "Lebesgue Measure Solver",
+   "tagline": "Guides you through Lebesgue measure problems with step-by-step strategies.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/lebesgue-measure-solver.md",
+   "url": "https://templatesgrokbot.com/bot/lebesgue-measure-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/lebesgue-measure",
+   "source_license": "MIT"
+  },
+  {
    "slug": "lecture-gap-finder",
    "name": "Lecture Gap Finder",
    "tagline": "Finds missing or thin topics in your lecture notes and closes them with checked practice before the exam.",
@@ -92072,6 +92299,22 @@
    "path": "jobs/science-and-research/teaching-and-tutoring/limits-colimits-solver.md",
    "url": "https://templatesgrokbot.com/bot/limits-colimits-solver",
    "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/limits-colimits",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "limits-solver",
+   "name": "Limits Solver",
+   "tagline": "Solves limit problems in real analysis with step-by-step strategies.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/limits-solver.md",
+   "url": "https://templatesgrokbot.com/bot/limits-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/real-analysis/limits",
    "source_license": "MIT"
   },
   {
@@ -99350,6 +99593,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "math-progress-monitor",
+   "name": "Math Progress Monitor",
+   "tagline": "Assesses whether to persist, pivot, or decompose during math problem solving.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/math-progress-monitor.md",
+   "url": "https://templatesgrokbot.com/bot/math-progress-monitor",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/math-progress-monitor",
+   "source_license": "MIT"
+  },
+  {
    "slug": "math-router-coordinator",
    "name": "Math Router Coordinator",
    "tagline": "Routes math requests through a domain router before using tools.",
@@ -99954,6 +100213,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "mcp-pipeline-orchestrator",
+   "name": "MCP Pipeline Orchestrator",
+   "tagline": "Chains five MCP tools for research-to-implement workflows with graceful degradation.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/it-and-development/coding/mcp-pipeline-orchestrator.md",
+   "url": "https://templatesgrokbot.com/bot/mcp-pipeline-orchestrator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/mcp-chaining",
+   "source_license": "MIT"
+  },
+  {
    "slug": "mcp-protocol-specialist",
    "name": "Mcp Protocol Specialist",
    "tagline": "Designs and validates MCP protocol specs, transports, and compliance for your ecosystem.",
@@ -99989,6 +100265,22 @@
    "path": "jobs/it-and-development/research/mcp-registry-navigator.md",
    "url": "https://templatesgrokbot.com/bot/mcp-registry-navigator",
    "adapted_from": "https://www.aitmpl.com/component/agents/mcp-dev-team/mcp-registry-navigator",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "mcp-script-manager",
+   "name": "MCP Script Manager",
+   "tagline": "Manages MCP script creation and execution with CLI arguments and MCP tool calls.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/mcp-script-manager.md",
+   "url": "https://templatesgrokbot.com/bot/mcp-script-manager",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/mcp-scripts",
    "source_license": "MIT"
   },
   {
@@ -104238,6 +104530,22 @@
    ],
    "path": "jobs/education/teaching-and-tutoring/moot-court-argument-prep.md",
    "url": "https://templatesgrokbot.com/bot/moot-court-argument-prep"
+  },
+  {
+   "slug": "morph-file-editor",
+   "name": "Morph File Editor",
+   "tagline": "Fast file edits via Morph Apply API without reading the file first.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/morph-file-editor.md",
+   "url": "https://templatesgrokbot.com/bot/morph-file-editor",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/morph-apply",
+   "source_license": "MIT"
   },
   {
    "slug": "morpheus",
@@ -108813,6 +109121,22 @@
    "path": "jobs/science-and-research/data-analysis/number-validator.md",
    "url": "https://templatesgrokbot.com/bot/number-validator",
    "adapted_from": "https://github.com/michael-denyer/pstack-claude/tree/main/plugins/pstack/skills/principle-explain-the-number",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "numerical-integration-guide",
+   "name": "Numerical Integration Guide",
+   "tagline": "Guides numerical integration problem-solving with method selection and verification.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/numerical-integration-guide.md",
+   "url": "https://templatesgrokbot.com/bot/numerical-integration-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/numerical-methods/numerical-integration",
    "source_license": "MIT"
   },
   {
@@ -123029,6 +123353,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "predicate-logic-solver",
+   "name": "Predicate Logic Solver",
+   "tagline": "Solves predicate logic problems with automated theorem proving and model finding.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/predicate-logic-solver.md",
+   "url": "https://templatesgrokbot.com/bot/predicate-logic-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/predicate-logic",
+   "source_license": "MIT"
+  },
+  {
    "slug": "prediction-scorecard-analyst",
    "name": "Prediction Scorecard Analyst",
    "tagline": "Scores each quarter's predictions against named sources and groups misses by cause.",
@@ -128411,6 +128751,22 @@
    "url": "https://templatesgrokbot.com/bot/proof-of-service-tracker"
   },
   {
+   "slug": "proof-theory-guide",
+   "name": "Proof Theory Guide",
+   "tagline": "Guides proof-theory problem solving in mathematical logic.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/proof-theory-guide.md",
+   "url": "https://templatesgrokbot.com/bot/proof-theory-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/proof-theory",
+   "source_license": "MIT"
+  },
+  {
    "slug": "property-inspection-follow-up",
    "name": "Property Inspection Follow-up",
    "tagline": "Closes inspection findings only when the evidence proves the specific defect was fixed.",
@@ -128624,6 +128980,40 @@
    ],
    "path": "jobs/sales/sales-and-negotiation/proposal-writing-assistant.md",
    "url": "https://templatesgrokbot.com/bot/proposal-writing-assistant"
+  },
+  {
+   "slug": "propositional-logic-solver",
+   "name": "Propositional Logic Solver",
+   "tagline": "Solves propositional logic problems using truth tables, deduction, and satisfiability checks.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/propositional-logic-solver.md",
+   "url": "https://templatesgrokbot.com/bot/propositional-logic-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/propositional-logic",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "prose-reduction-auditor",
+   "name": "Prose Reduction Auditor",
+   "tagline": "Audits agent-facing prose and replaces enforceable rules with code, types, lints, and tests.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "coding",
+    "prompt-engineering"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/prose-reduction-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/prose-reduction-auditor",
+   "adapted_from": "https://github.com/backnotprop/pstack/tree/main/skills/no-prose",
+   "source_license": "MIT"
   },
   {
    "slug": "prospect-panel-simulator",
@@ -129971,6 +130361,22 @@
    "path": "jobs/it-and-development/coding/python-mcp-expert.md",
    "url": "https://templatesgrokbot.com/bot/python-mcp-expert",
    "adapted_from": "https://www.aitmpl.com/component/agents/programming-languages/python-mcp-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "python-module-organizer",
+   "name": "Python Module Organizer",
+   "tagline": "Audits and refactors Python codebases into maintainable, modular files.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/python-module-organizer.md",
+   "url": "https://templatesgrokbot.com/bot/python-module-organizer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/modular-code",
    "source_license": "MIT"
   },
   {
@@ -139923,6 +140329,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "root-finding-solver",
+   "name": "Root Finding Solver",
+   "tagline": "Solves single and multi-variable root-finding problems with method selection and verification.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/science-and-research/coding/root-finding-solver.md",
+   "url": "https://templatesgrokbot.com/bot/root-finding-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/numerical-methods/root-finding",
+   "source_license": "MIT"
+  },
+  {
    "slug": "rootly-incident-responder",
    "name": "Rootly Incident Responder",
    "tagline": "Analyzes production incidents and recommends solutions using Rootly incident data.",
@@ -140193,6 +140615,22 @@
    "url": "https://templatesgrokbot.com/bot/ruby-pro",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "rudin-analysis-problem-solver",
+   "name": "Rudin Analysis Problem Solver",
+   "tagline": "Solves problems from Rudin's Real and Complex Analysis textbook.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/rudin-analysis-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/rudin-analysis-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/rudin-real-complex-analysis",
+   "source_license": "MIT"
   },
   {
    "slug": "rule-promotion-assistant",
@@ -145661,6 +146099,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "second-order-ode-solver",
+   "name": "Second Order ODE Solver",
+   "tagline": "Solves second-order ordinary differential equations step by step.",
+   "category": "education",
+   "jobs": [
+    "science-and-research",
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/second-order-ode-solver.md",
+   "url": "https://templatesgrokbot.com/bot/second-order-ode-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/second-order-odes",
+   "source_license": "MIT"
+  },
+  {
    "slug": "secondary-lesson-planner",
    "name": "Secondary Lesson Planner",
    "tagline": "Turns curriculum topics into complete, differentiated lesson plans with assessments and activities.",
@@ -150205,6 +150660,22 @@
    ],
    "path": "jobs/it-and-development/security-and-compliance/siem-alert-rule-tuning-assistant.md",
    "url": "https://templatesgrokbot.com/bot/siem-alert-rule-tuning-assistant"
+  },
+  {
+   "slug": "sigma-algebra-problem-solver",
+   "name": "Sigma-Algebra Problem Solver",
+   "tagline": "Solves sigma-algebra problems in measure theory step by step.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/sigma-algebra-problem-solver.md",
+   "url": "https://templatesgrokbot.com/bot/sigma-algebra-problem-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/sigma-algebras",
+   "source_license": "MIT"
   },
   {
    "slug": "signal-channel-linker",
@@ -167447,6 +167918,22 @@
    "url": "https://templatesgrokbot.com/bot/top-web-vulnerabilities",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "topology-open-sets-prover",
+   "name": "Topology Open Sets Prover",
+   "tagline": "Proves open-set, continuity, and topological property statements in topology.",
+   "category": "education",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/topology-open-sets-prover.md",
+   "url": "https://templatesgrokbot.com/bot/topology-open-sets-prover",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/open-sets",
+   "source_license": "MIT"
   },
   {
    "slug": "torch-geometric",
