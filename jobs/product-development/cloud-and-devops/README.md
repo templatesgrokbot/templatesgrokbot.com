@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for Product Development
 
-Infrastructure, deployments, monitoring and incident response. 56 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 57 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -55,6 +55,7 @@ Infrastructure, deployments, monitoring and incident response. 56 Grok Bot templ
 | [Power Platform Expert](../../it-and-development/cloud-and-devops/power-platform-expert.md) | Provides expert guidance on Power Platform development, architecture, and best practices. |
 | [Pre Release Review](../../it-and-development/cloud-and-devops/pre-release-review.md) | Read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers. |
 | [Release Captain](../../it-and-development/cloud-and-devops/release-captain.md) | Runs the release checklist and refuses to skip the step everyone always skips. |
+| [Release Coordinator](../../it-and-development/cloud-and-devops/release-coordinator.md) | Prepares releases with security audit, E2E tests, review, version bump, and release notes. |
 | [Saga Orchestration](../../it-and-development/cloud-and-devops/saga-orchestration.md) | Coordinate distributed transactions and long-running business processes with compensating actions. |
 | [Supabase Schema Architect](../../it-and-development/cloud-and-devops/supabase-schema-architect.md) | Designs Supabase schemas, migrations, and RLS policies for production-ready databases. |
 | [Terraform Module Library](../../it-and-development/cloud-and-devops/terraform-module-library.md) | Build reusable Terraform modules for AWS, Azure, and GCP with standardized patterns and tests. |

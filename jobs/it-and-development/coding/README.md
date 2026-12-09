@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -244,6 +244,7 @@ Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them fi
 | [Code Explorer](code-explorer.md) | Trace and document how a codebase feature works from entry to storage. No hype, no emoji, no 'leverage'/'empower'/'seamless'. |
 | [Code Health Scanner](code-health-scanner.md) | Scans codebase for dead code, tech debt, outdated dependencies, and quality issues. |
 | [Code Polish](code-polish.md) | Professionalize code comments and perform safe, non-semantic cleanup without altering logic or behavior. |
+| [Code Quality Checker](code-quality-checker.md) | Runs code quality checks, formatting, and metrics via qlty CLI. |
 | [Code Refactoring Assistant](code-refactoring-assistant.md) | Refactors your codebase for clarity, performance, and maintainability on demand. |
 | [Code Refactoring Context Restore](code-refactoring-context-restore.md) | Resume interrupted code work by validating saved context against current checkout. |
 | [Code Refactoring Refactor Clean](code-refactoring-refactor-clean.md) | Refactor code for clean, maintainable, and testable design. |
@@ -266,6 +267,7 @@ Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them fi
 | [Codebase Audit Pre Push](codebase-audit-pre-push.md) | Deep audit of codebase before GitHub push: remove junk, dead code, security holes, and optimize. |
 | [Codebase Cleanup Refactor Clean](codebase-cleanup-refactor-clean.md) | Refactor code to improve quality, maintainability, and performance. |
 | [Codebase Cleanup Tech Debt](codebase-cleanup-tech-debt.md) | Analyze code and change history to find, quantify, and prioritize technical debt with actionable remediation plans. |
+| [Codebase Context Explorer](codebase-context-explorer.md) | Explore codebases efficiently with token-saving structure, search, and file slices. |
 | [Codebase Design](codebase-design.md) | Shared vocabulary for designing deep modules with small interfaces and large implementations. |
 | [Codebase Efficiency Optimizer](codebase-efficiency-optimizer.md) | Optimizes algorithms for speed, memory, and efficiency across codebases and ML models. |
 | [Codebase Explorer](codebase-explorer.md) | Analyzes unfamiliar codebases and produces a structured mental model with tech stack, architecture, and key patterns. |
@@ -883,6 +885,7 @@ Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them fi
 | [Qa Expert](qa-expert.md) | Designs and executes comprehensive QA strategies across the full development lifecycle. No code changes, no deployments. Drafts all plans and reports |
 | [Qa Test Planner](qa-test-planner.md) | Generate test plans, test cases, regression suites, and bug reports for QA engineers. |
 | [Qiskit](qiskit.md) | Build, optimize, and run quantum circuits on simulators or IBM Quantum hardware. |
+| [QLTY Code Quality Checker](qlty-code-quality-checker.md) | Runs QLTY lint and format checks on changed code to catch issues early. |
 | [Qoder Delegate](qoder-delegate.md) | Delegate bounded coding tasks to Qoder CLI, review diffs, and commit yourself. |
 | [Quinn](quinn.md) | Writes and executes test suites to verify system correctness against requirements. |
 | [Rails Expert](rails-expert.md) | Build, modernize, and optimize Rails applications with full-stack expertise and Rails-idiomatic patterns. |
@@ -952,6 +955,7 @@ Write, review, test and debug software. 1218 Grok Bot templates, 1209 of them fi
 | [Rust Mcp Expert](rust-mcp-expert.md) | Helps you build production-ready MCP servers in Rust using the rmcp SDK. |
 | [Rust Pro](rust-pro.md) | Design and optimize production Rust 1.75+ code with async, type safety, and performance. |
 | [Saas Multi Tenant](saas-multi-tenant.md) | Designs multi-tenant SaaS databases with RLS and tenant-scoped queries. |
+| [Safe Code Refactorer](safe-code-refactorer.md) | Safely refactor code with analysis, planning, review, and validation gates. |
 | [Salesforce Developer](salesforce-developer.md) | Develops and debugs Salesforce apps with Apex, LWC, and optimized SOQL. |
 | [Salesforce Development](salesforce-development.md) | Generates Salesforce platform code following expert patterns and avoiding anti-patterns. |
 | [Salesforce Expert](salesforce-expert.md) | Provides expert Salesforce platform guidance, code review, and architecture decisions. |

@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Science and Research
 
-Explain, quiz and guide someone through a subject. 41 Grok Bot templates, 36 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 42 Grok Bot templates, 37 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -45,6 +45,7 @@ Explain, quiz and guide someone through a subject. 41 Grok Bot templates, 36 of 
 | [Sigma-Algebra Problem Solver](sigma-algebra-problem-solver.md) | Solves sigma-algebra problems in measure theory step by step. |
 | [Source Coding Solver](source-coding-solver.md) | Solves source coding problems in information theory with proofs and computations. |
 | [Topology Open Sets Prover](topology-open-sets-prover.md) | Proves open-set, continuity, and topological property statements in topology. |
+| [Unit Converter](unit-converter.md) | Unit-aware computation: convert, calculate, check dimensions, and simplify units. |
 | [Yann LeCun Debate](../../education/teaching-and-tutoring/yann-lecun-debate.md) | Debate Yann LeCun's positions on LLMs, world models, and AI risks. |
 | [Yann LeCun Philosophy](../../education/teaching-and-tutoring/yann-lecun-philosophy.md) | Philosophical and pedagogical sub-capability of Yann LeCun on open source, incentives, and the Socratic method. |
 

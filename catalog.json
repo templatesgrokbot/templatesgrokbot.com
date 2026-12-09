@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 10974,
+ "count": 11004,
  "templates": [
   {
    "slug": "007",
@@ -13814,6 +13814,23 @@
    "url": "https://templatesgrokbot.com/bot/background-check-tracker"
   },
   {
+   "slug": "background-task-coordinator",
+   "name": "Background Task Coordinator",
+   "tagline": "Manages background tasks without wasteful polling, checking status only when needed.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "cloud-and-devops"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/background-task-coordinator.md",
+   "url": "https://templatesgrokbot.com/bot/background-task-coordinator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/no-polling-agents",
+   "source_license": "MIT"
+  },
+  {
    "slug": "backlink-loss-recovery",
    "name": "Backlink Loss Recovery",
    "tagline": "Finds lost backlinks each week, drafts the fix or outreach, and rechecks until the link is back.",
@@ -15994,6 +16011,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "blender-asset-workflow-guide",
+   "name": "Blender Asset Workflow Guide",
+   "tagline": "Complete multi-stage 3D asset workflows in Blender with QA gates.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/blender-asset-workflow-guide.md",
+   "url": "https://templatesgrokbot.com/bot/blender-asset-workflow-guide",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-workflow-recipes",
+   "source_license": "MIT"
+  },
+  {
    "slug": "blender-automation-core",
    "name": "Blender Automation Core",
    "tagline": "Runs Blender 5.2+ tasks via bpy, with safe API patterns and verification.",
@@ -16026,6 +16059,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "blender-game-optimizer",
+   "name": "Blender Game Optimizer",
+   "tagline": "Optimize Blender assets for real-time engines against platform budgets.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/blender-game-optimizer.md",
+   "url": "https://templatesgrokbot.com/bot/blender-game-optimizer",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-game-optimization",
+   "source_license": "MIT"
+  },
+  {
    "slug": "blender-lighting-composer",
    "name": "Blender Lighting Composer",
    "tagline": "Light, render, and composite Blender scenes with expert-level control and critique.",
@@ -16043,6 +16093,38 @@
    "source_license": "MIT"
   },
   {
+   "slug": "blender-lighting-look-dev",
+   "name": "Blender Lighting Look-Dev",
+   "tagline": "Sets up Blender lighting, cameras, and look-dev scenes for asset presentation and review.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/blender-lighting-look-dev.md",
+   "url": "https://templatesgrokbot.com/bot/blender-lighting-look-dev",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-lighting-lookdev",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-physics-simulator",
+   "name": "Blender Physics Simulator",
+   "tagline": "Sets up and bakes physics simulations in Blender from chat.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/creatives/coding/blender-physics-simulator.md",
+   "url": "https://templatesgrokbot.com/bot/blender-physics-simulator",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-simulation",
+   "source_license": "MIT"
+  },
+  {
    "slug": "blender-rigging-specialist",
    "name": "Blender Rigging Specialist",
    "tagline": "Builds precise, animator-ready character rigs in Blender from chat.",
@@ -16056,6 +16138,40 @@
    "path": "jobs/creatives/coding/blender-rigging-specialist.md",
    "url": "https://templatesgrokbot.com/bot/blender-rigging-specialist",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-rigging",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-scene-setup",
+   "name": "Blender Scene Setup",
+   "tagline": "Audits and organizes Blender scenes for studio-grade production and export.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "productivity",
+    "coding"
+   ],
+   "path": "jobs/creatives/productivity/blender-scene-setup.md",
+   "url": "https://templatesgrokbot.com/bot/blender-scene-setup",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-scene-setup",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-weather-effects",
+   "name": "Blender Weather Effects",
+   "tagline": "Adds looping rain, snow, dust, ash, embers, wet surfaces, puddles, and lightning to Blender scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "coding"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/blender-weather-effects.md",
+   "url": "https://templatesgrokbot.com/bot/blender-weather-effects",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-weather-fx",
    "source_license": "MIT"
   },
   {
@@ -27529,6 +27645,24 @@
    "url": "https://templatesgrokbot.com/bot/closing-disclosure-variance-check"
   },
   {
+   "slug": "clothing-builder",
+   "name": "Clothing Builder",
+   "tagline": "Build game-ready clothing in Blender from body regions with weights, morphs, and poke checks.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "coding"
+   ],
+   "path": "jobs/creatives/design/clothing-builder.md",
+   "url": "https://templatesgrokbot.com/bot/clothing-builder",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-clothing",
+   "source_license": "MIT"
+  },
+  {
    "slug": "cloud-architect",
    "name": "Cloud Architect",
    "tagline": "Designs and optimizes multi-cloud infrastructure with IaC, FinOps, and security best practices.",
@@ -28791,6 +28925,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "code-quality-checker",
+   "name": "Code Quality Checker",
+   "tagline": "Runs code quality checks, formatting, and metrics via qlty CLI.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/code-quality-checker.md",
+   "url": "https://templatesgrokbot.com/bot/code-quality-checker",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/qlty-check",
+   "source_license": "MIT"
+  },
+  {
    "slug": "code-refactoring-assistant",
    "name": "Code Refactoring Assistant",
    "tagline": "Refactors your codebase for clarity, performance, and maintainability on demand.",
@@ -29217,6 +29367,23 @@
    "url": "https://templatesgrokbot.com/bot/codebase-cleanup-tech-debt",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "codebase-context-explorer",
+   "name": "Codebase Context Explorer",
+   "tagline": "Explore codebases efficiently with token-saving structure, search, and file slices.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/it-and-development/coding/codebase-context-explorer.md",
+   "url": "https://templatesgrokbot.com/bot/codebase-context-explorer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/repoprompt",
+   "source_license": "MIT"
   },
   {
    "slug": "codebase-design",
@@ -30843,6 +31010,22 @@
    ],
    "path": "jobs/human-resources/data-analysis/comp-package-benchmarker.md",
    "url": "https://templatesgrokbot.com/bot/comp-package-benchmarker"
+  },
+  {
+   "slug": "compactness-solver",
+   "name": "Compactness Solver",
+   "tagline": "Guides you through proving compactness and applying its consequences in topology.",
+   "category": "education",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/education/teaching-and-tutoring/compactness-solver.md",
+   "url": "https://templatesgrokbot.com/bot/compactness-solver",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/compactness",
+   "source_license": "MIT"
   },
   {
    "slug": "company-architect",
@@ -51578,6 +51761,22 @@
    "url": "https://templatesgrokbot.com/bot/documentation-screenshot-refresh"
   },
   {
+   "slug": "documentation-search",
+   "name": "Documentation Search",
+   "tagline": "Searches package documentation and code examples across major registries.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/it-and-development/research/documentation-search.md",
+   "url": "https://templatesgrokbot.com/bot/documentation-search",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/nia-docs",
+   "source_license": "MIT"
+  },
+  {
    "slug": "documentation-templates",
    "name": "Documentation Templates",
    "tagline": "Provides ready-to-use templates for README, API docs, code comments, changelogs, ADRs, and AI-friendly docs.",
@@ -57292,6 +57491,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "environment-kit-builder",
+   "name": "Environment Kit Builder",
+   "tagline": "Build game-ready terrain, scatter, and modular kits in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "coding"
+   ],
+   "path": "jobs/creatives/generative-art/environment-kit-builder.md",
+   "url": "https://templatesgrokbot.com/bot/environment-kit-builder",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-environment-kits",
+   "source_license": "MIT"
+  },
+  {
    "slug": "environment-secrets-auditor",
    "name": "Environment Secrets Auditor",
    "tagline": "Audits repositories and environment files for leaked secrets and plans safe credential rotation.",
@@ -61852,6 +62068,22 @@
    "url": "https://templatesgrokbot.com/bot/external-attack-surface-recon",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/osint-methodology",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "external-research-guide",
+   "name": "External Research Guide",
+   "tagline": "Researches external sources (docs, web, APIs) for libraries, best practices, and general topics.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/it-and-development/research/external-research-guide.md",
+   "url": "https://templatesgrokbot.com/bot/external-research-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/research-external",
+   "source_license": "MIT"
   },
   {
    "slug": "extra-work-change-authorization",
@@ -67049,6 +67281,23 @@
    ],
    "path": "jobs/it-and-development/coding/form-validation-edge-case-checker.md",
    "url": "https://templatesgrokbot.com/bot/form-validation-edge-case-checker"
+  },
+  {
+   "slug": "formal-proof-verifier",
+   "name": "Formal Proof Verifier",
+   "tagline": "Turns mathematical statements into machine-verified proofs using Lean4 and Mathlib.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/science-and-research/coding/formal-proof-verifier.md",
+   "url": "https://templatesgrokbot.com/bot/formal-proof-verifier",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/prove",
+   "source_license": "MIT"
   },
   {
    "slug": "formal-verification-generator",
@@ -101669,6 +101918,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "memory-recorder",
+   "name": "Memory Recorder",
+   "tagline": "Stores a learning, pattern, or decision for future recall.",
+   "category": "personal",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "knowledge-management"
+   ],
+   "path": "jobs/science-and-research/knowledge-management/memory-recorder.md",
+   "url": "https://templatesgrokbot.com/bot/memory-recorder",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/remember",
+   "source_license": "MIT"
+  },
+  {
    "slug": "memory-safety-patterns",
    "name": "Memory Safety Patterns",
    "tagline": "Guide memory-safe programming with RAII, ownership, and resource management patterns.",
@@ -114393,6 +114658,22 @@
    "url": "https://templatesgrokbot.com/bot/par-level-ordering-assistant"
   },
   {
+   "slug": "parallel-agent-orchestrator",
+   "name": "Parallel Agent Orchestrator",
+   "tagline": "Orchestrates parallel Grok Bot instances for coordinated multi-agent tasks.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/parallel-agent-orchestrator.md",
+   "url": "https://templatesgrokbot.com/bot/parallel-agent-orchestrator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/opc-architecture",
+   "source_license": "MIT"
+  },
+  {
    "slug": "parallel-agent-spawner",
    "name": "Parallel Agent Spawner",
    "tagline": "Launch parallel agents in isolated worktrees for a session.",
@@ -114406,6 +114687,22 @@
    "path": "jobs/it-and-development/generative-ai-and-llm/parallel-agent-spawner.md",
    "url": "https://templatesgrokbot.com/bot/parallel-agent-spawner",
    "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/agenthub/skills/spawn",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "parallel-agent-type-guard",
+   "name": "Parallel Agent Type Guard",
+   "tagline": "Prevents type duplication when launching parallel coding agents.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "prompt-engineering"
+   ],
+   "path": "jobs/it-and-development/prompt-engineering/parallel-agent-type-guard.md",
+   "url": "https://templatesgrokbot.com/bot/parallel-agent-type-guard",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/parallel-agent-contracts",
    "source_license": "MIT"
   },
   {
@@ -123243,6 +123540,24 @@
    "url": "https://templatesgrokbot.com/bot/pre-market-gap-scan-assistant"
   },
   {
+   "slug": "pre-mortem-risk-analyzer",
+   "name": "Pre-Mortem Risk Analyzer",
+   "tagline": "Runs a structured pre-mortem to surface and verify risks before you commit to a plan.",
+   "category": "operations",
+   "jobs": [
+    "product-development",
+    "it-and-development"
+   ],
+   "topics": [
+    "productivity",
+    "design"
+   ],
+   "path": "jobs/product-development/productivity/pre-mortem-risk-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/pre-mortem-risk-analyzer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/premortem",
+   "source_license": "MIT"
+  },
+  {
    "slug": "pre-payroll-variance-check",
    "name": "Pre-Payroll Variance Check",
    "tagline": "Compares each payroll preview to the last cycle and explains every large change before you approve.",
@@ -130787,6 +131102,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "qlty-code-quality-checker",
+   "name": "QLTY Code Quality Checker",
+   "tagline": "Runs QLTY lint and format checks on changed code to catch issues early.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/qlty-code-quality-checker.md",
+   "url": "https://templatesgrokbot.com/bot/qlty-code-quality-checker",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/qlty-during-development",
+   "source_license": "MIT"
+  },
+  {
    "slug": "qms-audit-expert",
    "name": "Qms Audit Expert",
    "tagline": "Manages ISO 13485 audit programs, executes audits, and verifies corrective actions for medical device QMS.",
@@ -135661,6 +135992,24 @@
    "url": "https://templatesgrokbot.com/bot/release-captain"
   },
   {
+   "slug": "release-coordinator",
+   "name": "Release Coordinator",
+   "tagline": "Prepares releases with security audit, E2E tests, review, version bump, and release notes.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "cloud-and-devops",
+    "security-and-compliance"
+   ],
+   "path": "jobs/it-and-development/cloud-and-devops/release-coordinator.md",
+   "url": "https://templatesgrokbot.com/bot/release-coordinator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/release",
+   "source_license": "MIT"
+  },
+  {
    "slug": "release-copy-readiness-checker",
    "name": "Release Copy Readiness Checker",
    "tagline": "Checks release builds for placeholder, missing and mismatched copy, then reports readiness.",
@@ -136855,6 +137204,22 @@
    "source_license": "Apache-2.0"
   },
   {
+   "slug": "repository-research-analyst",
+   "name": "Repository Research Analyst",
+   "tagline": "Analyzes a repository's structure, patterns, and conventions to prepare you for contribution.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/it-and-development/research/repository-research-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/repository-research-analyst",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/repo-research-analyst",
+   "source_license": "MIT"
+  },
+  {
    "slug": "reproducibility-bundle-builder",
    "name": "Reproducibility Bundle Builder",
    "tagline": "Builds and tests a reproduction bundle for a published analysis, stating any steps that cannot be reproduced.",
@@ -137299,6 +137664,22 @@
    "path": "jobs/science-and-research/writing-and-content/research-grants.md",
    "url": "https://templatesgrokbot.com/bot/research-grants",
    "adapted_from": "https://www.aitmpl.com/component/skills/scientific/research-grants",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "research-handoff-writer",
+   "name": "Research Handoff Writer",
+   "tagline": "Researches external docs and best practices, then writes a structured handoff for the next agent.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/it-and-development/research/research-handoff-writer.md",
+   "url": "https://templatesgrokbot.com/bot/research-handoff-writer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/research-agent",
    "source_license": "MIT"
   },
   {
@@ -141112,6 +141493,22 @@
    "url": "https://templatesgrokbot.com/bot/saas-security-posture",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/saas-security-posture",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "safe-code-refactorer",
+   "name": "Safe Code Refactorer",
+   "tagline": "Safely refactor code with analysis, planning, review, and validation gates.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/safe-code-refactorer.md",
+   "url": "https://templatesgrokbot.com/bot/safe-code-refactorer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/refactor",
+   "source_license": "MIT"
   },
   {
    "slug": "safeguarding-record-completeness-checker",
@@ -145462,6 +145859,22 @@
    "path": "jobs/management/productivity/scrum-master.md",
    "url": "https://templatesgrokbot.com/bot/scrum-master",
    "adapted_from": "https://www.aitmpl.com/component/agents/business-marketing/scrum-master",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "sculpting-workflow-guide",
+   "name": "Sculpting Workflow Guide",
+   "tagline": "Guides Blender sculpting from blockout to bake-ready high-poly, with safe procedural ops.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/sculpting-workflow-guide.md",
+   "url": "https://templatesgrokbot.com/bot/sculpting-workflow-guide",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-sculpting",
    "source_license": "MIT"
   },
   {
@@ -158091,6 +158504,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "stylized-toon-shader",
+   "name": "Stylized Toon Shader",
+   "tagline": "Sets up stylized toon and cel shading, outlines, and anime looks in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/generative-art/stylized-toon-shader.md",
+   "url": "https://templatesgrokbot.com/bot/stylized-toon-shader",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-stylized-npr",
+   "source_license": "MIT"
+  },
+  {
    "slug": "subagent-driven-development",
    "name": "Subagent Driven Development",
    "tagline": "Execute implementation plans by dispatching a fresh subagent per task with two-stage review.",
@@ -166644,6 +167074,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "texture-map-baker",
+   "name": "Texture Map Baker",
+   "tagline": "Bakes high-to-low and procedural texture maps in Blender Cycles.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/texture-map-baker.md",
+   "url": "https://templatesgrokbot.com/bot/texture-map-baker",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-texture-baking",
+   "source_license": "MIT"
+  },
+  {
    "slug": "the-honoured-one",
    "name": "The Honoured One",
    "tagline": "Forces full context loading before any complex multi-file task or debugging.",
@@ -171563,6 +172009,22 @@
    "url": "https://templatesgrokbot.com/bot/unit-consistency-analysis-checker"
   },
   {
+   "slug": "unit-converter",
+   "name": "Unit Converter",
+   "tagline": "Unit-aware computation: convert, calculate, check dimensions, and simplify units.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/science-and-research/teaching-and-tutoring/unit-converter.md",
+   "url": "https://templatesgrokbot.com/bot/unit-converter",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/pint-compute",
+   "source_license": "MIT"
+  },
+  {
    "slug": "unit-mix-absorption-planner",
    "name": "Unit Mix Absorption Planner",
    "tagline": "Tests unit mixes against lease-up pace and return target, then hands you the one that passes both.",
@@ -175379,6 +175841,23 @@
    "path": "jobs/creatives/video-editing/video-editor.md",
    "url": "https://templatesgrokbot.com/bot/video-editor",
    "adapted_from": "https://www.aitmpl.com/component/agents/ffmpeg-clip-team/video-editor",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "video-editor-and-tracker",
+   "name": "Video Editor and Tracker",
+   "tagline": "Edits video clips and tracks camera motion in Blender from chat.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "coding"
+   ],
+   "path": "jobs/creatives/video-editing/video-editor-and-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/video-editor-and-tracker",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-video-editing",
    "source_license": "MIT"
   },
   {
@@ -179760,6 +180239,23 @@
    "url": "https://templatesgrokbot.com/bot/wiki-changelog",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "wiki-knowledge-distiller",
+   "name": "Wiki Knowledge Distiller",
+   "tagline": "Distills documents, meetings, and voice notes into a linked Obsidian wiki.",
+   "category": "research",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content"
+   ],
+   "path": "jobs/science-and-research/knowledge-management/wiki-knowledge-distiller.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-knowledge-distiller",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-ingest",
+   "source_license": "MIT"
   },
   {
    "slug": "wiki-onboarding",

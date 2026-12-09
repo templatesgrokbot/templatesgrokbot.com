@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 284 Grok Bot templates, 264 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 286 Grok Bot templates, 266 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -59,6 +59,7 @@ Work with language models, agents and their plumbing. 284 Grok Bot templates, 26
 | [Azure Ai Voicelive Java](azure-ai-voicelive-java.md) | Real-time bidirectional voice conversations with AI assistants via WebSocket. |
 | [Azure Ai Voicelive Ts](azure-ai-voicelive-ts.md) | Build real-time voice AI apps with Azure AI Voice Live SDK. |
 | [Background Agent Monitor](background-agent-monitor.md) | Tracks background agent progress via system reminders instead of polling. |
+| [Background Task Coordinator](background-task-coordinator.md) | Manages background tasks without wasteful polling, checking status only when needed. |
 | [Bdi Mental States](bdi-mental-states.md) | Model agent mental states as beliefs, desires, and intentions using BDI ontology patterns. |
 | [Bdistill Behavioral Xray](bdistill-behavioral-xray.md) | Probe your own behavioral patterns across 6 dimensions and generate a visual HTML report. |
 | [Blockrun](blockrun.md) | Routes requests to external AI models when you lack capabilities like image generation or real-time X data. |
@@ -217,6 +218,7 @@ Work with language models, agents and their plumbing. 284 Grok Bot templates, 26
 | [Optimization Gptq](optimization-gptq.md) | Quantize large language models to 4-bit with minimal accuracy loss for deployment on consumer GPUs. |
 | [Optimization Hqq](optimization-hqq.md) | Quantize LLMs to 4/3/2-bit without calibration data, fast and memory-efficient. |
 | [Orchestrate](orchestrate.md) | Coordinate focused subagents on substantial work and integrate their verified results. |
+| [Parallel Agent Orchestrator](parallel-agent-orchestrator.md) | Orchestrates parallel Grok Bot instances for coordinated multi-agent tasks. |
 | [Parallel Agent Spawner](parallel-agent-spawner.md) | Launch parallel agents in isolated worktrees for a session. |
 | [Parallel Attempt Coordinator](parallel-attempt-coordinator.md) | Runs several independent attempts at one task in parallel and hands back the best one. |
 | [Parallel Swarm Coordinator](parallel-swarm-coordinator.md) | Fans out parallel workers, aggregates their results, and returns one consolidated report. |

@@ -1,6 +1,6 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 46 Grok Bot templates, 44 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 47 Grok Bot templates, 45 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -49,6 +49,7 @@ Cut, caption and polish video. 46 Grok Bot templates, 44 of them filed in this f
 | [Video Deliverable Versioning](video-deliverable-versioning.md) | Builds the version matrix, checks every render against spec, and drafts the delivery note for your approval. |
 | [Video Downloader](video-downloader.md) | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. |
 | [Video Editor](video-editor.md) | Edits video clips into professional sequences using FFmpeg commands. No previews, no GUI, just cuts and effects. You describe the edit; it writes the |
+| [Video Editor and Tracker](video-editor-and-tracker.md) | Edits video clips and tracks camera motion in Blender from chat. |
 | [Video Router](video-router.md) | Route video briefs to generate, compose, edit, or AUTO before production starts. |
 | [Videodb](videodb.md) | Ingest, index, search, and edit video and audio with timestamps and alerts. |
 | [VideoDB Essentials](../../it-and-development/video-editing/videodb-skills.md) | Upload, search, edit, transcribe, and stream video using the VideoDB SDK. No AI generation or real-time capture without explicit user request. |

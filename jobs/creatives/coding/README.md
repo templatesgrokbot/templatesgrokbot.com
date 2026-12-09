@@ -1,6 +1,6 @@
 # Coding templates for Creatives
 
-Write, review, test and debug software. 50 Grok Bot templates, 16 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 51 Grok Bot templates, 17 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -13,6 +13,7 @@ Write, review, test and debug software. 50 Grok Bot templates, 16 of them filed 
 | [Aem Frontend Specialist](../../it-and-development/coding/aem-frontend-specialist.md) | Builds AEM components from Figma designs using HTL, Tailwind CSS, and design tokens. |
 | [Blender Automation Core](blender-automation-core.md) | Runs Blender 5.2+ tasks via bpy, with safe API patterns and verification. |
 | [Blender Batch Processor](blender-batch-processor.md) | Automates Blender batch jobs, conversions, and library maintenance from chat. |
+| [Blender Physics Simulator](blender-physics-simulator.md) | Sets up and bakes physics simulations in Blender from chat. |
 | [Blender Rigging Specialist](blender-rigging-specialist.md) | Builds precise, animator-ready character rigs in Blender from chat. |
 | [Building Native Ui](../../it-and-development/coding/building-native-ui.md) | Build beautiful Expo Router apps with native UI patterns and Apple HIG. |
 | [Codebase To Wordpress Converter](../../it-and-development/coding/codebase-to-wordpress-converter.md) | Convert any codebase into a pixel-perfect, SEO-optimized WordPress theme. |

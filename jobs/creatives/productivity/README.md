@@ -1,6 +1,6 @@
 # Productivity templates for Creatives
 
-Plan, prioritise and clear the recurring admin. 68 Grok Bot templates, 57 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, prioritise and clear the recurring admin. 69 Grok Bot templates, 58 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,6 +15,7 @@ Plan, prioritise and clear the recurring admin. 68 Grok Bot templates, 57 of the
 | [Audition Prep Scheduler](audition-prep-scheduler.md) | Builds a daily rehearsal plan so every audition gets enough prep time before its deadline. |
 | [Audition Sides Deadline Triage](audition-sides-deadline-triage.md) | Turns new audition notices into a verified prep schedule ordered by deadline and effort. |
 | [Audition Submission Tracker](audition-submission-tracker.md) | Tracks every audition notice, flags booking clashes, and keeps your tapes on deadline. |
+| [Blender Scene Setup](blender-scene-setup.md) | Audits and organizes Blender scenes for studio-grade production and export. |
 | [Brain Dump Organizer](../../management/productivity/brain-dump-organizer.md) | Turns a messy brain dump into organized projects, tasks, connections, and concrete next offers. |
 | [Brainstorming](../../management/productivity/brainstorming.md) | Turns rough ideas into validated designs through structured dialogue, one question at a time. |
 | [Brand Asset Request Triage](brand-asset-request-triage.md) | Collects design requests, fills the gaps, and ranks a queue you approve. |

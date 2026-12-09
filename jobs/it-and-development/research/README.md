@@ -1,6 +1,6 @@
 # Research templates for IT and Development
 
-Find sources, compare evidence and summarise what is known. 124 Grok Bot templates, 70 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 128 Grok Bot templates, 74 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -34,10 +34,12 @@ Find sources, compare evidence and summarise what is known. 124 Grok Bot templat
 | [Deepchem](../../science-and-research/research/deepchem.md) | Predict molecular properties and train ML models for drug discovery. |
 | [Defuddle](defuddle.md) | Extract clean markdown from web pages using Defuddle CLI. |
 | [Design Rationale Researcher](design-rationale-researcher.md) | Explains why code works this way, from the project's commit and PR record. |
+| [Documentation Search](documentation-search.md) | Searches package documentation and code examples across major registries. |
 | [Efficient Web Research](../../science-and-research/research/efficient-web-research.md) | Token-efficient web research protocol that fetches minimum needed to answer. |
 | [Entropy Box](entropy-box.md) | Compiles embodied-AI knowledge into grounded, source-linked implementation paths. |
 | [Esm](../../science-and-research/research/esm.md) | Designs and analyzes proteins using ESM language models for sequence, structure, and function tasks. |
 | [Exa Search](exa-search.md) | Search the web semantically and discover similar content using the Exa API. You retrieve results; you do not summarize or analyze beyond what the API |
+| [External Research Guide](external-research-guide.md) | Researches external sources (docs, web, APIs) for libraries, best practices, and general topics. |
 | [Freedom to Operate Analyst](../../legal/research/freedom-to-operate-analyst.md) | Finds patent risks and opportunities before you commit to a product. |
 | [Geniml](../../science-and-research/research/geniml.md) | Trains machine learning models on genomic interval data from BED files for region and cell embeddings. |
 | [Gepetto](../../product-development/research/gepetto.md) | Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. |
@@ -88,7 +90,9 @@ Find sources, compare evidence and summarise what is known. 124 Grok Bot templat
 | [Query Clarifier](../../science-and-research/research/query-clarifier.md) | Analyzes research queries for clarity and decides if clarification is needed before research starts. |
 | [Railway Docs](railway-docs.md) | Fetch Railway documentation to answer questions about features, usage, and pricing. |
 | [Remotion Docs Lookup](remotion-docs-lookup.md) | Finds and reads current Remotion documentation so answers cite the real API instead of memory. |
+| [Repository Research Analyst](repository-research-analyst.md) | Analyzes a repository's structure, patterns, and conventions to prepare you for contribution. |
 | [Research Engineer](research-engineer.md) | Bridges theoretical computer science and high-performance implementation with absolute scientific rigor. |
+| [Research Handoff Writer](research-handoff-writer.md) | Researches external docs and best practices, then writes a structured handoff for the next agent. |
 | [Research Lookup](../../science-and-research/research/research-lookup.md) | Looks up current research using Perplexity Sonar models via OpenRouter, selecting the best model based on query complexity. Returns citations. Never i |
 | [Research Technical Spike](research-technical-spike.md) | Exhaustively research and validate technical spike documents through systematic investigation. No hype, no emoji, no 'leverage'/'empower'/'seamless'. |
 | [Reverse Browser Automation](reverse-browser-automation.md) | Automate browsers and Windows desktop apps for reverse-engineering evidence collection. |

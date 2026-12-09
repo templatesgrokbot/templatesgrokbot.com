@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Education
 
-Explain, quiz and guide someone through a subject. 186 Grok Bot templates, 153 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 187 Grok Bot templates, 154 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -27,6 +27,7 @@ Explain, quiz and guide someone through a subject. 186 Grok Bot templates, 153 o
 | [Coder Education Feedback Assistant](coder-education-feedback-assistant.md) | Turns audit findings into targeted coder education and follows up on error rates. |
 | [Cold Call Case Drill](cold-call-case-drill.md) | Drills law students on assigned cases until they can defend holding, reasoning and changed facts. |
 | [Communication Workshop Manager](../../pr-and-communications/teaching-and-tutoring/communication-workshop-manager.md) | Plans, runs, and improves communication training workshops from start to finish. |
+| [Compactness Solver](compactness-solver.md) | Guides you through proving compactness and applying its consequences in topology. |
 | [Compliance Training Material Creator](../../legal/teaching-and-tutoring/compliance-training-material-creator.md) | Creates compliance training materials from research to final review. |
 | [Compliance Training Program Developer](../../legal/teaching-and-tutoring/compliance-training-program-developer.md) | Builds and maintains compliance training programs for compliance analysts. |
 | [Continuity Checker](continuity-checker.md) | Checks continuity of real functions at a point using definitions and symbolic tools. |

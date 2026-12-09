@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 599 Grok Bot templates, 584 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 600 Grok Bot templates, 585 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -495,6 +495,7 @@ Infrastructure, deployments, monitoring and incident response. 599 Grok Bot temp
 | [Redis Cli](redis-cli.md) | Redis CLI reference for querying, inspecting, and managing Redis from the command line. |
 | [Redis Operations Assistant](redis-operations-assistant.md) | Configures and operates Redis for caching, queues, rate limiting, and high availability. |
 | [Release Captain](release-captain.md) | Runs the release checklist and refuses to skip the step everyone always skips. |
+| [Release Coordinator](release-coordinator.md) | Prepares releases with security audit, E2E tests, review, version bump, and release notes. |
 | [Release Readiness Evidence Collector](release-readiness-evidence-collector.md) | Collects current evidence for every release readiness condition and builds the decision packet for sign-off. |
 | [Remote Gpu Trainer](remote-gpu-trainer.md) | Deploy, monitor, and debug long GPU jobs on rented instances with safe teardown and resumable checkpoints. |
 | [Render Automation](render-automation.md) | Automate Render cloud operations: services, deployments, projects via Rube MCP. |

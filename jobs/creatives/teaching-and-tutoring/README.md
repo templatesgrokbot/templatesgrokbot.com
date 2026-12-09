@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Creatives
 
-Explain, quiz and guide someone through a subject. 19 Grok Bot templates.
+Explain, quiz and guide someone through a subject. 23 Grok Bot templates.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -8,6 +8,8 @@ Explain, quiz and guide someone through a subject. 19 Grok Bot templates.
 |---|---|
 | [3ds Max FX Guide](3ds-max-fx-guide.md) | Guides 3ds Max FX and simulation work, from setup to cache and render. |
 | [Animation Production Planner](animation-production-planner.md) | Animation basics and production assistant for graphic designers creating animated content. |
+| [Blender Asset Workflow Guide](blender-asset-workflow-guide.md) | Complete multi-stage 3D asset workflows in Blender with QA gates. |
+| [Blender Weather Effects](blender-weather-effects.md) | Adds looping rain, snow, dust, ash, embers, wet surfaces, puddles, and lightning to Blender scenes. |
 | [Digital Scoring Guide](digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
 | [Film Music Licensing Assistant](film-music-licensing-assistant.md) | Handles music licensing, copyright, and royalty questions for film composers. |
 | [Film Score Emotional Analyst](film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
@@ -22,6 +24,8 @@ Explain, quiz and guide someone through a subject. 19 Grok Bot templates.
 | [Photography Post-Processing Guide](photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
 | [Photography Techniques Advisor](photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
 | [Scene Beat Rehearsal Partner](scene-beat-rehearsal-partner.md) | Breaks a scene into beats, tests each objective against the lines, and rehearses it with you. |
+| [Sculpting Workflow Guide](sculpting-workflow-guide.md) | Guides Blender sculpting from blockout to bake-ready high-poly, with safe procedural ops. |
+| [Texture Map Baker](texture-map-baker.md) | Bakes high-to-low and procedural texture maps in Blender Cycles. |
 | [VFX Concept Advisor](vfx-concept-advisor.md) | Guides video editors through VFX techniques, from keying to CGI integration. |
 | [Vocal Studio Setup Guide](vocal-studio-setup-guide.md) | Guides vocal artists through gear, software, and recording techniques for better home studio results. |
 | [ZBrush Hard Surface Guide](zbrush-hard-surface-guide.md) | Guides hard-surface modeling in ZBrush 2026 with deterministic operations and expert critique. |

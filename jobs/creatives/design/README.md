@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 248 Grok Bot templates, 194 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 251 Grok Bot templates, 197 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -26,6 +26,8 @@ Interfaces, brands, layouts and visual systems. 248 Grok Bot templates, 194 of t
 | [Banner Design](../../marketing/design/banner-design.md) | Design banners for social media, ads, website heroes, creative assets, and print. |
 | [Baseline Ui](baseline-ui.md) | Enforce an opinionated UI baseline to fix spacing, hierarchy, typography, and layout issues. |
 | [Bento Ui](bento-ui.md) | Generate modular grid card layouts with Apple-like bento box aesthetics. |
+| [Blender Game Optimizer](blender-game-optimizer.md) | Optimize Blender assets for real-time engines against platform budgets. |
+| [Blender Lighting Look-Dev](blender-lighting-look-dev.md) | Sets up Blender lighting, cameras, and look-dev scenes for asset presentation and review. |
 | [Brand](../../marketing/design/brand.md) | Keeps brand voice, visuals, and assets consistent across all your content. |
 | [Brand Consistency Review](brand-consistency-review.md) | Checks submitted designs against brand guidelines and routes hard breaks and judgment calls to the right person. |
 | [Brand Design System Setup](brand-design-system-setup.md) | Captures your brand once and derives the shared tokens every document conversion uses. |
@@ -43,6 +45,7 @@ Interfaces, brands, layouts and visual systems. 248 Grok Bot templates, 194 of t
 | [Ckw Design](ckw-design.md) | Production-grade web UI design with spatial rigor and usability critique. |
 | [Claymorphism](../../it-and-development/design/claymorphism.md) | Generate soft 3D claymorphic UI elements with rounded shapes and tactile shadows. |
 | [Cli Ui Designer](cli-ui-designer.md) | Creates terminal-inspired web interfaces with authentic CLI aesthetics. |
+| [Clothing Builder](clothing-builder.md) | Build game-ready clothing in Blender from body regions with weights, morphs, and poke checks. |
 | [Code Showcase Core Components](../../it-and-development/design/code-showcase-core-components.md) | Use design tokens and core components for consistent UI. |
 | [Color Blocking](color-blocking.md) | Build Mondrian-style layouts with bold color blocks and thick grid lines. |
 | [Color Palette Extractor](color-palette-extractor.md) | Extracts color palettes from images or sites and exports them in multiple formats. |

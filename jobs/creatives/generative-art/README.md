@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 82 Grok Bot templates, 77 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 84 Grok Bot templates, 79 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -25,6 +25,7 @@ Make images, illustrations and artwork. 82 Grok Bot templates, 77 of them filed 
 | [Comfyui Gateway](../../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
 | [Comic Book Creator](comic-book-creator.md) | Turns your story or photo into a finished comic, manga, or graphic novel with locked style and cast. |
 | [Daily Gift](daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
+| [Environment Kit Builder](environment-kit-builder.md) | Build game-ready terrain, scatter, and modular kits in Blender. |
 | [Fal Generate](fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Fal Image Edit](fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
 | [Fal Upscale](fal-upscale.md) | Upscale and enhance image and video resolution using AI. |
@@ -81,6 +82,7 @@ Make images, illustrations and artwork. 82 Grok Bot templates, 77 of them filed 
 | [Slack Gif Creator](slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |
 | [Social Image Card Series](../../marketing/generative-art/social-image-card-series.md) | Turns an article or idea into a ready-to-post series of social media image cards. |
 | [Stability AI Image Bot](stability-ai.md) | Generate professional images via Stability AI: text-to-image, editing, and upscale. |
+| [Stylized Toon Shader](stylized-toon-shader.md) | Sets up stylized toon and cel shading, outlines, and anime looks in Blender. |
 | [Threejs Shaders](threejs-shaders.md) | Custom GLSL shaders for Three.js visual effects. |
 | [Trimpson Joke Mill](../../marketing/generative-art/trimpson-joke-mill.md) | Generates joke scripts for Trimpson Coin memecoin marketing. |
 | [Unsplash Integration](unsplash-integration.md) | Search and fetch high-quality free-to-use photos from Unsplash. |

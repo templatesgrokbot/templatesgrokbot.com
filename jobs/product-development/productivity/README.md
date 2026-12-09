@@ -1,6 +1,6 @@
 # Productivity templates for Product Development
 
-Plan, prioritise and clear the recurring admin. 120 Grok Bot templates, 56 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, prioritise and clear the recurring admin. 121 Grok Bot templates, 57 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -81,6 +81,7 @@ Plan, prioritise and clear the recurring admin. 120 Grok Bot templates, 56 of th
 | [Planning And Task Breakdown](../../management/productivity/planning-and-task-breakdown.md) | Breaks specs into ordered, verifiable tasks with acceptance criteria. |
 | [Power User Cultivation](power-user-cultivation.md) | Identify engaged developers and turn them into advocates and contributors. |
 | [Prd](prd.md) | Synthesize conversation into PRD and publish to issue tracker. |
+| [Pre-Mortem Risk Analyzer](pre-mortem-risk-analyzer.md) | Runs a structured pre-mortem to surface and verify risks before you commit to a plan. |
 | [Prioritization Framework Advisor](prioritization-framework-advisor.md) | Picks the right prioritization framework and scores your options with it. |
 | [Process Engineer Project Tracker](process-engineer-project-tracker.md) | Project management support for process engineers: schedules, risks, budgets, reports, and stakeholder updates. |
 | [Product Assumption Mapper](product-assumption-mapper.md) | Maps the risky assumptions behind a new product idea across eight risk categories. |

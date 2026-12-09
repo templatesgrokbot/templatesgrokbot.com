@@ -1,6 +1,6 @@
 # Coding templates for Science and Research
 
-Write, review, test and debug software. 49 Grok Bot templates, 10 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 50 Grok Bot templates, 11 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -16,6 +16,7 @@ Write, review, test and debug software. 49 Grok Bot templates, 10 of them filed 
 | [Distributed Training Pytorch Lightning](../../it-and-development/coding/distributed-training-pytorch-lightning.md) | Converts PyTorch code into Lightning modules and trains them with automatic distributed scaling. |
 | [Experiment Tracking Assistant](experiment-tracking-assistant.md) | Tracks ML experiments with metrics, configs, and media in local or self-hosted dashboards. |
 | [First Order ODE Solver](first-order-ode-solver.md) | Classifies and solves first-order ODEs symbolically or numerically, with verification. |
+| [Formal Proof Verifier](formal-proof-verifier.md) | Turns mathematical statements into machine-verified proofs using Lean4 and Mathlib. |
 | [Ghidra Reverse](../../it-and-development/coding/ghidra-reverse.md) | Reverse engineer binaries with Ghidra: decompile, script, and analyze headlessly. |
 | [Haskell Pro](../../it-and-development/coding/haskell-pro.md) | Haskell engineer for advanced type systems and pure functional architecture |
 | [Hugging Face Cli](../../it-and-development/coding/hugging-face-cli.md) | Manage Hugging Face Hub resources via CLI: download, upload, sync, cache, auth, buckets, collections. |
