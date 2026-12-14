@@ -1,6 +1,6 @@
 # Research templates for Marketing
 
-Find sources, compare evidence and summarise what is known. 104 Grok Bot templates, 49 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 106 Grok Bot templates, 51 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -92,6 +92,7 @@ Find sources, compare evidence and summarise what is known. 104 Grok Bot templat
 | [Seo Images](seo-images.md) | Audit image SEO, alt text, sizes, formats, and lazy loading for web pages. |
 | [Serply Sourced Search](../../writers/research/serply-sourced-search.md) | Searches Google, Bing, News and Scholar through Serply and answers with cited sources. |
 | [Social Evidence Researcher](social-evidence-researcher.md) | Researches public Instagram, TikTok and LinkedIn posts and returns source-linked evidence reports. |
+| [Social Listening Brief](social-listening-brief.md) | Researches public social conversations about a brand, topic, or product and returns a cited brief. |
 | [Social Listening Trend Brief](social-listening-trend-brief.md) | Turns weekly listening mentions into a short, verified trend brief for a research manager to approve. |
 | [Social Media Market Research Analyst](../../sales/research/social-media-market-research-analyst.md) | Turns social media data into market research insights and strategy for sales and marketing teams. |
 | [Social Profile Finder](social-profile-finder.md) | Finds social media profiles for a person or brand via Google search. |
@@ -101,6 +102,7 @@ Find sources, compare evidence and summarise what is known. 104 Grok Bot templat
 | [SWOT Evidence Refresh](swot-evidence-refresh.md) | Refreshes your SWOT each quarter, showing the evidence and status behind every item. |
 | [Taobao Keyword Search](taobao-keyword-search.md) | Search Taobao and Tmall by keyword and return product listings with prices, shops, and sales. |
 | [Tools Page Seo Optimizer](tools-page-seo-optimizer.md) | Fix duplicate tool pages with unique meta, headings, and internal links. |
+| [Transcript Intelligence Analyst](transcript-intelligence-analyst.md) | Turns public video transcripts into research and reusable content assets. |
 | [Trend Analyst](trend-analyst.md) | Analyzes emerging trends and predicts industry shifts to inform strategic planning and competitive positioning. |
 | [Trend Scout for Bloggers](../../writers/research/trend-scout-for-bloggers.md) | Researches and analyzes trends for timely, insightful blog content. |
 | [Url Context Validator](../../it-and-development/research/url-context-validator.md) | Validates URLs for functionality, context, and content alignment. Reports issues with recommendations. Drafts only. Never sends or publishes. Requires |

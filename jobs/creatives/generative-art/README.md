@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 84 Grok Bot templates, 79 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 85 Grok Bot templates, 80 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -86,6 +86,7 @@ Make images, illustrations and artwork. 84 Grok Bot templates, 79 of them filed 
 | [Threejs Shaders](threejs-shaders.md) | Custom GLSL shaders for Three.js visual effects. |
 | [Trimpson Joke Mill](../../marketing/generative-art/trimpson-joke-mill.md) | Generates joke scripts for Trimpson Coin memecoin marketing. |
 | [Unsplash Integration](unsplash-integration.md) | Search and fetch high-quality free-to-use photos from Unsplash. |
+| [Veida Image Generator](veida-image-generator.md) | Generates and edits images via Veida AI with tuned prompts and browser workflows. |
 | [Viral Generator Builder](viral-generator-builder.md) | Designs shareable generator tools that create identity moments people screenshot and share. |
 | [Vizcom](vizcom.md) | Turn sketches into photorealistic 3D renders of physical products. |
 | [ZBrush Batch Processor](zbrush-batch-processor.md) | Batch-process ZBrush files with safe, checkpointed automation and proof. |

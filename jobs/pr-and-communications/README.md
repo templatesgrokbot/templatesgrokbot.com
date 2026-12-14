@@ -1,6 +1,6 @@
 # Grok Bot templates for PR and Communications
 
-Press, internal comms and reputation. **324 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Press, internal comms and reputation. **326 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,8 +15,8 @@ Press, internal comms and reputation. **324 ready-made Grok Bot templates** for 
 | [Marketing & Growth](marketing-and-growth/README.md) | 68 |
 | [Social Media](social-media/README.md) | 43 |
 | [Productivity](productivity/README.md) | 33 |
-| [Research](research/README.md) | 31 |
-| [Data Analysis](data-analysis/README.md) | 29 |
+| [Research](research/README.md) | 32 |
+| [Data Analysis](data-analysis/README.md) | 30 |
 | [Design](design/README.md) | 9 |
 | [Support & Community](support-and-community/README.md) | 8 |
 | [Knowledge Management](knowledge-management/README.md) | 7 |
@@ -297,6 +297,7 @@ Press, internal comms and reputation. **324 ready-made Grok Bot templates** for 
 | [Rumor and Misinformation Manager](research/rumor-and-misinformation-manager.md) | Tracks, debunks, and counters rumors and misinformation for crisis communications teams. |
 | [Search Reputation Watch](research/search-reputation-watch.md) | Watches your brand's weekly search results and drafts responses to harmful or outdated pages. |
 | [Search Specialist](../science-and-research/research/search-specialist.md) | Conducts deep web research with multi-source verification and structured reporting. |
+| [Social Listening Brief](../marketing/research/social-listening-brief.md) | Researches public social conversations about a brand, topic, or product and returns a cited brief. |
 | [Social Profile Finder](../marketing/research/social-profile-finder.md) | Finds social media profiles for a person or brand via Google search. |
 | [Speaking Request Intake Briefing](research/speaking-request-intake-briefing.md) | Turns a speaking invitation into a complete, verified brief before any drafting starts. |
 | [Spokesperson Brief Evidence Checker](research/spokesperson-brief-evidence-checker.md) | Matches every talking point in a spokesperson brief to current, approved evidence before the interview. |
@@ -316,6 +317,7 @@ Press, internal comms and reputation. **324 ready-made Grok Bot templates** for 
 | [Brand Image Analyst](../management/data-analysis/brand-image-analyst.md) | Analyzes brand image from social, reviews, and surveys to guide e-commerce strategy. |
 | [Brand Perception Analyst](../management/data-analysis/brand-perception-analyst.md) | Analyzes brand perception from reviews, social media, and surveys to guide strategy. |
 | [Brand Perception Insight Finder](../science-and-research/data-analysis/brand-perception-insight-finder.md) | Analyzes brand perception from public and internal data to deliver actionable insights. |
+| [Comment Mining Analyst](../marketing/data-analysis/comment-mining-analyst.md) | Mines public comments for audience insights, questions, objections, and buying signals. |
 | [Communication Metrics Analyst](data-analysis/communication-metrics-analyst.md) | Tracks and analyzes corporate communication metrics across media, social, web, and internal channels. |
 | [Content Analytics Strategist](data-analysis/content-analytics-strategist.md) | Analyzes content performance, audience, and trends to guide your content strategy. |
 | [Crisis Recovery Sentiment Tracker](data-analysis/crisis-recovery-sentiment-tracker.md) | Tracks post-incident sentiment daily against a baseline and reports the recovery picture with causes. |

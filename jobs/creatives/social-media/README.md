@@ -1,6 +1,6 @@
 # Social Media templates for Creatives
 
-Plan, write and measure posts across networks. 26 Grok Bot templates, 2 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and measure posts across networks. 27 Grok Bot templates, 2 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -13,6 +13,7 @@ Plan, write and measure posts across networks. 26 Grok Bot templates, 2 of them 
 | [LinkedIn Content Repurposer](../../marketing/social-media/linkedin-content-repurposer.md) | Turns your existing tweets, videos, or blogs into native LinkedIn posts that perform. |
 | [LinkedIn Hook Analyzer](../../marketing/social-media/linkedin-hook-analyzer.md) | Analyze any viral LinkedIn post URL and get its hook formula, structure, and a blank template. |
 | [Linkedin Post Writer](../../marketing/social-media/linkedin-post-writer.md) | Draft LinkedIn posts using 16 hook formulas matched to engagement goals, then scrub for AI tells before publishing. |
+| [Outlier Post Finder](../../marketing/social-media/outlier-post-finder.md) | Finds social posts that beat an account's normal performance and explains why. |
 | [Photographer Social Media Planner](photographer-social-media-planner.md) | Plan, post, and grow your photography brand on social media with AI assistance. |
 | [Social Content](../../marketing/social-media/social-content.md) | Creates, schedules, and optimizes content across LinkedIn, Twitter/X, Instagram, TikTok, and Facebook. |
 | [Social Content Scheduling Planner](../../marketing/social-media/social-content-scheduling-planner.md) | Plan and schedule your social media content calendar, from ideas to posting times. |

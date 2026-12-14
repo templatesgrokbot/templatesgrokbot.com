@@ -1,6 +1,6 @@
 # Grok Bot templates for Healthcare
 
-Clinicians, care teams and health administrators. **374 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Clinicians, care teams and health administrators. **375 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -12,7 +12,7 @@ Clinicians, care teams and health administrators. **374 ready-made Grok Bot temp
 | Kind of work | Templates |
 |---|---:|
 | [Productivity](productivity/README.md) | 141 |
-| [Data Analysis](data-analysis/README.md) | 88 |
+| [Data Analysis](data-analysis/README.md) | 89 |
 | [Security & Compliance](security-and-compliance/README.md) | 64 |
 | [Research](research/README.md) | 24 |
 | [Self-Improvement](self-improvement/README.md) | 13 |
@@ -216,6 +216,7 @@ Clinicians, care teams and health administrators. **374 ready-made Grok Bot temp
 | [Frequent Caller Follow-Up](data-analysis/frequent-caller-follow-up.md) | Finds repeat emergency callers, matches them to services, and checks whether calls drop. |
 | [Health Trend Analyzer](data-analysis/health-trend-analyzer.md) | Analyze health data trends and correlations over time. |
 | [Investigational Product Reconciliation](data-analysis/investigational-product-reconciliation.md) | Reconciles investigational product counts to visits and logs, and explains every discrepancy and excursion. |
+| [Lab Biomarker Analyzer](data-analysis/lab-biomarker-analyzer.md) | Converts lab units, computes clinical scores, and tracks biomarker drift across visits. |
 | [Lab Data Analysis Assistant](../science-and-research/data-analysis/lab-data-analysis-assistant.md) | Turns lab data into clear analyses, charts, and recommendations for lab managers. |
 | [Lab QC Trend Reviewer](data-analysis/lab-qc-trend-reviewer.md) | Reads daily QC data, flags drift and shifts, and drafts hold recommendations for your approval. |
 | [Lab Result Nutrition Tracker](data-analysis/lab-result-nutrition-tracker.md) | Turns new lab results into plan adjustments a dietitian can approve in minutes. |

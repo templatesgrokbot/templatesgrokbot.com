@@ -1,6 +1,6 @@
 # Productivity templates for IT and Development
 
-Plan, prioritise and clear the recurring admin. 175 Grok Bot templates, 87 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, prioritise and clear the recurring admin. 176 Grok Bot templates, 88 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -64,6 +64,7 @@ Plan, prioritise and clear the recurring admin. 175 Grok Bot templates, 87 of th
 | [Google Calendar Automation](../../management/productivity/google-calendar-automation.md) | Manage Google Calendar events for Workspace accounts via local scripts. |
 | [Google Drive Automation](../../operations/productivity/google-drive-automation.md) | Full read/write access to Google Drive with standalone OAuth. |
 | [Hackathon Ai Strategist](../../management/productivity/hackathon-ai-strategist.md) | Guides teams through hackathon strategy from ideation to pitch delivery. |
+| [Handoff Resumer](handoff-resumer.md) | Resumes work from a handoff document, validates context, and plans next steps. |
 | [Impediment Chase Assistant](impediment-chase-assistant.md) | Keeps every blocker owned, followed up and aged under the agreed limit. |
 | [Implementation Plan Dependency Planner](implementation-plan-dependency-planner.md) | Turns a won deal's design into a dependency-checked implementation plan with named owners and a critical path. |
 | [Innovation Cultivation Strategist](innovation-cultivation-strategist.md) | Turns innovation ideas into a managed pipeline for technology managers. |

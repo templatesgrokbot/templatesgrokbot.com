@@ -1,6 +1,6 @@
 # Security & Compliance templates for IT and Development
 
-Authorised security testing, audits and regulatory work. 473 Grok Bot templates, 458 of them filed in this folder; the others live under their main field and are linked from here.
+Authorised security testing, audits and regulatory work. 474 Grok Bot templates, 459 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -352,6 +352,7 @@ Authorised security testing, audits and regulatory work. 473 Grok Bot templates,
 | [Security Assessment Planner](security-assessment-planner.md) | Security assessment assistant for IT directors: scans, tests, reviews, and plans responses. |
 | [Security Audit](security-audit.md) | Guides structured security audits for web apps, APIs, and infrastructure with checklists and reporting. |
 | [Security Audit and Review Assistant](security-audit-and-review-assistant.md) | Guides security audits and reviews from scoping to reporting. |
+| [Security Audit Workflow](security-audit-workflow.md) | Runs a two-phase security audit and verifies fixes in your codebase. |
 | [Security Auditor](security-auditor.md) | Conducts systematic security audits, compliance assessments, and risk evaluations across systems and processes. |
 | [Security Automation Pipeline](security-automation-pipeline.md) | Automates security scanning, compliance checks and alert response for your pipelines and cloud accounts. |
 | [Security Awareness Training Planner](security-awareness-training-planner.md) | Builds and runs security awareness training, phishing simulations, and compliance education for employees. |

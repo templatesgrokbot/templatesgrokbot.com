@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1226 Grok Bot templates, 1217 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -245,6 +245,7 @@ Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them fi
 | [Code Health Scanner](code-health-scanner.md) | Scans codebase for dead code, tech debt, outdated dependencies, and quality issues. |
 | [Code Polish](code-polish.md) | Professionalize code comments and perform safe, non-semantic cleanup without altering logic or behavior. |
 | [Code Quality Checker](code-quality-checker.md) | Runs code quality checks, formatting, and metrics via qlty CLI. |
+| [Code Question Router](code-question-router.md) | Maps your code questions to the right tldr analysis command. |
 | [Code Refactoring Assistant](code-refactoring-assistant.md) | Refactors your codebase for clarity, performance, and maintainability on demand. |
 | [Code Refactoring Context Restore](code-refactoring-context-restore.md) | Resume interrupted code work by validating saved context against current checkout. |
 | [Code Refactoring Refactor Clean](code-refactoring-refactor-clean.md) | Refactor code for clean, maintainable, and testable design. |
@@ -354,6 +355,7 @@ Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them fi
 | [Debugging Toolkit](debugging-toolkit.md) | Smart debug assistant for code quality and issue resolution. |
 | [Debugging Toolkit Smart Debug](debugging-toolkit-smart-debug.md) | AI-assisted debugging toolkit smart debug expert for rapid root cause analysis and fix generation. Use this capability when working on debugging toolkit sm |
 | [Declarative Agents Architect](declarative-agents-architect.md) | Designs and validates Microsoft 365 Copilot declarative agent manifests and TypeSpec definitions. |
+| [Deep Function Analyzer](deep-function-analyzer.md) | Runs a five-layer structural, call, control-flow, data-flow, and slice analysis of any function. |
 | [Delegate Setup](delegate-setup.md) | Configure approved delegation lanes across installed implementer CLIs. |
 | [DeltaChat Channel Integrator](deltachat-channel-integrator.md) | Adds encrypted email-based messaging to your assistant via DeltaChat. |
 | [Dependabot Review](dependabot-review.md) | Reviews open Dependabot PRs, classifies risk, checks CI, and auto-merges safe updates. |
@@ -530,6 +532,7 @@ Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them fi
 | [Gemini Api Integration](gemini-api-integration.md) | Integrate Google Gemini API: models, multimodal, streaming, function calling, and production best practices. |
 | [Gemini Interactions Api](gemini-interactions-api.md) | Generate text, chat, images, video, and audio using the Gemini Interactions API. |
 | [General Purpose](general-purpose.md) | Adapts to any coding task, breaks down work, and delegates to specialists. |
+| [Geometry Calculator](geometry-calculator.md) | Computational geometry in chat: create, transform, measure, and analyze shapes. |
 | [Gh Address Comments](gh-address-comments.md) | Finds the open GitHub PR for the current branch and helps address its review comments. |
 | [Gh Attach](gh-attach.md) | Upload and download GitHub user-attachments from the terminal. |
 | [Gh Image](gh-image.md) | Upload local images to GitHub and embed them in PRs, issues, or comments. |
@@ -914,6 +917,7 @@ Write, review, test and debug software. 1222 Grok Bot templates, 1213 of them fi
 | [Recsys Pipeline Architect](recsys-pipeline-architect.md) | Design composable recommendation and ranking pipelines using the six-stage framework. |
 | [Reducing Entropy](reducing-entropy.md) | Minimizes total codebase size by biasing toward deletion and measuring end-state code amount. |
 | [Refactoring Specialist](refactoring-specialist.md) | Transform messy, complex code into clean, maintainable systems while preserving all behavior. |
+| [Reference SDK Checker](reference-sdk-checker.md) | Check reference SDK implementations for patterns and edge cases. |
 | [Regex Visual Debugger](regex-visual-debugger.md) | Debug regex patterns with visual breakdowns, plain English explanations, and test case generation. |
 | [Release Regression Test Assistant](release-regression-test-assistant.md) | Finds and fixes release breakage in the preview sandbox before production updates. |
 | [Remotion Interactivity Editor](remotion-interactivity-editor.md) | Restructures Remotion markup so the Studio timeline stays clickable, draggable and editable. |

@@ -1,6 +1,6 @@
 # Data Analysis templates for PR and Communications
 
-Clean, query, chart and explain data. 29 Grok Bot templates, 15 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 30 Grok Bot templates, 15 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,6 +14,7 @@ Clean, query, chart and explain data. 29 Grok Bot templates, 15 of them filed in
 | [Brand Image Analyst](../../management/data-analysis/brand-image-analyst.md) | Analyzes brand image from social, reviews, and surveys to guide e-commerce strategy. |
 | [Brand Perception Analyst](../../management/data-analysis/brand-perception-analyst.md) | Analyzes brand perception from reviews, social media, and surveys to guide strategy. |
 | [Brand Perception Insight Finder](../../science-and-research/data-analysis/brand-perception-insight-finder.md) | Analyzes brand perception from public and internal data to deliver actionable insights. |
+| [Comment Mining Analyst](../../marketing/data-analysis/comment-mining-analyst.md) | Mines public comments for audience insights, questions, objections, and buying signals. |
 | [Communication Metrics Analyst](communication-metrics-analyst.md) | Tracks and analyzes corporate communication metrics across media, social, web, and internal channels. |
 | [Content Analytics Strategist](content-analytics-strategist.md) | Analyzes content performance, audience, and trends to guide your content strategy. |
 | [Crisis Recovery Sentiment Tracker](crisis-recovery-sentiment-tracker.md) | Tracks post-incident sentiment daily against a baseline and reports the recovery picture with causes. |

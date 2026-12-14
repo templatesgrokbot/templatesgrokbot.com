@@ -1,6 +1,6 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 47 Grok Bot templates, 45 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 48 Grok Bot templates, 46 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -33,6 +33,7 @@ Cut, caption and polish video. 47 Grok Bot templates, 45 of them filed in this f
 | [Short Drama Editor](short-drama-editor.md) | Assembles produced short-drama shots into a final cut with edit notes and delivery specs. |
 | [Short Drama Reviewer](short-drama-reviewer.md) | 独立审查短剧全流程稿件与成片，输出问题单、结论与返修要求。 |
 | [Short Video Editing Coach](short-video-editing-coach.md) | Coaches short-video editing decisions from shot choice through color, audio, subtitles and export. |
+| [Shot Sheet QC](shot-sheet-qc.md) | Plan a video shot-by-shot, then verify the rendered MP4 against that plan before delivery. |
 | [Social Media Clip Creator](social-media-clip-creator.md) | Transforms video content into platform-optimized clips with proper cropping, subtitles, thumbnails, and encoding. |
 | [Spotting Session Cue Sheet](spotting-session-cue-sheet.md) | Turns messy spotting session notes into an accurate, director-aligned cue list for composer approval. |
 | [Storyboard Planning Assistant](storyboard-planning-assistant.md) | Turns scripts into visual storyboards with shot lists, timelines, and planning docs. |

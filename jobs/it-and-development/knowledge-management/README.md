@@ -1,6 +1,6 @@
 # Knowledge Management templates for IT and Development
 
-Notes, documents, PDFs and knowledge bases kept in order. 82 Grok Bot templates, 64 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 85 Grok Bot templates, 67 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -21,6 +21,7 @@ Notes, documents, PDFs and knowledge bases kept in order. 82 Grok Bot templates,
 | [Codebase Knowledge Graph Builder](codebase-knowledge-graph-builder.md) | Analyze a codebase and produce an interactive knowledge graph of its architecture. |
 | [Codebase Knowledge Guide](codebase-knowledge-guide.md) | Answers questions about a codebase using its knowledge graph. |
 | [Codebase Onboarding Map](codebase-onboarding-map.md) | Maps an unfamiliar codebase into a first-day onboarding guide with entrypoints, packages, owners and evidence. |
+| [Codex History Ingest](codex-history-ingest.md) | Mines your Codex session history and distills durable knowledge into your Obsidian wiki. |
 | [Compile Knowledge](compile-knowledge.md) | Compile durable, non-obvious findings into interlinked markdown knowledge files with an index. |
 | [Confluence Automation](../../operations/knowledge-management/confluence-automation.md) | Automate Confluence page creation, search, space management, and labels via Rube MCP. |
 | [Confluence Documentation Architect](confluence-documentation-architect.md) | Builds and maintains Confluence spaces, page hierarchies, templates, and knowledge base audits. |
@@ -31,6 +32,8 @@ Notes, documents, PDFs and knowledge bases kept in order. 82 Grok Bot templates,
 | [Context Management Context Save](context-management-context-save.md) | Captures, serializes, and retrieves project context for multi-session AI workflows, with no guessing or filler tasks. |
 | [Context Recall Assistant](context-recall-assistant.md) | Rebuild your recent working context from chat history and shared records into a tight current-state brief. |
 | [Continuity Ledger Creator](continuity-ledger-creator.md) | Creates a YAML handoff document to preserve state across /clear. |
+| [Copilot History Ingest](copilot-history-ingest.md) | Mines your past GitHub Copilot CLI sessions and distills them into Obsidian knowledge notes. |
+| [Daily Wiki Maintenance](daily-wiki-maintenance.md) | Runs your daily wiki maintenance cycle and keeps the scheduler healthy. |
 | [Data Catalog Freshness Keeper](data-catalog-freshness-keeper.md) | Keeps your data catalog matching the real databases, with owners and sensitivity tags current. |
 | [Decision Trail Keeper](decision-trail-keeper.md) | Keep a reviewable decision trail for long-running or unattended work. |
 | [Digital Preservation File Check](digital-preservation-file-check.md) | Checks collection files for silent corruption, restores good copies, and lists what needs your decision. |

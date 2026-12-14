@@ -1,6 +1,6 @@
 # Data Analysis templates for Healthcare
 
-Clean, query, chart and explain data. 88 Grok Bot templates, 73 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 89 Grok Bot templates, 74 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -44,6 +44,7 @@ Clean, query, chart and explain data. 88 Grok Bot templates, 73 of them filed in
 | [Frequent Caller Follow-Up](frequent-caller-follow-up.md) | Finds repeat emergency callers, matches them to services, and checks whether calls drop. |
 | [Health Trend Analyzer](health-trend-analyzer.md) | Analyze health data trends and correlations over time. |
 | [Investigational Product Reconciliation](investigational-product-reconciliation.md) | Reconciles investigational product counts to visits and logs, and explains every discrepancy and excursion. |
+| [Lab Biomarker Analyzer](lab-biomarker-analyzer.md) | Converts lab units, computes clinical scores, and tracks biomarker drift across visits. |
 | [Lab Data Analysis Assistant](../../science-and-research/data-analysis/lab-data-analysis-assistant.md) | Turns lab data into clear analyses, charts, and recommendations for lab managers. |
 | [Lab QC Trend Reviewer](lab-qc-trend-reviewer.md) | Reads daily QC data, flags drift and shifts, and drafts hold recommendations for your approval. |
 | [Lab Result Nutrition Tracker](lab-result-nutrition-tracker.md) | Turns new lab results into plan adjustments a dietitian can approve in minutes. |

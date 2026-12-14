@@ -1,15 +1,22 @@
 # Credits: github.com/davepoon/buildwithclaude
 
-7 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+14 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
 | [Code Health Scanner](../jobs/it-and-development/coding/code-health-scanner.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/code-health) | [MIT](../LICENSES/MIT.md) |
+| [Crypto Market Data Lookup](../jobs/finance/data-analysis/crypto-market-data-lookup.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/coinpaprika-api) | [MIT](../LICENSES/MIT.md) |
+| [DEX Data Explorer](../jobs/finance/data-analysis/dex-data-explorer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/dexpaprika-api) | [MIT](../LICENSES/MIT.md) |
 | [Feature Spec Writer](../jobs/product-development/writing-and-content/feature-spec-writer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/feature-spec) | [MIT](../LICENSES/MIT.md) |
+| [Gridfinity Tray Planner](../jobs/creatives/design/gridfinity-tray-planner.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/formstl) | [MIT](../LICENSES/MIT.md) |
 | [Growth Analytics Optimizer](../jobs/marketing/marketing-and-growth/growth-analytics-optimizer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/agent-analytics) | [MIT](../LICENSES/MIT.md) |
+| [Lab Biomarker Analyzer](../jobs/healthcare/data-analysis/lab-biomarker-analyzer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/labslope) | [MIT](../LICENSES/MIT.md) |
+| [Order-Book Backtest Auditor](../jobs/finance/data-analysis/order-book-backtest-auditor.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/feraterra-arena) | [MIT](../LICENSES/MIT.md) |
+| [Pinnacle Odds Reader](../jobs/finance/data-analysis/pinnacle-odds-reader.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/pinnfeed) | [MIT](../LICENSES/MIT.md) |
 | [Pipeline Orchestrator](../jobs/it-and-development/generative-ai-and-llm/pipeline-orchestrator.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agents-uc-taskmanager/skills/sdd-pipeline) | [MIT](../LICENSES/MIT.md) |
 | [Review Findings Fixer](../jobs/it-and-development/coding/review-findings-fixer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/review-findings) | [MIT](../LICENSES/MIT.md) |
 | [Session Memory Committer](../jobs/it-and-development/knowledge-management/session-memory-committer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/aigent-os/skills/close) | [MIT](../LICENSES/MIT.md) |
+| [Veida Image Generator](../jobs/creatives/generative-art/veida-image-generator.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/veida-ai-image-generator) | [MIT](../LICENSES/MIT.md) |
 | [Work Pipeline Trigger](../jobs/it-and-development/generative-ai-and-llm/work-pipeline-trigger.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agents-uc-taskmanager/skills/work-pipeline) | [MIT](../LICENSES/MIT.md) |
 
 [← All credits](../CREDITS.md)

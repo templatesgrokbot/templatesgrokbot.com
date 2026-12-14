@@ -1,6 +1,6 @@
 # Credits: github.com/wshobson/agents
 
-33 TemplatesGrokBot templates are adapted from work published at [github.com/wshobson/agents](https://github.com/wshobson/agents). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+34 TemplatesGrokBot templates are adapted from work published at [github.com/wshobson/agents](https://github.com/wshobson/agents). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -29,6 +29,7 @@
 | [Quantized Export](../jobs/it-and-development/generative-ai-and-llm/quantized-export.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/llm-finetuning/skills/quantized-export) | [MIT](../LICENSES/MIT.md) |
 | [Review Action Gate](../jobs/it-and-development/security-and-compliance/review-action-gate.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/review-agent-governance/skills/review-agent-setup) | [MIT](../LICENSES/MIT.md) |
 | [Session Health Monitor](../jobs/it-and-development/generative-ai-and-llm/session-health-monitor.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/skill-forge-essentials/skills/session-guard) | [MIT](../LICENSES/MIT.md) |
+| [Shot Sheet QC](../jobs/creatives/video-editing/shot-sheet-qc.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/motion-design/skills/shot-sheet-qc) | [MIT](../LICENSES/MIT.md) |
 | [Spark Environment Setup](../jobs/it-and-development/cloud-and-devops/spark-environment-setup.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/dgx-spark-ops/skills/spark-environment-setup) | [MIT](../LICENSES/MIT.md) |
 | [Spark Training Preflight](../jobs/it-and-development/cloud-and-devops/spark-training-preflight.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/dgx-spark-ops/skills/spark-training-gotchas) | [MIT](../LICENSES/MIT.md) |
 | [Team Communication Coordinator](../jobs/it-and-development/generative-ai-and-llm/team-communication-coordinator.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/agent-teams/skills/team-communication-protocols) | [MIT](../LICENSES/MIT.md) |

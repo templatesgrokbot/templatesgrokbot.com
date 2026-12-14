@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **387 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **388 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,8 +15,8 @@ Authors, copywriters, editors and journalists. **387 ready-made Grok Bot templat
 | [Research](research/README.md) | 54 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
 | [Data Analysis](data-analysis/README.md) | 13 |
+| [Knowledge Management](knowledge-management/README.md) | 12 |
 | [Productivity](productivity/README.md) | 12 |
-| [Knowledge Management](knowledge-management/README.md) | 11 |
 | [Social Media](social-media/README.md) | 10 |
 | [Translation](translation/README.md) | 10 |
 | [Design](design/README.md) | 8 |
@@ -354,6 +354,23 @@ Authors, copywriters, editors and journalists. **387 ready-made Grok Bot templat
 | [Text Analysis Transformer](data-analysis/text-analysis-transformer.md) | Analyzes text files for word and character statistics and applies basic transformations on demand. |
 | [Trend Analysis Content Assistant](data-analysis/trend-analysis-content-assistant.md) | Turns trend data into content-ready insights and reports for writers. |
 
+## Knowledge Management
+
+| Template | What it does |
+|---|---|
+| [Content Curator](../operations/knowledge-management/content-curator.md) | Curates Obsidian vault content by detecting duplicates, stubs, and outdated notes. |
+| [FAQ Gap Reviewer](knowledge-management/faq-gap-reviewer.md) | Turns real recurring questions into source-linked FAQ updates and records the gaps. |
+| [Help Center Freshness Audit](knowledge-management/help-center-freshness-audit.md) | Monthly audit of help articles to produce a ranked fix list that keeps the help center accurate. |
+| [Image Rights Register](knowledge-management/image-rights-register.md) | Keeps a documented, licensed image register for your book so layout never stalls on rights. |
+| [Ingest Youtube](../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
+| [Moc Agent](../operations/knowledge-management/moc-agent.md) | Creates and maintains Obsidian Maps of Content to keep your vault navigable. |
+| [Obsidian Markdown](../education/knowledge-management/obsidian-markdown.md) | Create and edit Obsidian Flavored Markdown with wikilinks, callouts, and properties |
+| [Obsidian Vault Assistant](knowledge-management/obsidian-vault-assistant.md) | Builds and maintains your Obsidian vault: daily notes, meeting notes, links, and vault health checks. |
+| [Script Notes Consolidation](knowledge-management/script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
+| [Story Archive Linking Assistant](knowledge-management/story-archive-linking-assistant.md) | Finds relevant past coverage for new drafts and proposes links with background notes for editor approval. |
+| [Wiki Cross-Linker](knowledge-management/wiki-cross-linker.md) | Finds and adds missing wikilinks between wiki pages after ingestion. |
+| [X Post to Markdown](knowledge-management/x-post-to-markdown.md) | Converts X posts, threads and articles into clean markdown files with front matter. |
+
 ## Productivity
 
 | Template | What it does |
@@ -370,22 +387,6 @@ Authors, copywriters, editors and journalists. **387 ready-made Grok Bot templat
 | [Script Submission Tracker](productivity/script-submission-tracker.md) | Checks each script submission against target rules, drafts queries, and tracks replies to follow-up. |
 | [SME Review Chase Coordinator](productivity/sme-review-chase-coordinator.md) | Tracks every draft out for review, chases reviewers on schedule, and resolves comments before merge. |
 | [Writers Room Episode Tracker](productivity/writers-room-episode-tracker.md) | Tracks every episode's stage, flags stalled drafts, and proposes balanced assignments for showrunner approval. |
-
-## Knowledge Management
-
-| Template | What it does |
-|---|---|
-| [Content Curator](../operations/knowledge-management/content-curator.md) | Curates Obsidian vault content by detecting duplicates, stubs, and outdated notes. |
-| [FAQ Gap Reviewer](knowledge-management/faq-gap-reviewer.md) | Turns real recurring questions into source-linked FAQ updates and records the gaps. |
-| [Help Center Freshness Audit](knowledge-management/help-center-freshness-audit.md) | Monthly audit of help articles to produce a ranked fix list that keeps the help center accurate. |
-| [Image Rights Register](knowledge-management/image-rights-register.md) | Keeps a documented, licensed image register for your book so layout never stalls on rights. |
-| [Ingest Youtube](../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
-| [Moc Agent](../operations/knowledge-management/moc-agent.md) | Creates and maintains Obsidian Maps of Content to keep your vault navigable. |
-| [Obsidian Markdown](../education/knowledge-management/obsidian-markdown.md) | Create and edit Obsidian Flavored Markdown with wikilinks, callouts, and properties |
-| [Obsidian Vault Assistant](knowledge-management/obsidian-vault-assistant.md) | Builds and maintains your Obsidian vault: daily notes, meeting notes, links, and vault health checks. |
-| [Script Notes Consolidation](knowledge-management/script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
-| [Story Archive Linking Assistant](knowledge-management/story-archive-linking-assistant.md) | Finds relevant past coverage for new drafts and proposes links with background notes for editor approval. |
-| [X Post to Markdown](knowledge-management/x-post-to-markdown.md) | Converts X posts, threads and articles into clean markdown files with front matter. |
 
 ## Social Media
 

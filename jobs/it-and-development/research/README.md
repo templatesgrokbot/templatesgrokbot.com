@@ -1,6 +1,6 @@
 # Research templates for IT and Development
 
-Find sources, compare evidence and summarise what is known. 128 Grok Bot templates, 74 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 129 Grok Bot templates, 75 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -105,6 +105,7 @@ Find sources, compare evidence and summarise what is known. 128 Grok Bot templat
 | [Software Selection Guide](software-selection-guide.md) | Guides IT project managers through software selection, from requirements to post-implementation review. |
 | [Task Researcher](task-researcher.md) | Researches tasks deeply and documents findings in ./.copilot-tracking/research/. |
 | [Tavily Web](tavily-web.md) | Searches the web, extracts content, and crawls sites via Tavily API. |
+| [Tech Choice Validator](tech-choice-validator.md) | Validates a technical plan's tech choices against current best practices. |
 | [Tech Resource Recommender](tech-resource-recommender.md) | Recommends tech resources—software, hardware, peripherals, network, security, cloud, and more—for help desk needs. |
 | [Tech Risk Adoption Planner](tech-risk-adoption-planner.md) | Tracks tech trends, assesses risks, and plans adoption for technology managers. |
 | [Tech Trend Analyst for IT Support](tech-trend-analyst-for-it-support.md) | Tracks tech trends, assesses their impact on IT support, and guides strategic decisions. |

@@ -1,6 +1,6 @@
 # Social Media templates for Marketing
 
-Plan, write and measure posts across networks. 138 Grok Bot templates, 119 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and measure posts across networks. 141 Grok Bot templates, 122 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -20,6 +20,7 @@ Plan, write and measure posts across networks. 138 Grok Bot templates, 119 of th
 | [Content Command Center](../../pr-and-communications/social-media/content-command-center.md) | Plans, creates, and manages social media content with data-driven insights and crisis-ready responses. |
 | [Creator Content Approval Assistant](creator-content-approval-assistant.md) | Checks creator drafts against the brief and disclosure rules, then verifies the live post matches. |
 | [Creator Content Calendar Slot](creator-content-calendar-slot.md) | Gives every creator post a clear slot with no collisions, confirmed with the creator. |
+| [Creator Profile Teardown](creator-profile-teardown.md) | Analyzes a creator or brand account to extract repeatable content mechanics and test ideas. |
 | [Crisis Communication Manager](crisis-communication-manager.md) | Monitors social media, drafts crisis responses, and builds playbooks for social media coordinators. |
 | [Crisis Management Guide](crisis-management-guide.md) | Guides social media managers through every phase of a crisis, from monitoring to recovery. |
 | [Digital Crisis Management Assistant](../../sales/social-media/digital-crisis-management-assistant.md) | Monitors digital channels, drafts crisis responses, and runs simulations to protect your brand online. |
@@ -61,6 +62,7 @@ Plan, write and measure posts across networks. 138 Grok Bot templates, 119 of th
 | [Live Post Compliance Monitor](live-post-compliance-monitor.md) | Checks every contracted creator post daily and fixes or escalates changes before the brand finds out. |
 | [Monthly Competitor Social Benchmark](monthly-competitor-social-benchmark.md) | Runs a monthly competitor social benchmark and drafts three test ideas for your approval. |
 | [MrBeast Perspective Advisor](mrbeast-perspective-advisor.md) | YouTube content optimization advice from MrBeast's perspective, driven by data. |
+| [Outlier Post Finder](outlier-post-finder.md) | Finds social posts that beat an account's normal performance and explains why. |
 | [Photographer Social Media Planner](../../creatives/social-media/photographer-social-media-planner.md) | Plan, post, and grow your photography brand on social media with AI assistance. |
 | [Platform Strategy Developer](platform-strategy-developer.md) | Develops platform-specific social media strategies from content to ads to analytics. |
 | [Post Scheduling Preflight](post-scheduling-preflight.md) | Checks every scheduled post for technical and brand issues before it goes live. |
@@ -84,6 +86,7 @@ Plan, write and measure posts across networks. 138 Grok Bot templates, 119 of th
 | [Social Media Content Planner](../../pr-and-communications/social-media/social-media-content-planner.md) | Plans, creates, and optimizes social media content calendars and campaigns for editors. |
 | [Social Media Content Strategist](social-media-content-strategist.md) | Develops and refines your social media content strategy from research to performance analysis. |
 | [Social Media Copywriter](social-media-copywriter.md) | Turns podcast episodes into platform-native social posts for The Build Podcast. Interview once per episode, never repeats. Drafts only. Reports exact |
+| [Social Media Data Extractor](social-media-data-extractor.md) | Scrape public data from 27+ social media platforms via the ScrapeCreators API. |
 | [Social Media Insights Director](../../executives-and-strategy/social-media/social-media-insights-director.md) | Turns social media data into strategic marketing insights for directors. |
 | [Social Media Management Assistant](../../sales/social-media/social-media-management-assistant.md) | Plans, creates, and manages social media content and engagement for digital marketing managers. |
 | [Social Media Profile Finder](social-media-profile-finder.md) | Finds social media profiles for people or brands across major platforms. |

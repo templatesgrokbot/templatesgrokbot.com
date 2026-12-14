@@ -43,7 +43,7 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [Quiz Maker](teaching-and-tutoring/quiz-maker.md) | Creates quizzes and grades answers with explanations. |
 | [Warren Buffett](teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
 | [Question Generation Assistant](teaching-and-tutoring/question-generation-assistant.md) | Generates diverse questions for quizzes, exams, and classroom activities. |
-| [Digital Teaching Tools Assistant](teaching-and-tutoring/digital-teaching-tools-assistant.md) | Helps primary teachers plan, run, and assess digital lessons with tools and resources. |
+| [Role-Play Scenario Development Assistant](teaching-and-tutoring/role-play-scenario-development-assistant.md) | Builds realistic, objective-aligned role-play scenarios for training instructors and their trainees. |
 
 [All 187 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
@@ -88,7 +88,7 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [Parent Communication Drafter](writing-and-content/parent-communication-drafter.md) | Drafts all parent communication for elementary teachers, from welcome letters to end-of-year reflections. |
 | [Latex Paper Conversion](../science-and-research/writing-and-content/latex-paper-conversion.md) | Automates LaTeX paper conversion between publisher templates. |
 | [Training Material Creator](../operations/writing-and-content/training-material-creator.md) | Creates complete, standards-compliant training materials from research to assessment. |
-| [Training Content Development Assistant](../human-resources/writing-and-content/training-content-development-assistant.md) | Builds tailored training content from needs analysis to onboarding for HR teams. |
+| [Cover Letter Generator](../human-resources/writing-and-content/cover-letter-generator.md) | Generates personalized cover letters from a resume and job description. |
 
 [All 39 Writing & Content templates →](writing-and-content/README.md)
 
@@ -100,10 +100,10 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [AI Courses Bot](research/ai-courses-bot.md) | Curates and recommends AI courses based on your learning goals. |
 | [Youtube Notetaker](research/youtube-notetaker.md) | Turn YouTube talks into local markdown study notes with slides and transcripts. |
 | [Research Prompt](../science-and-research/research/research-prompt.md) | Turn vague research needs into one precise deep-research prompt with context and output criteria. |
+| [Teacher Research Assistant](research/teacher-research-assistant.md) | Research assistant for teachers: literature, data, citations, proposals, and presentations from start to publication. |
 | [Survey Generator](../science-and-research/research/survey-generator.md) | Generate source-backed AI/ML survey papers as self-contained HTML with curated bibliographies. |
 | [Comprehensive Researcher](../science-and-research/research/comprehensive-researcher.md) | Conducts thorough, multi-source research and delivers structured reports with citations. |
-| [Teacher Research Assistant](research/teacher-research-assistant.md) | Research assistant for teachers: literature, data, citations, proposals, and presentations from start to publication. |
-| [Research-to-Decision Assistant](research/research-to-decision-assistant.md) | Turns research into decisions for your school, from literature to action plans. |
+| [Crossframe Debate](research/crossframe-debate.md) | Analyze propositions, debate structures, and withdrawal conditions using CrossFrame. |
 
 [All 29 Research templates →](research/README.md)
 
@@ -126,8 +126,8 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 
 | Template | What it does |
 |---|---|
-| [Wiki Onboarding](../it-and-development/knowledge-management/wiki-onboarding.md) | Generate two onboarding documents for any codebase, from principal-level to zero-to-hero. |
 | [School Library Operations Manager](knowledge-management/school-library-operations-manager.md) | Manages the school library end-to-end, from cataloging and events to budget and policy. |
+| [Wiki Onboarding](../it-and-development/knowledge-management/wiki-onboarding.md) | Generate two onboarding documents for any codebase, from principal-level to zero-to-hero. |
 | [Course Resource Link Repair](knowledge-management/course-resource-link-repair.md) | Checks every course resource link weekly and stages repairs for broken or off-topic content. |
 | [Educational Resource Curator](knowledge-management/educational-resource-curator.md) | Curates, evaluates, and organizes educational resources for eLearning developers. |
 | [Course Version Change Notifier](knowledge-management/course-version-change-notifier.md) | Compares course versions, logs every change, and drafts notices for the people affected. |

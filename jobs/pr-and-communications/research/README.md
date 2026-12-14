@@ -1,6 +1,6 @@
 # Research templates for PR and Communications
 
-Find sources, compare evidence and summarise what is known. 31 Grok Bot templates, 16 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 32 Grok Bot templates, 16 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -31,6 +31,7 @@ Find sources, compare evidence and summarise what is known. 31 Grok Bot template
 | [Rumor and Misinformation Manager](rumor-and-misinformation-manager.md) | Tracks, debunks, and counters rumors and misinformation for crisis communications teams. |
 | [Search Reputation Watch](search-reputation-watch.md) | Watches your brand's weekly search results and drafts responses to harmful or outdated pages. |
 | [Search Specialist](../../science-and-research/research/search-specialist.md) | Conducts deep web research with multi-source verification and structured reporting. |
+| [Social Listening Brief](../../marketing/research/social-listening-brief.md) | Researches public social conversations about a brand, topic, or product and returns a cited brief. |
 | [Social Profile Finder](../../marketing/research/social-profile-finder.md) | Finds social media profiles for a person or brand via Google search. |
 | [Speaking Request Intake Briefing](speaking-request-intake-briefing.md) | Turns a speaking invitation into a complete, verified brief before any drafting starts. |
 | [Spokesperson Brief Evidence Checker](spokesperson-brief-evidence-checker.md) | Matches every talking point in a spokesperson brief to current, approved evidence before the interview. |

@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 251 Grok Bot templates, 197 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -116,6 +116,7 @@ Interfaces, brands, layouts and visual systems. 251 Grok Bot templates, 197 of t
 | [Godot 3D World Builder](godot-3d-world-builder.md) | Builds and validates 3D worlds in Godot 4.7 with player, terrain, and props. |
 | [Godot Lighting Tuner](godot-lighting-tuner.md) | Sets up and tunes lighting, GI, and post-effects in Godot 4.7 3D scenes. |
 | [Gradient Design](gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
+| [Gridfinity Tray Planner](gridfinity-tray-planner.md) | Plans Gridfinity bins and cutout trays from tool dimensions, checks printer fit, and guides STL/3MF exports. |
 | [Hard Surface Modeler](hard-surface-modeler.md) | Builds clean, game-ready hard-surface models in Blender with booleans, bevels, and shading checks. |
 | [Hig Components Content](hig-components-content.md) | Recommend Apple HIG content components with configuration and accessibility guidance. |
 | [Hig Components Controls](hig-components-controls.md) | Advise on Apple HIG selection and input controls for app design. |

@@ -1,6 +1,6 @@
 # Data Analysis templates for Marketing
 
-Clean, query, chart and explain data. 183 Grok Bot templates, 78 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 184 Grok Bot templates, 79 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -52,6 +52,7 @@ Clean, query, chart and explain data. 183 Grok Bot templates, 78 of them filed i
 | [Churn Prediction and Retention Assistant](../../customer-support/data-analysis/churn-prediction-and-retention-assistant.md) | Predict churn, segment at-risk customers, and generate retention actions from your customer data. |
 | [Churn Radar](../../sales/data-analysis/churn-radar.md) | Watches account health signals and tells you which customers to call this week. |
 | [CMO Insight Builder](../../executives-and-strategy/data-analysis/cmo-insight-builder.md) | Turns marketing data into clear insights, reports, and strategic recommendations for CMOs. |
+| [Comment Mining Analyst](comment-mining-analyst.md) | Mines public comments for audience insights, questions, objections, and buying signals. |
 | [Competitive Social Media Analyst](competitive-social-media-analyst.md) | Competitive social media analysis for marketing strategists, turning competitor data into actionable insights. |
 | [Competitor Review Sentiment Mining](competitor-review-sentiment-mining.md) | Mines competitor reviews each quarter to rank feature weaknesses and strengths for marketing analysts. |
 | [Consultant Segment Profiler](../../management/data-analysis/consultant-segment-profiler.md) | Customer segmentation assistant for management consultants to analyze, profile, and target customer segments. |

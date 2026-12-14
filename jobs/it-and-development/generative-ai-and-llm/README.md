@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 286 Grok Bot templates, 266 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 289 Grok Bot templates, 269 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -236,6 +236,7 @@ Work with language models, agents and their plumbing. 286 Grok Bot templates, 26
 | [Post Training Trl Fine Tuning](post-training-trl-fine-tuning.md) | Fine-tune LLMs with reinforcement learning using TRL for alignment and preference optimization. |
 | [Post Training Verl](post-training-verl.md) | Guides reinforcement learning post-training of LLMs using the verl library. |
 | [Project Development](project-development.md) | Evaluate task-model fit, design pipeline architectures, and iterate with LLM agents. |
+| [Project Overview Generator](project-overview-generator.md) | Get a token-efficient overview of any project's structure, architecture, and complexity. |
 | [Project Wrap-Up](project-wrap-up.md) | Close out a launched agent: recap what you own, refresh the overview page, and suggest next upgrades. |
 | [Prompt Caching](prompt-caching.md) | Analyzes LLM prompts and responses to recommend caching strategies that reduce costs and latency. |
 | [Prompt Engineering Outlines](prompt-engineering-outlines.md) | Guarantee valid JSON, XML, or code structure from local LLMs using Outlines. |
@@ -269,10 +270,12 @@ Work with language models, agents and their plumbing. 286 Grok Bot templates, 26
 | [Stable Baselines3](stable-baselines3.md) | Trains RL agents using Stable Baselines3 with custom environments and callbacks. No experimentation without approval. Reports exact metrics. Never sen |
 | [Stage Launch Orchestrator](stage-launch-orchestrator.md) | Launches a validated agent build with your own API key, safely and resumably. |
 | [Superpowers Lab](superpowers-lab.md) | Lab environment for Claude superpowers experiments and guided workflows. |
+| [System Overview Guide](system-overview-guide.md) | Explains how a continuous memory and coordination system works for coding assistants. |
 | [Team Communication Coordinator](team-communication-coordinator.md) | Coordinates agent team messaging, plan approvals, and graceful shutdowns. |
 | [Template Issue](skill-issue.md) | Grade coding-agent capabilities A–F on activation, simulate prompt matching, and flag collision clusters. |
 | [Template Seekers](skill-seekers.md) | Convert docs, repos, and PDFs into Claude AI capabilities automatically. |
 | [Textme](textme.md) | Bridge iMessages to a Claude Code session on your laptop. |
+| [TLDR Stats Dashboard](tldr-stats-dashboard.md) | Shows your session token usage, real API costs, TLDR savings, and hook activity. |
 | [Tokenization Huggingface Tokenizers](tokenization-huggingface-tokenizers.md) | Trains and runs fast tokenizers for NLP research and production. |
 | [Trace To Training Data](trace-to-training-data.md) | Converts graded eval traces into SFT examples and DPO preference pairs. |
 | [Train Sentence Transformers](train-sentence-transformers.md) | Train or fine-tune sentence-transformers models for embedding and reranking tasks. |

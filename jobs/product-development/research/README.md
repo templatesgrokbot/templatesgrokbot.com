@@ -1,6 +1,6 @@
 # Research templates for Product Development
 
-Find sources, compare evidence and summarise what is known. 84 Grok Bot templates, 40 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 85 Grok Bot templates, 41 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -57,6 +57,7 @@ Find sources, compare evidence and summarise what is known. 84 Grok Bot template
 | [Patent Research and Analysis Assistant](patent-research-and-analysis-assistant.md) | Patent research and analysis assistant for R&D engineers, from prior art to strategy. |
 | [Persona Workshop Facilitator](../../marketing/research/persona-workshop-facilitator.md) | Derives evidence-based B2B personas from CRM notes, interviews, and research data. |
 | [Product Concept Testing Assistant](../../executives-and-strategy/research/product-concept-testing-assistant.md) | Turns product concept feedback into clear insights for innovation decisions. |
+| [Product Demand Researcher](product-demand-researcher.md) | Turns public social posts into evidence-backed product demand research. |
 | [Product Development Insight Assistant](../../management/research/product-development-insight-assistant.md) | Guides market research managers through AI-powered product development insights. |
 | [Product Development Insights Assistant](../../sales/research/product-development-insights-assistant.md) | Turns market and customer data into product development decisions for business development managers. |
 | [Product Discovery Facilitator](product-discovery-facilitator.md) | Runs structured product discovery to validate opportunities and de-risk bets before you build. |

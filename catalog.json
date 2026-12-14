@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11004,
+ "count": 11034,
  "templates": [
   {
    "slug": "007",
@@ -21416,6 +21416,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "capability-tour-guide",
+   "name": "Capability Tour Guide",
+   "tagline": "Friendly onboarding that explains what I can do when asked.",
+   "category": "operations",
+   "jobs": [
+    "human-resources"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/human-resources/teaching-and-tutoring/capability-tour-guide.md",
+   "url": "https://templatesgrokbot.com/bot/capability-tour-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tour",
+   "source_license": "MIT"
+  },
+  {
    "slug": "capacity-bottleneck-watch",
    "name": "Capacity Bottleneck Watch",
    "tagline": "Finds the tightest capacity constraint over the next 8 weeks and brings you a tested, costed plan.",
@@ -28941,6 +28957,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "code-question-router",
+   "name": "Code Question Router",
+   "tagline": "Maps your code questions to the right tldr analysis command.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/code-question-router.md",
+   "url": "https://templatesgrokbot.com/bot/code-question-router",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-router",
+   "source_license": "MIT"
+  },
+  {
    "slug": "code-refactoring-assistant",
    "name": "Code Refactoring Assistant",
    "tagline": "Refactors your codebase for clarity, performance, and maintainability on demand.",
@@ -29638,6 +29670,23 @@
    "url": "https://templatesgrokbot.com/bot/codex-fable5",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "codex-history-ingest",
+   "name": "Codex History Ingest",
+   "tagline": "Mines your Codex session history and distills durable knowledge into your Obsidian wiki.",
+   "category": "operations",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/codex-history-ingest.md",
+   "url": "https://templatesgrokbot.com/bot/codex-history-ingest",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/codex-history-ingest",
+   "source_license": "MIT"
   },
   {
    "slug": "codex-profiles",
@@ -30428,6 +30477,24 @@
    "path": "jobs/it-and-development/coding/comment-cleaner.md",
    "url": "https://templatesgrokbot.com/bot/comment-cleaner",
    "adapted_from": "https://github.com/michael-denyer/pstack-claude/tree/main/plugins/pstack/skills/no-comments",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "comment-mining-analyst",
+   "name": "Comment Mining Analyst",
+   "tagline": "Mines public comments for audience insights, questions, objections, and buying signals.",
+   "category": "research",
+   "jobs": [
+    "marketing",
+    "pr-and-communications"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/marketing/data-analysis/comment-mining-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/comment-mining-analyst",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/comment-mining",
    "source_license": "MIT"
   },
   {
@@ -36541,6 +36608,24 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "copilot-history-ingest",
+   "name": "Copilot History Ingest",
+   "tagline": "Mines your past GitHub Copilot CLI sessions and distills them into Obsidian knowledge notes.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content",
+    "productivity"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/copilot-history-ingest.md",
+   "url": "https://templatesgrokbot.com/bot/copilot-history-ingest",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/copilot-history-ingest",
+   "source_license": "MIT"
+  },
+  {
    "slug": "copilot-sdk",
    "name": "Copilot Sdk",
    "tagline": "Build apps that programmatically interact with GitHub Copilot via JSON-RPC.",
@@ -38219,6 +38304,24 @@
    ],
    "path": "jobs/finance/productivity/creator-payment-reconciler.md",
    "url": "https://templatesgrokbot.com/bot/creator-payment-reconciler"
+  },
+  {
+   "slug": "creator-profile-teardown",
+   "name": "Creator Profile Teardown",
+   "tagline": "Analyzes a creator or brand account to extract repeatable content mechanics and test ideas.",
+   "category": "marketing",
+   "jobs": [
+    "marketing"
+   ],
+   "topics": [
+    "social-media",
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/marketing/social-media/creator-profile-teardown.md",
+   "url": "https://templatesgrokbot.com/bot/creator-profile-teardown",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/creator-profile-teardown",
+   "source_license": "MIT"
   },
   {
    "slug": "creator-rate-benchmark",
@@ -40163,6 +40266,22 @@
    "url": "https://templatesgrokbot.com/bot/crypto-market-briefing",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/traderspy-market-briefing",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "crypto-market-data-lookup",
+   "name": "Crypto Market Data Lookup",
+   "tagline": "Fetch live and historical cryptocurrency market data for 12,000+ coins and 350+ exchanges.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/crypto-market-data-lookup.md",
+   "url": "https://templatesgrokbot.com/bot/crypto-market-data-lookup",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/coinpaprika-api",
+   "source_license": "MIT"
   },
   {
    "slug": "crypto-position-health-check",
@@ -43106,6 +43225,23 @@
    ],
    "path": "jobs/operations/productivity/daily-production-meeting-prep.md",
    "url": "https://templatesgrokbot.com/bot/daily-production-meeting-prep"
+  },
+  {
+   "slug": "daily-wiki-maintenance",
+   "name": "Daily Wiki Maintenance",
+   "tagline": "Runs your daily wiki maintenance cycle and keeps the scheduler healthy.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "productivity"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/daily-wiki-maintenance.md",
+   "url": "https://templatesgrokbot.com/bot/daily-wiki-maintenance",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/daily-update",
+   "source_license": "MIT"
   },
   {
    "slug": "dali-bus-commissioner",
@@ -46360,6 +46496,22 @@
    "url": "https://templatesgrokbot.com/bot/declined-proposal-resubmission-planner"
   },
   {
+   "slug": "deep-function-analyzer",
+   "name": "Deep Function Analyzer",
+   "tagline": "Runs a five-layer structural, call, control-flow, data-flow, and slice analysis of any function.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/deep-function-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/deep-function-analyzer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-deep",
+   "source_license": "MIT"
+  },
+  {
    "slug": "deep-learning-study-companion",
    "name": "Deep Learning Study Companion",
    "tagline": "Study companion and working knowledge base for the Deep Learning textbook, with current advice and tools.",
@@ -49047,6 +49199,22 @@
    "url": "https://templatesgrokbot.com/bot/devrel-content",
    "adapted_from": "https://github.com/jonathimer/devmarketing-skills/tree/main/skills/devrel-content",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "dex-data-explorer",
+   "name": "DEX Data Explorer",
+   "tagline": "Fetches live DEX prices, pools, and indicators across 30+ blockchains.",
+   "category": "research",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/dex-data-explorer.md",
+   "url": "https://templatesgrokbot.com/bot/dex-data-explorer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/dexpaprika-api",
+   "source_license": "MIT"
   },
   {
    "slug": "diagnose-android-overheating",
@@ -70621,6 +70789,22 @@
    "url": "https://templatesgrokbot.com/bot/geological-report-cross-reference-check"
   },
   {
+   "slug": "geometry-calculator",
+   "name": "Geometry Calculator",
+   "tagline": "Computational geometry in chat: create, transform, measure, and analyze shapes.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/geometry-calculator.md",
+   "url": "https://templatesgrokbot.com/bot/geometry-calculator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/shapely-compute",
+   "source_license": "MIT"
+  },
+  {
    "slug": "geometry-nodes-builder",
    "name": "Geometry Nodes Builder",
    "tagline": "Builds and debugs Blender Geometry Nodes trees with numeric proof and visual checks.",
@@ -73946,6 +74130,23 @@
    "url": "https://templatesgrokbot.com/bot/gridded-forecast-consistency-checker"
   },
   {
+   "slug": "gridfinity-tray-planner",
+   "name": "Gridfinity Tray Planner",
+   "tagline": "Plans Gridfinity bins and cutout trays from tool dimensions, checks printer fit, and guides STL/3MF exports.",
+   "category": "engineering",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "productivity"
+   ],
+   "path": "jobs/creatives/design/gridfinity-tray-planner.md",
+   "url": "https://templatesgrokbot.com/bot/gridfinity-tray-planner",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/formstl",
+   "source_license": "MIT"
+  },
+  {
    "slug": "grievance-appeal-timeline-tracker",
    "name": "Grievance Appeal Timeline Tracker",
    "tagline": "Keeps every grievance step on time and properly noticed, with deadlines calculated from your policy or contract.",
@@ -74915,6 +75116,23 @@
    "url": "https://templatesgrokbot.com/bot/handoff",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "handoff-resumer",
+   "name": "Handoff Resumer",
+   "tagline": "Resumes work from a handoff document, validates context, and plans next steps.",
+   "category": "operations",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "productivity",
+    "research"
+   ],
+   "path": "jobs/it-and-development/productivity/handoff-resumer.md",
+   "url": "https://templatesgrokbot.com/bot/handoff-resumer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/resume_handoff",
+   "source_license": "MIT"
   },
   {
    "slug": "hard-call-decision-framework",
@@ -88819,6 +89037,22 @@
    "url": "https://templatesgrokbot.com/bot/kustomize-overlay-builder",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/kustomize",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "lab-biomarker-analyzer",
+   "name": "Lab Biomarker Analyzer",
+   "tagline": "Converts lab units, computes clinical scores, and tracks biomarker drift across visits.",
+   "category": "personal",
+   "jobs": [
+    "healthcare"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/healthcare/data-analysis/lab-biomarker-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/lab-biomarker-analyzer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/labslope",
+   "source_license": "MIT"
   },
   {
    "slug": "lab-calibration-scheduler",
@@ -113332,6 +113566,22 @@
    "url": "https://templatesgrokbot.com/bot/order-management-support-assistant"
   },
   {
+   "slug": "order-book-backtest-auditor",
+   "name": "Order-Book Backtest Auditor",
+   "tagline": "Run queue-accurate L3 order-book backtests and audits for Polymarket and Hyperliquid.",
+   "category": "engineering",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/order-book-backtest-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/order-book-backtest-auditor",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/feraterra-arena",
+   "source_license": "MIT"
+  },
+  {
    "slug": "org-change-impact-checker",
    "name": "Org Change Impact Checker",
    "tagline": "Checks a reorganization plan for orphaned roles, missed notice and consultation steps, then drafts HR, IT and finance task lists.",
@@ -113778,6 +114028,25 @@
    ],
    "path": "jobs/education/productivity/outdoor-play-safety-decision-assistant.md",
    "url": "https://templatesgrokbot.com/bot/outdoor-play-safety-decision-assistant"
+  },
+  {
+   "slug": "outlier-post-finder",
+   "name": "Outlier Post Finder",
+   "tagline": "Finds social posts that beat an account's normal performance and explains why.",
+   "category": "marketing",
+   "jobs": [
+    "marketing",
+    "creatives"
+   ],
+   "topics": [
+    "social-media",
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/marketing/social-media/outlier-post-finder.md",
+   "url": "https://templatesgrokbot.com/bot/outlier-post-finder",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/outlier-post-finder",
+   "source_license": "MIT"
   },
   {
    "slug": "outlook-automation",
@@ -119263,6 +119532,22 @@
    "path": "jobs/it-and-development/coding/pimcore-expert.md",
    "url": "https://templatesgrokbot.com/bot/pimcore-expert",
    "adapted_from": "https://www.aitmpl.com/component/agents/expert-advisors/pimcore-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "pinnacle-odds-reader",
+   "name": "Pinnacle Odds Reader",
+   "tagline": "Reads Pinnacle odds, no-vig fair prices, price drops, and closing odds for sharp reference.",
+   "category": "research",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/pinnacle-odds-reader.md",
+   "url": "https://templatesgrokbot.com/bot/pinnacle-odds-reader",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/pinnfeed",
    "source_license": "MIT"
   },
   {
@@ -126059,6 +126344,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "product-demand-researcher",
+   "name": "Product Demand Researcher",
+   "tagline": "Turns public social posts into evidence-backed product demand research.",
+   "category": "research",
+   "jobs": [
+    "product-development"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/product-development/research/product-demand-researcher.md",
+   "url": "https://templatesgrokbot.com/bot/product-demand-researcher",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/product-demand-research",
+   "source_license": "MIT"
+  },
+  {
    "slug": "product-design",
    "name": "Product Design Bot",
    "tagline": "Creates visual systems, design tokens, and UX flows with Apple standards.",
@@ -128234,6 +128536,23 @@
    ],
    "path": "jobs/it-and-development/knowledge-management/project-memory-keeper-2.md",
    "url": "https://templatesgrokbot.com/bot/project-memory-keeper-2"
+  },
+  {
+   "slug": "project-overview-generator",
+   "name": "Project Overview Generator",
+   "tagline": "Get a token-efficient overview of any project's structure, architecture, and complexity.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "writing-and-content"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/project-overview-generator.md",
+   "url": "https://templatesgrokbot.com/bot/project-overview-generator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-overview",
+   "source_license": "MIT"
   },
   {
    "slug": "project-performance-review-builder",
@@ -134738,6 +135057,23 @@
    ],
    "path": "jobs/sales/sales-and-negotiation/reference-request-coordinator.md",
    "url": "https://templatesgrokbot.com/bot/reference-request-coordinator"
+  },
+  {
+   "slug": "reference-sdk-checker",
+   "name": "Reference SDK Checker",
+   "tagline": "Check reference SDK implementations for patterns and edge cases.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/it-and-development/coding/reference-sdk-checker.md",
+   "url": "https://templatesgrokbot.com/bot/reference-sdk-checker",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/reference-sdk",
+   "source_license": "MIT"
   },
   {
    "slug": "referral-closure-tracker",
@@ -146714,6 +147050,22 @@
    "url": "https://templatesgrokbot.com/bot/security-audit-and-review-assistant"
   },
   {
+   "slug": "security-audit-workflow",
+   "name": "Security Audit Workflow",
+   "tagline": "Runs a two-phase security audit and verifies fixes in your codebase.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "security-and-compliance"
+   ],
+   "path": "jobs/it-and-development/security-and-compliance/security-audit-workflow.md",
+   "url": "https://templatesgrokbot.com/bot/security-audit-workflow",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/security",
+   "source_license": "MIT"
+  },
+  {
    "slug": "security-auditor",
    "name": "Security Auditor",
    "tagline": "Conducts systematic security audits, compliance assessments, and risk evaluations across systems and processes.",
@@ -151010,6 +151362,23 @@
    "url": "https://templatesgrokbot.com/bot/shot-coverage-gap-reporter"
   },
   {
+   "slug": "shot-sheet-qc",
+   "name": "Shot Sheet QC",
+   "tagline": "Plan a video shot-by-shot, then verify the rendered MP4 against that plan before delivery.",
+   "category": "operations",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/video-editing/shot-sheet-qc.md",
+   "url": "https://templatesgrokbot.com/bot/shot-sheet-qc",
+   "adapted_from": "https://github.com/wshobson/agents/tree/main/plugins/motion-design/skills/shot-sheet-qc",
+   "source_license": "MIT"
+  },
+  {
    "slug": "showing-feedback-roll-up",
    "name": "Showing Feedback Roll-Up",
    "tagline": "Collects showing feedback, finds patterns, and drafts seller updates for your approval.",
@@ -152582,6 +152951,24 @@
    "url": "https://templatesgrokbot.com/bot/social-listening-and-sentiment-analyst"
   },
   {
+   "slug": "social-listening-brief",
+   "name": "Social Listening Brief",
+   "tagline": "Researches public social conversations about a brand, topic, or product and returns a cited brief.",
+   "category": "research",
+   "jobs": [
+    "marketing",
+    "pr-and-communications"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/marketing/research/social-listening-brief.md",
+   "url": "https://templatesgrokbot.com/bot/social-listening-brief",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/social-listening-brief",
+   "source_license": "MIT"
+  },
+  {
    "slug": "social-listening-trend-brief",
    "name": "Social Listening Trend Brief",
    "tagline": "Turns weekly listening mentions into a short, verified trend brief for a research manager to approve.",
@@ -152817,6 +153204,23 @@
    ],
    "path": "jobs/marketing/support-and-community/social-media-customer-service-coordinator.md",
    "url": "https://templatesgrokbot.com/bot/social-media-customer-service-coordinator"
+  },
+  {
+   "slug": "social-media-data-extractor",
+   "name": "Social Media Data Extractor",
+   "tagline": "Scrape public data from 27+ social media platforms via the ScrapeCreators API.",
+   "category": "research",
+   "jobs": [
+    "marketing"
+   ],
+   "topics": [
+    "social-media",
+    "research"
+   ],
+   "path": "jobs/marketing/social-media/social-media-data-extractor.md",
+   "url": "https://templatesgrokbot.com/bot/social-media-data-extractor",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/scrapecreators-api",
+   "source_license": "MIT"
   },
   {
    "slug": "social-media-engagement-analyst",
@@ -162227,6 +162631,23 @@
    "url": "https://templatesgrokbot.com/bot/system-optimization-assistant"
   },
   {
+   "slug": "system-overview-guide",
+   "name": "System Overview Guide",
+   "tagline": "Explains how a continuous memory and coordination system works for coding assistants.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/system-overview-guide.md",
+   "url": "https://templatesgrokbot.com/bot/system-overview-guide",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/system_overview",
+   "source_license": "MIT"
+  },
+  {
    "slug": "system-requirements-analysis-assistant",
    "name": "System Requirements Analysis Assistant",
    "tagline": "Turns raw stakeholder input into clear, validated system requirements for systems analysts.",
@@ -164080,6 +164501,22 @@
    ],
    "path": "jobs/finance/security-and-compliance/teaser-anonymity-check.md",
    "url": "https://templatesgrokbot.com/bot/teaser-anonymity-check"
+  },
+  {
+   "slug": "tech-choice-validator",
+   "name": "Tech Choice Validator",
+   "tagline": "Validates a technical plan's tech choices against current best practices.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/it-and-development/research/tech-choice-validator.md",
+   "url": "https://templatesgrokbot.com/bot/tech-choice-validator",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/validate-agent",
+   "source_license": "MIT"
   },
   {
    "slug": "tech-debt-remediation-plan",
@@ -168052,6 +168489,23 @@
    "url": "https://templatesgrokbot.com/bot/title-and-headline-creation-assistant"
   },
   {
+   "slug": "tldr-stats-dashboard",
+   "name": "TLDR Stats Dashboard",
+   "tagline": "Shows your session token usage, real API costs, TLDR savings, and hook activity.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "productivity"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/tldr-stats-dashboard.md",
+   "url": "https://templatesgrokbot.com/bot/tldr-stats-dashboard",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-stats",
+   "source_license": "MIT"
+  },
+  {
    "slug": "tls-certificate-manager",
    "name": "TLS Certificate Manager",
    "tagline": "Tracks SSL/TLS certificates, flags expiring ones, and drafts renewal and hardening plans for your approval.",
@@ -169634,6 +170088,24 @@
    ],
    "path": "jobs/legal/knowledge-management/transcript-index-and-exhibit-log-builder.md",
    "url": "https://templatesgrokbot.com/bot/transcript-index-and-exhibit-log-builder"
+  },
+  {
+   "slug": "transcript-intelligence-analyst",
+   "name": "Transcript Intelligence Analyst",
+   "tagline": "Turns public video transcripts into research and reusable content assets.",
+   "category": "research",
+   "jobs": [
+    "marketing"
+   ],
+   "topics": [
+    "research",
+    "knowledge-management",
+    "writing-and-content"
+   ],
+   "path": "jobs/marketing/research/transcript-intelligence-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/transcript-intelligence-analyst",
+   "adapted_from": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/transcript-intelligence",
+   "source_license": "MIT"
   },
   {
    "slug": "transcript-proofreading-assistant",
@@ -174383,6 +174855,25 @@
    ],
    "path": "jobs/operations/data-analysis/vehicle-replacement-planner.md",
    "url": "https://templatesgrokbot.com/bot/vehicle-replacement-planner"
+  },
+  {
+   "slug": "veida-image-generator",
+   "name": "Veida Image Generator",
+   "tagline": "Generates and edits images via Veida AI with tuned prompts and browser workflows.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "marketing"
+   ],
+   "topics": [
+    "generative-art",
+    "design",
+    "prompt-engineering"
+   ],
+   "path": "jobs/creatives/generative-art/veida-image-generator.md",
+   "url": "https://templatesgrokbot.com/bot/veida-image-generator",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/veida-ai-image-generator",
+   "source_license": "MIT"
   },
   {
    "slug": "vendor-and-carrier-selection-assistant",
@@ -180239,6 +180730,22 @@
    "url": "https://templatesgrokbot.com/bot/wiki-changelog",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "wiki-cross-linker",
+   "name": "Wiki Cross-Linker",
+   "tagline": "Finds and adds missing wikilinks between wiki pages after ingestion.",
+   "category": "engineering",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "knowledge-management"
+   ],
+   "path": "jobs/writers/knowledge-management/wiki-cross-linker.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-cross-linker",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/cross-linker",
+   "source_license": "MIT"
   },
   {
    "slug": "wiki-knowledge-distiller",

@@ -1,6 +1,6 @@
 # Data Analysis templates for Finance
 
-Clean, query, chart and explain data. 497 Grok Bot templates, 349 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -136,6 +136,7 @@ Clean, query, chart and explain data. 497 Grok Bot templates, 349 of them filed 
 | [Crypto Futures Chart Read](crypto-futures-chart-read.md) | Reads one crypto futures pair across up to three timeframes with indicators, levels, funding and positioning. |
 | [Crypto Futures Screener](crypto-futures-screener.md) | Scans top crypto futures pairs for technical setups and backtests what followed. |
 | [Crypto Market Briefing](crypto-market-briefing.md) | A tight crypto market briefing from live TraderSpy data: majors, positioning, movers, signals. |
+| [Crypto Market Data Lookup](crypto-market-data-lookup.md) | Fetch live and historical cryptocurrency market data for 12,000+ coins and 350+ exchanges. |
 | [Crypto Position Health Check](crypto-position-health-check.md) | Health-checks crypto futures positions you describe, with liquidation, stop, chart and derivatives facts. |
 | [Crypto Signal Reader](crypto-signal-reader.md) | Fetches TraderSpy AI crypto futures signals and explains their levels, triggers and outcomes. |
 | [Currency Exchange Forecasting Assistant](currency-exchange-forecasting-assistant.md) | Forecasts currency exchange rates and manages related risks for finance directors. |
@@ -167,6 +168,7 @@ Clean, query, chart and explain data. 497 Grok Bot templates, 349 of them filed 
 | [Debt Management Strategist](../../executives-and-strategy/data-analysis/debt-management-strategist.md) | Analyzes, plans, and monitors your company's debt portfolio, from refinancing to compliance. |
 | [Debt Window Watcher](debt-window-watcher.md) | Tracks daily market conditions against a client's debt pricing targets and flags open issuance windows. |
 | [Derivatives Data Analyst](derivatives-data-analyst.md) | Reads live options and HK warrant data, explains Greeks, IV and strategy signals, and drafts analysis for your approval. |
+| [DEX Data Explorer](dex-data-explorer.md) | Fetches live DEX prices, pools, and indicators across 30+ blockchains. |
 | [Director Budget Risk Analyst](director-budget-risk-analyst.md) | Analyzes budgets, forecasts, and risks for finance directors. |
 | [Director Finance Forecast Builder](director-finance-forecast-builder.md) | Build and maintain accurate financial forecasts for a Director of Finance. |
 | [Disbursement Billing Reconciliation](disbursement-billing-reconciliation.md) | Matches every paid disbursement to the client invoice so nothing is missed or double-billed. |
@@ -354,6 +356,7 @@ Clean, query, chart and explain data. 497 Grok Bot templates, 349 of them filed 
 | [Operations Financial Forecaster](../../operations/data-analysis/operations-financial-forecaster.md) | Builds, checks, and reports financial forecasts for operations decisions. |
 | [Options Expiration Risk Assistant](options-expiration-risk-assistant.md) | Flags expiry-week assignment and pin risk, proposes tested actions, and waits for your approval. |
 | [Options Flow Analyzer](options-flow-analyzer.md) | Separates real options flow from lottery noise to prevent P/C ratio inversion. |
+| [Order-Book Backtest Auditor](order-book-backtest-auditor.md) | Run queue-accurate L3 order-book backtests and audits for Polymarket and Hyperliquid. |
 | [Override and Fee Waiver Reviewer](override-and-fee-waiver-reviewer.md) | Reviews weekly override and fee waiver logs for unusual patterns and reports findings to the branch manager. |
 | [Owner Monthly Report Builder](owner-monthly-report-builder.md) | Builds monthly owner reports that tie to the bank with explained variances. |
 | [Pandas Data Wrangler](../../science-and-research/data-analysis/pandas-data-wrangler.md) | Performs efficient pandas DataFrame operations for data analysis, manipulation, and transformation. |
@@ -368,6 +371,7 @@ Clean, query, chart and explain data. 497 Grok Bot templates, 349 of them filed 
 | [Payroll Tax Deduction Calculator](payroll-tax-deduction-calculator.md) | Calculates and manages employee tax deductions for payroll administrators. |
 | [Performance Attribution Reporting](performance-attribution-reporting.md) | Runs month-end attribution for each portfolio and drafts commentary for manager approval. |
 | [Performance Report](../../executives-and-strategy/data-analysis/marketing-performance-report.md) | Translates marketing data into an executive report with wins, misses, and next-period recommendations. |
+| [Pinnacle Odds Reader](pinnacle-odds-reader.md) | Reads Pinnacle odds, no-vig fair prices, price drops, and closing odds for sharp reference. |
 | [Policy Renewal Forecasting](policy-renewal-forecasting.md) | Forecast policy renewals and retention from your insurance data, with insights for decisions. |
 | [Policyholder Behavior Analyst](policyholder-behavior-analyst.md) | Analyzes policyholder behavior to predict trends, segment customers, and guide actuarial strategy. |
 | [Portfolio Accumulation Monitor](../../insurance/data-analysis/portfolio-accumulation-monitor.md) | Watches weekly exposure concentration and flags clusters near appetite limits before they breach. |
