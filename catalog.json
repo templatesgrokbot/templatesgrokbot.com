@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11034,
+ "count": 11064,
  "templates": [
   {
    "slug": "007",
@@ -5930,6 +5930,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "analog-horror-shader",
+   "name": "Analog Horror Shader",
+   "tagline": "Adds analog VHS and found-footage horror aesthetics to Blender shots.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/video-editing/analog-horror-shader.md",
+   "url": "https://templatesgrokbot.com/bot/analog-horror-shader",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/analog-found-footage-horror",
+   "source_license": "MIT"
+  },
+  {
    "slug": "analysis-assumption-reviewer",
    "name": "Analysis Assumption Reviewer",
    "tagline": "Runs declared statistical diagnostics on approved data and prepares a review of violations and supported alternatives.",
@@ -7945,6 +7962,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "apocalyptic-world-art-director",
+   "name": "Apocalyptic World Art Director",
+   "tagline": "Art direction for apocalyptic and dystopian 3D worlds in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/apocalyptic-world-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/apocalyptic-world-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/apocalypse-worlds",
+   "source_license": "MIT"
+  },
+  {
    "slug": "apostille-route-coordinator",
    "name": "Apostille Route Coordinator",
    "tagline": "Builds and tracks the exact authentication route for each document going abroad.",
@@ -8636,6 +8669,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "archviz-scene-guide",
+   "name": "Archviz Scene Guide",
+   "tagline": "Produces real-world-scale architectural stills and walkthroughs from Blender scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "real-estate-and-construction"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/archviz-scene-guide.md",
+   "url": "https://templatesgrokbot.com/bot/archviz-scene-guide",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/archviz",
+   "source_license": "MIT"
+  },
+  {
    "slug": "aria",
    "name": "Aria",
    "tagline": "Designs data models, API contracts, and system structure from requirements.",
@@ -9128,6 +9178,22 @@
    ],
    "path": "jobs/finance/data-analysis/asset-lifecycle-manager.md",
    "url": "https://templatesgrokbot.com/bot/asset-lifecycle-manager"
+  },
+  {
+   "slug": "asset-optimization-validator",
+   "name": "Asset Optimization Validator",
+   "tagline": "Validates and optimizes Blender assets for game-ready performance before export.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/creatives/data-analysis/asset-optimization-validator.md",
+   "url": "https://templatesgrokbot.com/bot/asset-optimization-validator",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/asset-optimization",
+   "source_license": "MIT"
   },
   {
    "slug": "asset-register-builder",
@@ -15757,6 +15823,23 @@
    "url": "https://templatesgrokbot.com/bot/bioinformatics-data-processing-assistant"
   },
   {
+   "slug": "biome-art-director",
+   "name": "Biome Art Director",
+   "tagline": "Guides biome and setting art direction for Blender environments.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/biome-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/biome-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/biome-worlds",
+   "source_license": "MIT"
+  },
+  {
    "slug": "biomni",
    "name": "Biomni",
    "tagline": "Executes multi-step biomedical research tasks using an autonomous AI agent framework.",
@@ -16106,6 +16189,23 @@
    "path": "jobs/creatives/design/blender-lighting-look-dev.md",
    "url": "https://templatesgrokbot.com/bot/blender-lighting-look-dev",
    "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-lighting-lookdev",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-modeler",
+   "name": "Blender Modeler",
+   "tagline": "Guides Blender modeling via MCP: blockouts, modifiers, cleanup, and scene organization.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/blender-modeler.md",
+   "url": "https://templatesgrokbot.com/bot/blender-modeler",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/blender-modeler",
    "source_license": "MIT"
   },
   {
@@ -16876,6 +16976,23 @@
    ],
    "path": "jobs/executives-and-strategy/research/boardroom-sustainability-strategist.md",
    "url": "https://templatesgrokbot.com/bot/boardroom-sustainability-strategist"
+  },
+  {
+   "slug": "body-horror-director",
+   "name": "Body Horror Director",
+   "tagline": "Directs Blender body horror art with mutation, fusion, and visceral material storytelling.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/body-horror-director.md",
+   "url": "https://templatesgrokbot.com/bot/body-horror-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/body-horror-style",
+   "source_license": "MIT"
   },
   {
    "slug": "boiler-and-chiller-efficiency-trend-monitor",
@@ -23116,6 +23233,23 @@
    "url": "https://templatesgrokbot.com/bot/change-communication-readiness-planner"
   },
   {
+   "slug": "change-impact-analyzer",
+   "name": "Change Impact Analyzer",
+   "tagline": "Analyzes git diffs and pull requests to explain changes, affected components, and risks.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/change-impact-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/change-impact-analyzer",
+   "adapted_from": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-diff",
+   "source_license": "MIT"
+  },
+  {
    "slug": "change-impact-assessment-assistant",
    "name": "Change Impact Assessment Assistant",
    "tagline": "Turns approved scope into a confirmed, per-group impact assessment and heat map.",
@@ -23542,6 +23676,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "character-archetype-art-director",
+   "name": "Character Archetype Art Director",
+   "tagline": "Locks silhouette, materials, and proportion language for a character role or race before modeling.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/design/character-archetype-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/character-archetype-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/character-archetypes",
+   "source_license": "MIT"
+  },
+  {
    "slug": "character-development-assistant",
    "name": "Character Development Assistant",
    "tagline": "Develop deep, consistent characters for your script from backstory to transformation.",
@@ -23570,6 +23721,22 @@
    ],
    "path": "jobs/creatives/design/character-model-sheet-consistency-checker.md",
    "url": "https://templatesgrokbot.com/bot/character-model-sheet-consistency-checker"
+  },
+  {
+   "slug": "character-modeling-guide",
+   "name": "Character Modeling Guide",
+   "tagline": "Guides production character modeling with animation-ready topology in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/character-modeling-guide.md",
+   "url": "https://templatesgrokbot.com/bot/character-modeling-guide",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/character-artist",
+   "source_license": "MIT"
   },
   {
    "slug": "character-psychology-analyst",
@@ -24145,6 +24312,23 @@
    "url": "https://templatesgrokbot.com/bot/chemical-waste-optimization"
   },
   {
+   "slug": "chibi-character-director",
+   "name": "Chibi Character Director",
+   "tagline": "Directs Blender character art toward chibi proportions with oversized heads and cute silhouettes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/chibi-character-director.md",
+   "url": "https://templatesgrokbot.com/bot/chibi-character-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/chibi-style",
+   "source_license": "MIT"
+  },
+  {
    "slug": "chieeeeefy",
    "name": "Chieeeeefy",
    "tagline": "Manages calendar and email for a field engineer, converting timezones and protecting attention. (124 chars) No hype, no emoji. Rewritten: ",
@@ -24611,6 +24795,22 @@
    "url": "https://templatesgrokbot.com/bot/cicd-automation-workflow-automate",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "cinematic-camera-setup",
+   "name": "Cinematic Camera Setup",
+   "tagline": "Sets up intentional cinematic cameras in Blender with lens, composition, and motivated moves.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/cinematic-camera-setup.md",
+   "url": "https://templatesgrokbot.com/bot/cinematic-camera-setup",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/camera-cinematography",
+   "source_license": "MIT"
   },
   {
    "slug": "cinematic-product-video-maker",
@@ -27661,6 +27861,22 @@
    "url": "https://templatesgrokbot.com/bot/closing-disclosure-variance-check"
   },
   {
+   "slug": "cloth-simulation-baker",
+   "name": "Cloth Simulation Baker",
+   "tagline": "Simulates cloth for characters and props in Blender, bakes to shape keys or caches.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/cloth-simulation-baker.md",
+   "url": "https://templatesgrokbot.com/bot/cloth-simulation-baker",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/cloth-sim",
+   "source_license": "MIT"
+  },
+  {
    "slug": "clothing-builder",
    "name": "Clothing Builder",
    "tagline": "Build game-ready clothing in Blender from body regions with weights, morphs, and poke checks.",
@@ -29328,6 +29544,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "codebase-analyzer",
+   "name": "Codebase Analyzer",
+   "tagline": "Token-efficient code analysis via 5-layer stack (AST, Call Graph, CFG, DFG, PDG). 95% token savings.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/codebase-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/codebase-analyzer",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-code",
+   "source_license": "MIT"
+  },
+  {
    "slug": "codebase-audit-pre-push",
    "name": "Codebase Audit Pre Push",
    "tagline": "Deep audit of codebase before GitHub push: remove junk, dead code, security holes, and optimize.",
@@ -29566,6 +29799,24 @@
    "path": "jobs/it-and-development/coding/codebase-pattern-finder.md",
    "url": "https://templatesgrokbot.com/bot/codebase-pattern-finder",
    "adapted_from": "https://www.aitmpl.com/component/agents/development-tools/codebase-pattern-finder",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "codebase-question-answerer",
+   "name": "Codebase Question Answerer",
+   "tagline": "Answers questions about a codebase using a ranked knowledge graph and source snippets.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding",
+    "research"
+   ],
+   "path": "jobs/it-and-development/coding/codebase-question-answerer.md",
+   "url": "https://templatesgrokbot.com/bot/codebase-question-answerer",
+   "adapted_from": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-chat",
    "source_license": "MIT"
   },
   {
@@ -30215,6 +30466,22 @@
    "url": "https://templatesgrokbot.com/bot/college-recruiting-profile-assistant"
   },
   {
+   "slug": "collision-proxy-author",
+   "name": "Collision Proxy Author",
+   "tagline": "Builds simple, stable collision proxies for game assets in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/collision-proxy-author.md",
+   "url": "https://templatesgrokbot.com/bot/collision-proxy-author",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/collision-proxy",
+   "source_license": "MIT"
+  },
+  {
    "slug": "color-blocking",
    "name": "Color Blocking",
    "tagline": "Build Mondrian-style layouts with bold color blocks and thick grid lines.",
@@ -30349,6 +30616,24 @@
    "url": "https://templatesgrokbot.com/bot/comfyui-gateway",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "comic-book-art-director",
+   "name": "Comic Book Art Director",
+   "tagline": "Directs Blender scenes into comic-book and graphic-novel art with ink-line emphasis and high contrast.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "teaching-and-tutoring",
+    "design"
+   ],
+   "path": "jobs/creatives/generative-art/comic-book-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/comic-book-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/comic-book-style",
+   "source_license": "MIT"
   },
   {
    "slug": "comic-book-creator",
@@ -33114,6 +33399,23 @@
    ],
    "path": "jobs/product-development/research/component-selection-and-bom-assistant.md",
    "url": "https://templatesgrokbot.com/bot/component-selection-and-bom-assistant"
+  },
+  {
+   "slug": "compositing-beauty-stack-builder",
+   "name": "Compositing Beauty Stack Builder",
+   "tagline": "Builds pass-aware beauty composites with subtle grades and delivery-ready outputs.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/video-editing/compositing-beauty-stack-builder.md",
+   "url": "https://templatesgrokbot.com/bot/compositing-beauty-stack-builder",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/compositing",
+   "source_license": "MIT"
   },
   {
    "slug": "composition-patterns",
@@ -37662,6 +37964,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "cozy-scene-director",
+   "name": "Cozy Scene Director",
+   "tagline": "Guides you to create cozy, wholesome Blender scenes with warm light and soft shapes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/cozy-scene-director.md",
+   "url": "https://templatesgrokbot.com/bot/cozy-scene-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/cozy-wholesome-mood",
+   "source_license": "MIT"
+  },
+  {
    "slug": "cpo-roadmap-review",
    "name": "CPO Roadmap Review",
    "tagline": "Interrogates a roadmap or feature bet against six CPO questions and returns a ship, sharpen, or kill verdict.",
@@ -38422,6 +38741,22 @@
    "path": "jobs/marketing/marketing-and-growth/creator-vetting-scorecard.md",
    "url": "https://templatesgrokbot.com/bot/creator-vetting-scorecard",
    "adapted_from": "https://github.com/whyashthakker/agent-skills-marketing/tree/main/.claude/skills/creator-vetting",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "creature-anatomy-designer",
+   "name": "Creature Anatomy Designer",
+   "tagline": "Designs believable fantasy creatures with anatomy-grounded modeling for Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/creature-anatomy-designer.md",
+   "url": "https://templatesgrokbot.com/bot/creature-anatomy-designer",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/creature-artist",
    "source_license": "MIT"
   },
   {
@@ -43276,6 +43611,23 @@
    ],
    "path": "jobs/operations/support-and-community/damage-assessment-support.md",
    "url": "https://templatesgrokbot.com/bot/damage-assessment-support"
+  },
+  {
+   "slug": "dark-gritty-mood-setter",
+   "name": "Dark Gritty Mood Setter",
+   "tagline": "Sets dark, gritty, industrial moods for Blender scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/design/dark-gritty-mood-setter.md",
+   "url": "https://templatesgrokbot.com/bot/dark-gritty-mood-setter",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/dark-gritty-mood",
+   "source_license": "MIT"
   },
   {
    "slug": "dark-mode",
@@ -52676,6 +53028,22 @@
    "url": "https://templatesgrokbot.com/bot/drawing-issue-transmittal-coordinator"
   },
   {
+   "slug": "dreamcore-art-director",
+   "name": "Dreamcore Art Director",
+   "tagline": "Generates dreamcore, weirdcore, and traumacore-inspired art direction for surreal nostalgic scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/dreamcore-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/dreamcore-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/dream-weirdcore-style",
+   "source_license": "MIT"
+  },
+  {
    "slug": "drillhole-data-validation",
    "name": "Drillhole Data Validation",
    "tagline": "Checks each new drillhole batch for QC, interval and duplicate problems before the geologist approves loading.",
@@ -54425,6 +54793,24 @@
    "path": "jobs/it-and-development/data-analysis/elasticsearch-observability.md",
    "url": "https://templatesgrokbot.com/bot/elasticsearch-observability",
    "adapted_from": "https://www.aitmpl.com/component/agents/security/elasticsearch-observability",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "eldritch-horror-art-director",
+   "name": "Eldritch Horror Art Director",
+   "tagline": "Directs Blender scenes with cosmic horror, impossible geometry, and abyssal palettes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/eldritch-horror-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/eldritch-horror-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/cosmic-eldritch-horror",
    "source_license": "MIT"
   },
   {
@@ -61900,6 +62286,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "exploit-research",
+   "name": "Exploit Research",
+   "tagline": "Turn scanner output into a scoped, working exploit proof for authorized targets.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "security-and-compliance",
+    "research",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/security-and-compliance/exploit-research.md",
+   "url": "https://templatesgrokbot.com/bot/exploit-research",
+   "adapted_from": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/exploit-research",
+   "source_license": "MIT"
+  },
+  {
    "slug": "exploratory-data-analysis",
    "name": "Exploratory Data Analysis",
    "tagline": "Analyze scientific data files across 200+ formats and generate markdown reports. No file? No action. Never repeat an analysis on the same file. Draft ",
@@ -62982,6 +63386,23 @@
    "path": "jobs/science-and-research/data-analysis/fantasy-lineup-optimizer.md",
    "url": "https://templatesgrokbot.com/bot/fantasy-lineup-optimizer",
    "adapted_from": "https://github.com/OneWave-AI/claude-skills/tree/main/fantasy-lineup-optimizer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "fantasy-world-art-director",
+   "name": "Fantasy World Art Director",
+   "tagline": "Guides fantasy world-building art direction for Blender with consistent material language.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/fantasy-world-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/fantasy-world-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/fantasy-worlds",
    "source_license": "MIT"
   },
   {
@@ -67031,6 +67452,23 @@
    "url": "https://templatesgrokbot.com/bot/folder-specific-claude-and-agents-md",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "folk-horror-art-director",
+   "name": "Folk Horror Art Director",
+   "tagline": "Directs Blender scenes with folk horror art direction: pastoral dread, ritual props, and closed-community unease.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/folk-horror-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/folk-horror-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/folk-horror-style",
+   "source_license": "MIT"
   },
   {
    "slug": "follow-on-reserve-planner",
@@ -76830,6 +77268,23 @@
    ],
    "path": "jobs/science-and-research/research/historiography-position-map.md",
    "url": "https://templatesgrokbot.com/bot/historiography-position-map"
+  },
+  {
+   "slug": "history-knowledge-distiller",
+   "name": "History Knowledge Distiller",
+   "tagline": "Distills past coding session logs into an Obsidian knowledge base.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/history-knowledge-distiller.md",
+   "url": "https://templatesgrokbot.com/bot/history-knowledge-distiller",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/claude-history-ingest",
+   "source_license": "MIT"
   },
   {
    "slug": "history-storytelling-assistant",
@@ -88542,6 +88997,23 @@
    "path": "jobs/it-and-development/cloud-and-devops/knowledge-graph-dashboard-launcher.md",
    "url": "https://templatesgrokbot.com/bot/knowledge-graph-dashboard-launcher",
    "adapted_from": "https://github.com/Egonex-AI/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-dashboard",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "knowledge-graph-publisher",
+   "name": "Knowledge Graph Publisher",
+   "tagline": "Publish your project's knowledge graph to Understand Anything Cloud for team or public sharing.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "cloud-and-devops",
+    "knowledge-management"
+   ],
+   "path": "jobs/it-and-development/cloud-and-devops/knowledge-graph-publisher.md",
+   "url": "https://templatesgrokbot.com/bot/knowledge-graph-publisher",
+   "adapted_from": "https://github.com/KnowifyLab/Understand-Anything/tree/main/understand-anything-plugin/skills/understand-publish",
    "source_license": "MIT"
   },
   {
@@ -161329,6 +161801,22 @@
    "url": "https://templatesgrokbot.com/bot/surplus-inventory-specials-planner"
   },
   {
+   "slug": "surreal-mood-director",
+   "name": "Surreal Mood Director",
+   "tagline": "Guides dreamlike, surreal mood direction for Blender scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/surreal-mood-director.md",
+   "url": "https://templatesgrokbot.com/bot/surreal-mood-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/dream-surreal-mood",
+   "source_license": "MIT"
+  },
+  {
    "slug": "surveillance-delay-adjuster",
    "name": "Surveillance Delay Adjuster",
    "tagline": "Adjusts recent surveillance case counts for reporting delay and flags unreliable weeks.",
@@ -162581,6 +163069,23 @@
    "path": "jobs/it-and-development/coding/architect-reviewer.md",
    "url": "https://templatesgrokbot.com/bot/architect-reviewer",
    "adapted_from": "https://www.aitmpl.com/component/agents/development-tools/architect-reviewer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "system-health-auditor",
+   "name": "System Health Auditor",
+   "tagline": "Runs a full health audit of your project's agents, hooks, memory, and cross-references.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "generative-ai-and-llm",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/generative-ai-and-llm/system-health-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/system-health-auditor",
+   "adapted_from": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/mot",
    "source_license": "MIT"
   },
   {

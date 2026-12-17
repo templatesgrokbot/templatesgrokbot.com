@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 85 Grok Bot templates, 80 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 87 Grok Bot templates, 82 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -23,7 +23,9 @@ Make images, illustrations and artwork. 85 Grok Bot templates, 80 of them filed 
 | [Canvas Art Generator](canvas-design.md) | Generates original visual art and design philosophy as PNG or PDF files. |
 | [Character Sculptor](character-sculptor.md) | Sculpts realistic ZBrush characters and creatures with expert anatomy and detail workflow. |
 | [Comfyui Gateway](../../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
+| [Comic Book Art Director](comic-book-art-director.md) | Directs Blender scenes into comic-book and graphic-novel art with ink-line emphasis and high contrast. |
 | [Comic Book Creator](comic-book-creator.md) | Turns your story or photo into a finished comic, manga, or graphic novel with locked style and cast. |
+| [Creature Anatomy Designer](creature-anatomy-designer.md) | Designs believable fantasy creatures with anatomy-grounded modeling for Blender. |
 | [Daily Gift](daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
 | [Environment Kit Builder](environment-kit-builder.md) | Build game-ready terrain, scatter, and modular kits in Blender. |
 | [Fal Generate](fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |

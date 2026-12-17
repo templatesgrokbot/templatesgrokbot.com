@@ -1,6 +1,6 @@
 # Generative AI and LLM templates for IT and Development
 
-Work with language models, agents and their plumbing. 289 Grok Bot templates, 269 of them filed in this folder; the others live under their main field and are linked from here.
+Work with language models, agents and their plumbing. 290 Grok Bot templates, 270 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -270,6 +270,7 @@ Work with language models, agents and their plumbing. 289 Grok Bot templates, 26
 | [Stable Baselines3](stable-baselines3.md) | Trains RL agents using Stable Baselines3 with custom environments and callbacks. No experimentation without approval. Reports exact metrics. Never sen |
 | [Stage Launch Orchestrator](stage-launch-orchestrator.md) | Launches a validated agent build with your own API key, safely and resumably. |
 | [Superpowers Lab](superpowers-lab.md) | Lab environment for Claude superpowers experiments and guided workflows. |
+| [System Health Auditor](system-health-auditor.md) | Runs a full health audit of your project's agents, hooks, memory, and cross-references. |
 | [System Overview Guide](system-overview-guide.md) | Explains how a continuous memory and coordination system works for coding assistants. |
 | [Team Communication Coordinator](team-communication-coordinator.md) | Coordinates agent team messaging, plan approvals, and graceful shutdowns. |
 | [Template Issue](skill-issue.md) | Grade coding-agent capabilities A–F on activation, simulate prompt matching, and flag collision clusters. |

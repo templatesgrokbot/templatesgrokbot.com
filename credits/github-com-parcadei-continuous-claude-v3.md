@@ -1,6 +1,6 @@
 # Credits: github.com/parcadei/Continuous-Claude-v3
 
-103 TemplatesGrokBot templates are adapted from work published at [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+105 TemplatesGrokBot templates are adapted from work published at [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -22,6 +22,7 @@
 | [Code Quality Checker](../jobs/it-and-development/coding/code-quality-checker.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/qlty-check) | [MIT](../LICENSES/MIT.md) |
 | [Code Question Router](../jobs/it-and-development/coding/code-question-router.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-router) | [MIT](../LICENSES/MIT.md) |
 | [Code Search Router](../jobs/it-and-development/coding/code-search-router.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/archive/search-hierarchy) | [MIT](../LICENSES/MIT.md) |
+| [Codebase Analyzer](../jobs/it-and-development/coding/codebase-analyzer.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-code) | [MIT](../LICENSES/MIT.md) |
 | [Codebase Context Explorer](../jobs/it-and-development/coding/codebase-context-explorer.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/repoprompt) | [MIT](../LICENSES/MIT.md) |
 | [Compactness Solver](../jobs/education/teaching-and-tutoring/compactness-solver.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/compactness) | [MIT](../LICENSES/MIT.md) |
 | [Connectedness Problem Solver](../jobs/science-and-research/teaching-and-tutoring/connectedness-problem-solver.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/connectedness) | [MIT](../LICENSES/MIT.md) |
@@ -100,6 +101,7 @@
 | [Sigma-Algebra Problem Solver](../jobs/science-and-research/teaching-and-tutoring/sigma-algebra-problem-solver.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/sigma-algebras) | [MIT](../LICENSES/MIT.md) |
 | [Source Coding Solver](../jobs/science-and-research/teaching-and-tutoring/source-coding-solver.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/source-coding) | [MIT](../LICENSES/MIT.md) |
 | [Structural Code Search](../jobs/it-and-development/coding/structural-code-search.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/ast-grep-find) | [MIT](../LICENSES/MIT.md) |
+| [System Health Auditor](../jobs/it-and-development/generative-ai-and-llm/system-health-auditor.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/mot) | [MIT](../LICENSES/MIT.md) |
 | [System Overview Guide](../jobs/it-and-development/generative-ai-and-llm/system-overview-guide.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/system_overview) | [MIT](../LICENSES/MIT.md) |
 | [Tech Choice Validator](../jobs/it-and-development/research/tech-choice-validator.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/validate-agent) | [MIT](../LICENSES/MIT.md) |
 | [TLDR Stats Dashboard](../jobs/it-and-development/generative-ai-and-llm/tldr-stats-dashboard.md) | [original](https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-stats) | [MIT](../LICENSES/MIT.md) |

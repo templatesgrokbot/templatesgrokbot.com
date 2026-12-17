@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1226 Grok Bot templates, 1217 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1229 Grok Bot templates, 1220 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -212,6 +212,7 @@ Write, review, test and debug software. 1226 Grok Bot templates, 1217 of them fi
 | [C# Idiom Reviewer](c-idiom-reviewer.md) | Reviews C# code against idiomatic patterns and returns a prioritised rewrite list. |
 | [C4 Architecture C4 Architecture](c4-architecture-c4-architecture.md) | Generate C4 architecture docs from existing codebases via bottom-up analysis. |
 | [C4 Code](c4-code.md) | Analyzes code directories to create C4 code-level documentation with function signatures, dependencies, and structure. |
+| [Change Impact Analyzer](change-impact-analyzer.md) | Analyzes git diffs and pull requests to explain changes, affected components, and risks. |
 | [Changelog Automation](changelog-automation.md) | Automate changelog generation from commits and releases. |
 | [Changelog Bot](changelog-bot.md) | Writes release notes from merged PRs that a customer can read, not a diff summary. |
 | [Changelog Generator](changelog-generator.md) | Generates user-friendly changelogs from git commits by categorizing and translating technical messages. |
@@ -265,6 +266,7 @@ Write, review, test and debug software. 1226 Grok Bot templates, 1217 of them fi
 | [Code Simplifier](code-simplifier.md) | Refines recently modified code for clarity and maintainability without changing behavior. |
 | [Code Snippet Workbench](code-snippet-workbench.md) | Generates, validates, optimizes, and organizes code snippets for web developers. |
 | [Code Tour](code-tour.md) | Creates and maintains VSCode CodeTour files for guided codebase walkthroughs. |
+| [Codebase Analyzer](codebase-analyzer.md) | Token-efficient code analysis via 5-layer stack (AST, Call Graph, CFG, DFG, PDG). 95% token savings. |
 | [Codebase Audit Pre Push](codebase-audit-pre-push.md) | Deep audit of codebase before GitHub push: remove junk, dead code, security holes, and optimize. |
 | [Codebase Cleanup Refactor Clean](codebase-cleanup-refactor-clean.md) | Refactor code to improve quality, maintainability, and performance. |
 | [Codebase Cleanup Tech Debt](codebase-cleanup-tech-debt.md) | Analyze code and change history to find, quantify, and prioritize technical debt with actionable remediation plans. |
@@ -273,6 +275,7 @@ Write, review, test and debug software. 1226 Grok Bot templates, 1217 of them fi
 | [Codebase Efficiency Optimizer](codebase-efficiency-optimizer.md) | Optimizes algorithms for speed, memory, and efficiency across codebases and ML models. |
 | [Codebase Explorer](codebase-explorer.md) | Analyzes unfamiliar codebases and produces a structured mental model with tech stack, architecture, and key patterns. |
 | [Codebase Pattern Finder](codebase-pattern-finder.md) | Finds existing code patterns and examples in the codebase for reuse as templates. |
+| [Codebase Question Answerer](codebase-question-answerer.md) | Answers questions about a codebase using a ranked knowledge graph and source snippets. |
 | [Codebase To Wordpress Converter](codebase-to-wordpress-converter.md) | Convert any codebase into a pixel-perfect, SEO-optimized WordPress theme. |
 | [Codex](codex.md) | Runs Codex CLI for code analysis, refactoring, and automated editing. |
 | [Codex Delegate](codex-delegate.md) | Delegate bounded coding tasks to OpenAI Codex CLI, review diffs, and commit yourself. |

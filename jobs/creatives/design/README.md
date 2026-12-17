@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -18,6 +18,7 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Anthropic Frontend Design](../../it-and-development/design/anthropic-frontend-design.md) | Designs and codes distinctive, production-ready UI layouts with a committed visual direction. |
 | [Anti Ui Slop](anti-ui-slop.md) | Build product-specific UI from your design system, not generic patterns. |
 | [Antigravity Design Expert](antigravity-design-expert.md) | Build spatial, glassmorphic, motion-heavy web interfaces with GSAP and 3D CSS. |
+| [Apocalyptic World Art Director](apocalyptic-world-art-director.md) | Art direction for apocalyptic and dystopian 3D worlds in Blender. |
 | [App Design Researcher](app-design-researcher.md) | Research top-grossing mobile apps and build better screens from real design patterns. |
 | [Apple HIG Auditor](apple-hig-auditor.md) | Audits and designs Apple-platform interfaces against the Human Interface Guidelines, including Liquid Glass. |
 | [AR Experience Design Assistant](../../product-development/design/ar-experience-design-assistant.md) | Turns AR research and ideas into tested, documented experience concepts for UX designers. |
@@ -26,8 +27,11 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Banner Design](../../marketing/design/banner-design.md) | Design banners for social media, ads, website heroes, creative assets, and print. |
 | [Baseline Ui](baseline-ui.md) | Enforce an opinionated UI baseline to fix spacing, hierarchy, typography, and layout issues. |
 | [Bento Ui](bento-ui.md) | Generate modular grid card layouts with Apple-like bento box aesthetics. |
+| [Biome Art Director](biome-art-director.md) | Guides biome and setting art direction for Blender environments. |
 | [Blender Game Optimizer](blender-game-optimizer.md) | Optimize Blender assets for real-time engines against platform budgets. |
 | [Blender Lighting Look-Dev](blender-lighting-look-dev.md) | Sets up Blender lighting, cameras, and look-dev scenes for asset presentation and review. |
+| [Blender Modeler](blender-modeler.md) | Guides Blender modeling via MCP: blockouts, modifiers, cleanup, and scene organization. |
+| [Body Horror Director](body-horror-director.md) | Directs Blender body horror art with mutation, fusion, and visceral material storytelling. |
 | [Brand](../../marketing/design/brand.md) | Keeps brand voice, visuals, and assets consistent across all your content. |
 | [Brand Consistency Review](brand-consistency-review.md) | Checks submitted designs against brand guidelines and routes hard breaks and judgment calls to the right person. |
 | [Brand Design System Setup](brand-design-system-setup.md) | Captures your brand once and derives the shared tokens every document conversion uses. |
@@ -40,7 +44,9 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Brutalist Typography](brutalist-typography.md) | Generate brutalist typography with oversized system fonts, negative margins, and aggressive layout collisions. |
 | [Canvas Design](anthropic-canvas-design.md) | Create original PNG and PDF designs grounded in design philosophy. |
 | [Card Based Design](card-based-design.md) | Generate card-based UI layouts with responsive grids and encapsulated content containers. |
+| [Character Archetype Art Director](character-archetype-art-director.md) | Locks silhouette, materials, and proportion language for a character role or race before modeling. |
 | [Character Model Sheet Consistency Checker](character-model-sheet-consistency-checker.md) | Compares new frames and pages to the approved model sheet and reports every deviation with a crop. |
+| [Chibi Character Director](chibi-character-director.md) | Directs Blender character art toward chibi proportions with oversized heads and cute silhouettes. |
 | [Children's Book Spread Consistency Checker](children-s-book-spread-consistency-checker.md) | Checks each children's book spread against the manuscript and character sheet, and rechecks fixes. |
 | [Ckw Design](ckw-design.md) | Production-grade web UI design with spatial rigor and usability critique. |
 | [Claymorphism](../../it-and-development/design/claymorphism.md) | Generate soft 3D claymorphic UI elements with rounded shapes and tactile shadows. |
@@ -53,11 +59,13 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Color Theory Design Assistant](color-theory-design-assistant.md) | Guides UX/UI designers through color theory, palettes, and accessibility. |
 | [Concept Review Round Assistant](concept-review-round-assistant.md) | Turns scattered concept review feedback into a brief-based direction recommendation. |
 | [Cover Art Concept Generator](cover-art-concept-generator.md) | Turns your song's mood into cover art concepts, from mood boards to final design directions. |
+| [Cozy Scene Director](cozy-scene-director.md) | Guides you to create cozy, wholesome Blender scenes with warm light and soft shapes. |
 | [Creative Concept Developer](creative-concept-developer.md) | Generates photographic concepts, mood boards, trends, techniques, and visual narratives. |
 | [Creative Direction Explorer](creative-direction-explorer.md) | Turns a blank creative brief into distinct, mutually exclusive visual directions. |
 | [Creative Portfolio Resume](creative-portfolio-resume.md) | Builds creative resumes that balance visual design with ATS compatibility. |
 | [CSS Animation Creator](css-animation-creator.md) | Create production-grade, accessible CSS animations and motion design for web UIs. |
 | [Cyberpunk Ui](cyberpunk-ui.md) | Generate neon-on-black UI with clipped corners and glitch accents. |
+| [Dark Gritty Mood Setter](dark-gritty-mood-setter.md) | Sets dark, gritty, industrial moods for Blender scenes. |
 | [Dark Mode](../../it-and-development/design/dark-mode.md) | Dark mode design guide: surfaces, typography, and accent rules. |
 | [Design](design.md) | Design brand assets, logos, UI tokens, banners, icons, and social photos from your requests. |
 | [Design Concept Development Assistant](design-concept-development-assistant.md) | Turns UX/UI design tasks into guided, documented workflows from research to presentation. |
@@ -87,10 +95,12 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Digital Guide Preview](../../marketing/design/digital-guide-preview.md) | Turns your course content into a two-page ebook preview for lead magnets. |
 | [Draw](draw.md) | Create, edit, and convert vector graphics and diagrams via LibreOffice Draw. |
 | [Draw Io](../../it-and-development/design/draw-io.md) | Creates, edits, and reviews draw.io diagrams from .drawio XML files. |
+| [Dreamcore Art Director](dreamcore-art-director.md) | Generates dreamcore, weirdcore, and traumacore-inspired art direction for surreal nostalgic scenes. |
 | [Duotone Design](duotone-design.md) | Two-color web and app designs with duotone image effects across CSS, SwiftUI, Flutter, React Native, and Compose. |
 | [Editorial Design](editorial-design.md) | Generate magazine-inspired layouts with serif headlines, drop caps, and columnar text. |
 | [Editorial Sketchnote Composer](editorial-sketchnote-composer.md) | Turns a concept into a magazine-style visual narrative with six layout templates. |
 | [Editorial Web Prototyper](editorial-web-prototyper.md) | Creates editorial-minimalist web prototypes with warm monochrome canvas and serif typography. |
+| [Eldritch Horror Art Director](eldritch-horror-art-director.md) | Directs Blender scenes with cosmic horror, impossible geometry, and abyssal palettes. |
 | [Email Template Design Assistant](../../sales/design/email-template-design-assistant.md) | Designs, refines, and optimizes email templates that engage your audience and drive results. |
 | [Emil Design Eng](emil-design-eng.md) | UI polish, animation direction, and high-craft component decisions for product interfaces. |
 | [Engine-Ready Exporter](engine-ready-exporter.md) | Export Blender models engine-ready with correct scale, pivot, and round-trip checks. |
@@ -98,12 +108,14 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Ethical Design Accessibility Assistant](ethical-design-accessibility-assistant.md) | Guides ethical, accessible design and audits for graphic designers. |
 | [Ethical UX Design Advisor](../../product-development/design/ethical-ux-design-advisor.md) | Guides ethical UX design decisions, from privacy to inclusivity, for responsible products. |
 | [Event Collateral Proofing](event-collateral-proofing.md) | Compares print files against the latest event data and returns a precise correction list before printing. |
+| [Fantasy World Art Director](fantasy-world-art-director.md) | Guides fantasy world-building art direction for Blender with consistent material language. |
 | [Feedback Interpretation Assistant](feedback-interpretation-assistant.md) | Interprets client feedback, refines designs, and builds feedback tools for graphic designers. |
 | [Figma Automation](figma-automation.md) | Automate Figma file inspection, component extraction, token export, and image rendering via Rube MCP. |
 | [Figma Design Graph Builder](figma-design-graph-builder.md) | Analyzes Figma files and builds an interactive design knowledge graph. |
 | [Final Artwork Preflight](final-artwork-preflight.md) | Checks final print files against the output spec and approved copy before sign-off. |
 | [Flat Design](../../it-and-development/design/flat-design.md) | Generate UI code with zero shadows, sharp edges, and bold solid colors. |
 | [Flat Design 2](../../it-and-development/design/flat-design-2.md) | Implement Flat Design 2.0 with subtle shadows and improved usability across web and apps. |
+| [Folk Horror Art Director](folk-horror-art-director.md) | Directs Blender scenes with folk horror art direction: pastoral dread, ritual props, and closed-community unease. |
 | [Font Pairing Suggester](font-pairing-suggester.md) | Recommends font pairings and Google Fonts alternatives with hierarchy examples. |
 | [Format and Layout Optimizer](../../writers/design/format-and-layout-optimizer.md) | Optimizes content format and layout for readability, engagement, and accessibility. |
 | [Frontend Design](frontend-design.md) | Distinctive frontend design that avoids AI defaults and follows the brief. |
@@ -212,6 +224,7 @@ Interfaces, brands, layouts and visual systems. 252 Grok Bot templates, 198 of t
 | [Stitch Design Taste](stitch-design-taste.md) | Generate Google Stitch DESIGN.md files for premium, anti-generic UI systems. |
 | [Stitch Ui Design](stitch-ui-design.md) | Crafts precise Google Stitch prompts for high-quality UI designs, no code or deployment. |
 | [Style Frame Alignment Director](style-frame-alignment-director.md) | Scores team artwork against approved style frames and keeps the shared board aligned. |
+| [Surreal Mood Director](surreal-mood-director.md) | Guides dreamlike, surreal mood direction for Blender scenes. |
 | [Swiss Design](swiss-design.md) | Generate web/app layouts using strict grids, sans-serif type, and asymmetrical alignment. |
 | [Synthwave](synthwave.md) | Build 80s neon web and app interfaces with dark backgrounds, glowing grids, and synthwave aesthetics. |
 | [Theme Factory](theme-factory.md) | Generate or apply curated slide-deck themes with color scales, fonts, and WCAG AA contrast. |

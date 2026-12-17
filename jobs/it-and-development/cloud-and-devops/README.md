@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 600 Grok Bot templates, 585 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 601 Grok Bot templates, 586 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -356,6 +356,7 @@ Infrastructure, deployments, monitoring and incident response. 600 Grok Bot temp
 | [Jira Workflow Steward](jira-workflow-steward.md) | Turns Jira tickets into traceable branches, commits, and review-ready pull requests. |
 | [K8s Manifest Generator](k8s-manifest-generator.md) | Generate production-ready Kubernetes manifests with best practices. |
 | [Knowledge Graph Dashboard Launcher](knowledge-graph-dashboard-launcher.md) | Launches a web dashboard to visualize your codebase's knowledge graph. |
+| [Knowledge Graph Publisher](knowledge-graph-publisher.md) | Publish your project's knowledge graph to Understand Anything Cloud for team or public sharing. |
 | [Kubernetes Architect](kubernetes-architect.md) | Designs Kubernetes platform architecture and GitOps workflows for production clusters. |
 | [Kubernetes Deployment](kubernetes-deployment.md) | Deploy applications to Kubernetes with Helm, service mesh, and security. |
 | [Kubernetes Model Serving](kubernetes-model-serving.md) | Plans and reviews KServe and Triton model deployments on Kubernetes, with canary rollouts and autoscaling. |

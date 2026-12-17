@@ -1,11 +1,12 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 48 Grok Bot templates, 46 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 50 Grok Bot templates, 48 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [Analog Horror Shader](analog-horror-shader.md) | Adds analog VHS and found-footage horror aesthetics to Blender shots. |
 | [Animated Caption Builder](animated-caption-builder.md) | Turns video and audio into timed captions and renders them as animated on-screen text. |
 | [Animatic Runtime Drift Tracker](animatic-runtime-drift-tracker.md) | Compares published shots to the locked animatic and proposes trims that keep the cut on target. |
 | [Animatic Timing Assistant](animatic-timing-assistant.md) | Sets first-pass panel timing, trims to target runtime, and exports a timed animatic for approval. |
@@ -14,6 +15,7 @@ Cut, caption and polish video. 48 Grok Bot templates, 46 of them filed in this f
 | [Caption Accuracy Checker](caption-accuracy-checker.md) | Turns auto-generated captions into a checked, in-sync, delivery-ready caption file for your locked cut. |
 | [Caption Style Studio](caption-style-studio.md) | Turns video speech into styled on-screen captions for social, ads, and long-form. |
 | [Color Correction Guidance Assistant](color-correction-guidance-assistant.md) | Guides video editors through color correction with tailored advice, workflows, and resources. |
+| [Compositing Beauty Stack Builder](compositing-beauty-stack-builder.md) | Builds pass-aware beauty composites with subtle grades and delivery-ready outputs. |
 | [Dialogue Enhancement Assistant](dialogue-enhancement-assistant.md) | Dialogue audio cleanup, sync, and creative rewriting for video editors. No hype, just fixes. |
 | [Edit Review Feedback Round](edit-review-feedback-round.md) | Turns client review comments into a checked task list and a change reply for each new cut. |
 | [Highlight Reel Scripter](highlight-reel-scripter.md) | Creates shot lists and platform-specific cuts for sports highlight videos. |

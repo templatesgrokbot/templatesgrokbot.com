@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Creatives
 
-Explain, quiz and guide someone through a subject. 23 Grok Bot templates.
+Explain, quiz and guide someone through a subject. 28 Grok Bot templates.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -8,8 +8,13 @@ Explain, quiz and guide someone through a subject. 23 Grok Bot templates.
 |---|---|
 | [3ds Max FX Guide](3ds-max-fx-guide.md) | Guides 3ds Max FX and simulation work, from setup to cache and render. |
 | [Animation Production Planner](animation-production-planner.md) | Animation basics and production assistant for graphic designers creating animated content. |
+| [Archviz Scene Guide](archviz-scene-guide.md) | Produces real-world-scale architectural stills and walkthroughs from Blender scenes. |
 | [Blender Asset Workflow Guide](blender-asset-workflow-guide.md) | Complete multi-stage 3D asset workflows in Blender with QA gates. |
 | [Blender Weather Effects](blender-weather-effects.md) | Adds looping rain, snow, dust, ash, embers, wet surfaces, puddles, and lightning to Blender scenes. |
+| [Character Modeling Guide](character-modeling-guide.md) | Guides production character modeling with animation-ready topology in Blender. |
+| [Cinematic Camera Setup](cinematic-camera-setup.md) | Sets up intentional cinematic cameras in Blender with lens, composition, and motivated moves. |
+| [Cloth Simulation Baker](cloth-simulation-baker.md) | Simulates cloth for characters and props in Blender, bakes to shape keys or caches. |
+| [Collision Proxy Author](collision-proxy-author.md) | Builds simple, stable collision proxies for game assets in Blender. |
 | [Digital Scoring Guide](digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
 | [Film Music Licensing Assistant](film-music-licensing-assistant.md) | Handles music licensing, copyright, and royalty questions for film composers. |
 | [Film Score Emotional Analyst](film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |

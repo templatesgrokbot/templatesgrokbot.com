@@ -1,6 +1,6 @@
 # Data Analysis templates for Creatives
 
-Clean, query, chart and explain data. 20 Grok Bot templates, 11 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 21 Grok Bot templates, 12 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -8,6 +8,7 @@ Clean, query, chart and explain data. 20 Grok Bot templates, 11 of them filed in
 |---|---|
 | [Apify Trend Analysis](../../marketing/data-analysis/apify-trend-analysis.md) | Track emerging trends across social media and Google Trends to inform content strategy. |
 | [Artwork Pricing Consistency](artwork-pricing-consistency.md) | Keeps every sales channel showing the price you intend for each work, commissions included. |
+| [Asset Optimization Validator](asset-optimization-validator.md) | Validates and optimizes Blender assets for game-ready performance before export. |
 | [Client Room Measurement Follow-Up](../../real-estate-and-construction/data-analysis/client-room-measurement-follow-up.md) | Turns post-visit notes and photos into a complete, plausible, approved room measurement set. |
 | [Dashboard Design](../../it-and-development/data-analysis/dashboard-design.md) | Build scannable analytics dashboards with modular cards, KPI hierarchy, and muted backgrounds. |
 | [Feedback Compilation Assistant](feedback-compilation-assistant.md) | Turns scattered feedback into organized, actionable reports and highlight videos. |

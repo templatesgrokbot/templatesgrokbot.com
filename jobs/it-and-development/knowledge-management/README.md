@@ -1,6 +1,6 @@
 # Knowledge Management templates for IT and Development
 
-Notes, documents, PDFs and knowledge bases kept in order. 85 Grok Bot templates, 67 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 86 Grok Bot templates, 68 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -49,6 +49,7 @@ Notes, documents, PDFs and knowledge bases kept in order. 85 Grok Bot templates,
 | [Grounded Vault Keeper](grounded-vault-keeper.md) | Maintain a Markdown knowledge store where every claim traces to an immutable source and pages get cheap staleness checks. |
 | [Handoff](handoff.md) | Compacts a conversation into a handoff document for another agent. |
 | [Hig Project Context](../../creatives/knowledge-management/hig-project-context.md) | Create or update a shared Apple design context document for HIG capabilities. |
+| [History Knowledge Distiller](history-knowledge-distiller.md) | Distills past coding session logs into an Obsidian knowledge base. |
 | [Immediate Artifact Indexer](immediate-artifact-indexer.md) | Indexes your artifacts the moment they're created so downstream tools always see them. |
 | [Ingest Youtube](../../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
 | [Knowledge Base Article Assistant](knowledge-base-article-assistant.md) | Turns help desk know-how into clear, accurate knowledge base articles. |

@@ -1,6 +1,6 @@
 # Grok Bot templates for Real Estate and Construction
 
-Property, building and site work. **398 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Property, building and site work. **399 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -25,6 +25,7 @@ Property, building and site work. **398 ready-made Grok Bot templates** for this
 | [Prompt Engineering](prompt-engineering/README.md) | 2 |
 | [Coding](coding/README.md) | 1 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 1 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 1 |
 
 ## Productivity
 
@@ -493,5 +494,11 @@ Property, building and site work. **398 ready-made Grok Bot templates** for this
 | Template | What it does |
 |---|---|
 | [Airbnb Listing Detail Fetcher](generative-ai-and-llm/airbnb-listing-detail-fetcher.md) | Fetches complete Airbnb listing details from a listing ID. |
+
+## Teaching & Tutoring
+
+| Template | What it does |
+|---|---|
+| [Archviz Scene Guide](../creatives/teaching-and-tutoring/archviz-scene-guide.md) | Produces real-world-scale architectural stills and walkthroughs from Blender scenes. |
 
 [← All job fields](../../README.md#browse-by-job) · [Real Estate and Construction on the website](https://templatesgrokbot.com/jobs/real-estate-and-construction)

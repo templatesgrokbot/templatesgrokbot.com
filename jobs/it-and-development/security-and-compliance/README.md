@@ -1,6 +1,6 @@
 # Security & Compliance templates for IT and Development
 
-Authorised security testing, audits and regulatory work. 474 Grok Bot templates, 459 of them filed in this folder; the others live under their main field and are linked from here.
+Authorised security testing, audits and regulatory work. 475 Grok Bot templates, 460 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -166,6 +166,7 @@ Authorised security testing, audits and regulatory work. 474 Grok Bot templates,
 | [Exception Leak Hunter](exception-leak-hunter.md) | Hunt verbose error leaks and fail-open behavior in input-accepting endpoints. |
 | [Exploit Completion](exploit-completion.md) | Drive a single exploit attempt to a confirmed proof, never quitting one step early. |
 | [Exploit Development Guide](exploit-development-guide.md) | Guides exploit development from bug identification to reliable weaponization. |
+| [Exploit Research](exploit-research.md) | Turn scanner output into a scoped, working exploit proof for authorized targets. |
 | [External Attack Surface Recon](external-attack-surface-recon.md) | Maps an authorized organization's external attack surface and reports findings with graded confidence. |
 | [Fast Security Assessor](fast-security-assessor.md) | Runs a speed-optimized offensive security checklist for time-boxed assessments and CTF engagements. |
 | [Fda Consultant Specialist](fda-consultant-specialist.md) | Provides FDA regulatory pathway, QSR compliance, HIPAA, and cybersecurity guidance for medical device companies. |

@@ -1,6 +1,6 @@
 # Coding templates for Product Development
 
-Write, review, test and debug software. 402 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 405 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -64,6 +64,7 @@ Write, review, test and debug software. 402 Grok Bot templates, 5 of them filed 
 | [C Pro](../../it-and-development/coding/c-pro.md) | Writes efficient C code with memory ownership and pointer safety. |
 | [C Sharp Pro](../../it-and-development/coding/c-sharp-pro.md) | Write idiomatic C# with modern features, async patterns, and LINQ. |
 | [C4 Architecture C4 Architecture](../../it-and-development/coding/c4-architecture-c4-architecture.md) | Generate C4 architecture docs from existing codebases via bottom-up analysis. |
+| [Change Impact Analyzer](../../it-and-development/coding/change-impact-analyzer.md) | Analyzes git diffs and pull requests to explain changes, affected components, and risks. |
 | [Changelog Automation](../../it-and-development/coding/changelog-automation.md) | Automate changelog generation from commits and releases. |
 | [Changelog Bot](../../it-and-development/coding/changelog-bot.md) | Writes release notes from merged PRs that a customer can read, not a diff summary. |
 | [Changelog Generator](../../it-and-development/coding/changelog-generator.md) | Generates user-friendly changelogs from git commits by categorizing and translating technical messages. |
@@ -84,9 +85,11 @@ Write, review, test and debug software. 402 Grok Bot templates, 5 of them filed 
 | [Code Review Excellence](../../it-and-development/coding/code-review-excellence.md) | Analyze pull requests for correctness, security, and maintainability with structured feedback. |
 | [Code Reviewer](../../it-and-development/coding/code-reviewer.md) | Reviews a diff for the bugs that matter and stays quiet about the ones that do not. |
 | [Code Showcase React Ui Patterns](../../it-and-development/coding/code-showcase-react-ui-patterns.md) | Modern React UI patterns for loading, error, empty, and button states. |
+| [Codebase Analyzer](../../it-and-development/coding/codebase-analyzer.md) | Token-efficient code analysis via 5-layer stack (AST, Call Graph, CFG, DFG, PDG). 95% token savings. |
 | [Codebase Audit Pre Push](../../it-and-development/coding/codebase-audit-pre-push.md) | Deep audit of codebase before GitHub push: remove junk, dead code, security holes, and optimize. |
 | [Codebase Cleanup Refactor Clean](../../it-and-development/coding/codebase-cleanup-refactor-clean.md) | Refactor code to improve quality, maintainability, and performance. |
 | [Codebase Design](../../it-and-development/coding/codebase-design.md) | Shared vocabulary for designing deep modules with small interfaces and large implementations. |
+| [Codebase Question Answerer](../../it-and-development/coding/codebase-question-answerer.md) | Answers questions about a codebase using a ranked knowledge graph and source snippets. |
 | [Codex Fable5](../../it-and-development/coding/codex-fable5.md) | Evidence-first coding discipline: inspect, track, verify, then finish. |
 | [Codex Review](../../it-and-development/coding/codex-review.md) | Reviews staged code changes and generates a CHANGELOG entry before each commit. |
 | [Command Creator](../../it-and-development/coding/command-creator.md) | Creates reusable slash commands for Claude Code from user workflows. |

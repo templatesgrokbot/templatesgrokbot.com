@@ -1,6 +1,6 @@
 # Credits: github.com/elementalsouls/Claude-BugHunter
 
-67 TemplatesGrokBot templates are adapted from work published at [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+68 TemplatesGrokBot templates are adapted from work published at [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -24,6 +24,7 @@
 | [DOM Vulnerability Hunter](../jobs/it-and-development/security-and-compliance/dom-vulnerability-hunter.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-dom) | [MIT](../LICENSES/MIT.md) |
 | [Exception Leak Hunter](../jobs/it-and-development/security-and-compliance/exception-leak-hunter.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-exceptional-conditions) | [MIT](../LICENSES/MIT.md) |
 | [Exploit Completion](../jobs/it-and-development/security-and-compliance/exploit-completion.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/exploit-completion) | [MIT](../LICENSES/MIT.md) |
+| [Exploit Research](../jobs/it-and-development/security-and-compliance/exploit-research.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/exploit-research) | [MIT](../LICENSES/MIT.md) |
 | [Fintech GraphQL Auditor](../jobs/it-and-development/security-and-compliance/fintech-graphql-auditor.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-fintech-graphql) | [MIT](../LICENSES/MIT.md) |
 | [gRPC Security Auditor](../jobs/it-and-development/security-and-compliance/grpc-security-auditor.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-grpc) | [MIT](../LICENSES/MIT.md) |
 | [Host Header Injection Hunter](../jobs/it-and-development/security-and-compliance/host-header-injection-hunter.md) | [original](https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-host-header) | [MIT](../LICENSES/MIT.md) |
