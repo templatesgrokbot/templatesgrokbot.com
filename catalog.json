@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11064,
+ "count": 11094,
  "templates": [
   {
    "slug": "007",
@@ -30562,6 +30562,23 @@
    ],
    "path": "jobs/creatives/design/color-theory-design-assistant.md",
    "url": "https://templatesgrokbot.com/bot/color-theory-design-assistant"
+  },
+  {
+   "slug": "combat-readability-art-director",
+   "name": "Combat Readability Art Director",
+   "tagline": "Guides art direction for readable action-combat game spaces in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/combat-readability-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/combat-readability-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-action-combat",
+   "source_license": "MIT"
   },
   {
    "slug": "comeback-repair-investigator",
@@ -70209,6 +70226,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "game-scene-art-director",
+   "name": "Game Scene Art Director",
+   "tagline": "Art direction for card, party, idle, rhythm, and educational game presentational spaces in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/game-scene-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/game-scene-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-card-party-idle",
+   "source_license": "MIT"
+  },
+  {
    "slug": "game-story-development-assistant",
    "name": "Game Story Development Assistant",
    "tagline": "Develops game stories, characters, and worlds with AI assistance.",
@@ -72983,6 +73016,22 @@
    "path": "jobs/creatives/coding/godot-animation-setup.md",
    "url": "https://templatesgrokbot.com/bot/godot-animation-setup",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/godot/scenario-godot-animation",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "godot-export-guide",
+   "name": "Godot Export Guide",
+   "tagline": "Exports Blender assets to Godot-ready GLB/GLTF with correct scale, materials, and animations.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/godot-export-guide.md",
+   "url": "https://templatesgrokbot.com/bot/godot-export-guide",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/godot-export",
    "source_license": "MIT"
   },
   {
@@ -75967,6 +76016,22 @@
    "url": "https://templatesgrokbot.com/bot/hcc-recapture-assistant"
   },
   {
+   "slug": "hd-2d-art-director",
+   "name": "HD-2D Art Director",
+   "tagline": "Creates HD-2D art direction for games and scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/hd-2d-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/hd-2d-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/hd-2d-style",
+   "source_license": "MIT"
+  },
+  {
    "slug": "headcount-plan-vs-actual-reconciler",
    "name": "Headcount Plan vs Actual Reconciler",
    "tagline": "Reconciles approved headcount, open roles and payroll each month, explains every difference and forecasts spend.",
@@ -77255,6 +77320,24 @@
    "url": "https://templatesgrokbot.com/bot/historical-name-disambiguator"
   },
   {
+   "slug": "historical-world-art-director",
+   "name": "Historical World Art Director",
+   "tagline": "Guides period-accurate art direction for Blender scenes across historical eras.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "research"
+   ],
+   "path": "jobs/creatives/design/historical-world-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/historical-world-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/historical-worlds",
+   "source_license": "MIT"
+  },
+  {
    "slug": "historiography-position-map",
    "name": "Historiography Position Map",
    "tagline": "Maps a scholarly debate into positions and ties every claim in your review to a source.",
@@ -77584,6 +77667,22 @@
    "path": "jobs/it-and-development/coding/hook-development.md",
    "url": "https://templatesgrokbot.com/bot/hook-development",
    "adapted_from": "https://www.aitmpl.com/component/skills/development/hook-development",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "horror-art-director",
+   "name": "Horror Art Director",
+   "tagline": "Designs sparse, tension-driven horror environments and props for 3D scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/horror-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/horror-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/horror-style",
    "source_license": "MIT"
   },
   {
@@ -80481,6 +80580,23 @@
    "url": "https://templatesgrokbot.com/bot/implementation-plan-dependency-planner"
   },
   {
+   "slug": "implementation-validator",
+   "name": "Implementation Validator",
+   "tagline": "Validates whether an implementation matches its stated goal and returns PASS/WARN/FAIL with actionable issues.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/implementation-validator.md",
+   "url": "https://templatesgrokbot.com/bot/implementation-validator",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/impl-validator",
+   "source_license": "MIT"
+  },
+  {
    "slug": "impress",
    "name": "Impress",
    "tagline": "Create, edit, and convert presentations using LibreOffice Impress.",
@@ -81131,6 +81247,23 @@
    "url": "https://templatesgrokbot.com/bot/indexing-issue-auditor",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "indie-horror-scene-builder",
+   "name": "Indie Horror Scene Builder",
+   "tagline": "Create indie horror 3D scenes in Blender from reference-driven aesthetic packs.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/generative-art/indie-horror-scene-builder.md",
+   "url": "https://templatesgrokbot.com/bot/indie-horror-scene-builder",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/indie-horror-aesthetics",
+   "source_license": "MIT"
   },
   {
    "slug": "indirect-tax-filing-preparer",
@@ -86125,6 +86258,23 @@
    ],
    "path": "jobs/it-and-development/security-and-compliance/iso-27001-audit-readiness.md",
    "url": "https://templatesgrokbot.com/bot/iso-27001-audit-readiness"
+  },
+  {
+   "slug": "isometric-art-director",
+   "name": "Isometric Art Director",
+   "tagline": "Directs isometric and strategy-game art in Blender with locked cameras, readable silhouettes, and tile-aware assets.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/isometric-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/isometric-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/isometric-style",
+   "source_license": "MIT"
   },
   {
    "slug": "isometric-design",
@@ -93168,6 +93318,24 @@
    "url": "https://templatesgrokbot.com/bot/lifecycle-email-strategist"
   },
   {
+   "slug": "lighting-artist",
+   "name": "Lighting Artist",
+   "tagline": "Designs cinematic and game lighting in Blender for mood and atmosphere.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/lighting-artist.md",
+   "url": "https://templatesgrokbot.com/bot/lighting-artist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/lighting",
+   "source_license": "MIT"
+  },
+  {
    "slug": "lighting-retrofit-proposal-builder",
    "name": "Lighting Retrofit Proposal Builder",
    "tagline": "Builds lighting retrofit proposals with real-usage savings and payback that meets the customer's target.",
@@ -93239,6 +93407,23 @@
    "url": "https://templatesgrokbot.com/bot/lightning-factory-explainer",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "liminal-space-art-director",
+   "name": "Liminal Space Art Director",
+   "tagline": "Guides you through creating liminal space and Backrooms art direction for Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/liminal-space-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/liminal-space-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/liminal-space-style",
+   "source_license": "MIT"
   },
   {
    "slug": "limits-colimits-solver",
@@ -95183,6 +95368,22 @@
    "url": "https://templatesgrokbot.com/bot/lockout-tagout-inspection-tracker"
   },
   {
+   "slug": "lod-pipeline-validator",
+   "name": "LOD Pipeline Validator",
+   "tagline": "Generates and validates LOD chains for game meshes, preserving silhouette and naming.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "productivity"
+   ],
+   "path": "jobs/creatives/productivity/lod-pipeline-validator.md",
+   "url": "https://templatesgrokbot.com/bot/lod-pipeline-validator",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/lod-pipeline",
+   "source_license": "MIT"
+  },
+  {
    "slug": "log-anomaly-investigation-assistant",
    "name": "Log Anomaly Investigation Assistant",
    "tagline": "Turns unexplained log anomalies into evidence-backed draft incidents and closes the explained ones.",
@@ -96429,6 +96630,23 @@
    "url": "https://templatesgrokbot.com/bot/lovable-cleanup",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "low-poly-style-specialist",
+   "name": "Low-Poly Style Specialist",
+   "tagline": "Creates low-poly 3D assets and scenes with PS1/PS2-style aesthetics for games.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/low-poly-style-specialist.md",
+   "url": "https://templatesgrokbot.com/bot/low-poly-style-specialist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/lowpoly-style",
+   "source_license": "MIT"
   },
   {
    "slug": "loyalty-points-booking-optimizer",
@@ -97895,6 +98113,24 @@
    ],
    "path": "jobs/human-resources/productivity/manager-reinforcement-nudge.md",
    "url": "https://templatesgrokbot.com/bot/manager-reinforcement-nudge"
+  },
+  {
+   "slug": "manga-art-director",
+   "name": "Manga Art Director",
+   "tagline": "Guides Blender artists to create manga-inspired art with grayscale values, screentones, and panel staging.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/manga-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/manga-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/manga-style",
+   "source_license": "MIT"
   },
   {
    "slug": "manifest",
@@ -103070,6 +103306,22 @@
    "path": "jobs/it-and-development/cloud-and-devops/metrics.md",
    "url": "https://templatesgrokbot.com/bot/metrics",
    "adapted_from": "https://www.aitmpl.com/component/skills/railway/metrics",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "metroidvania-art-director",
+   "name": "Metroidvania Art Director",
+   "tagline": "Art direction for metroidvania and roguelike games with modular rooms and readable props.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/metroidvania-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/metroidvania-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-metroidvania-roguelike",
    "source_license": "MIT"
   },
   {
@@ -110528,6 +110780,24 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "obsidian-dashboard-builder",
+   "name": "Obsidian Dashboard Builder",
+   "tagline": "Creates live, queryable Obsidian dashboard views from your vault content.",
+   "category": "engineering",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "knowledge-management",
+    "coding",
+    "data-analysis"
+   ],
+   "path": "jobs/writers/knowledge-management/obsidian-dashboard-builder.md",
+   "url": "https://templatesgrokbot.com/bot/obsidian-dashboard-builder",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-dashboard",
+   "source_license": "MIT"
+  },
+  {
    "slug": "obsidian-headless-publisher",
    "name": "Obsidian Headless Publisher",
    "tagline": "Sync and publish Obsidian vaults from the command line, without the desktop app.",
@@ -110541,6 +110811,23 @@
    "path": "jobs/it-and-development/knowledge-management/obsidian-headless-publisher.md",
    "url": "https://templatesgrokbot.com/bot/obsidian-headless-publisher",
    "adapted_from": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-headless",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "obsidian-layout-adjuster",
+   "name": "Obsidian Layout Adjuster",
+   "tagline": "Adjusts Obsidian's visual layout via CSS snippets with safe checkpoints and screenshots.",
+   "category": "engineering",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "design",
+    "coding"
+   ],
+   "path": "jobs/writers/design/obsidian-layout-adjuster.md",
+   "url": "https://templatesgrokbot.com/bot/obsidian-layout-adjuster",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/obsidian-layout-adjustment",
    "source_license": "MIT"
   },
   {
@@ -112365,6 +112652,24 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "open-world-art-director",
+   "name": "Open World Art Director",
+   "tagline": "Guides art direction for open-world sandbox games in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "writing-and-content",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/open-world-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/open-world-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-open-world-sandbox",
+   "source_license": "MIT"
+  },
+  {
    "slug": "open-ended-response-coder",
    "name": "Open-Ended Response Coder",
    "tagline": "Turns open-ended survey answers into an approved code frame, coded data and theme counts.",
@@ -112520,6 +112825,23 @@
    "url": "https://templatesgrokbot.com/bot/openclaw-github-repo-commander",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "openclaw-history-ingest",
+   "name": "OpenClaw History Ingest",
+   "tagline": "Ingest OpenClaw session and memory data into an Obsidian wiki as distilled knowledge.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/openclaw-history-ingest.md",
+   "url": "https://templatesgrokbot.com/bot/openclaw-history-ingest",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/openclaw-history-ingest",
+   "source_license": "MIT"
   },
   {
    "slug": "openclaw-migration-guide",
@@ -131095,6 +131417,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "puzzle-platformer-art-director",
+   "name": "Puzzle Platformer Art Director",
+   "tagline": "Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/puzzle-platformer-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/puzzle-platformer-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-puzzle-platformer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "pwn-chain",
    "name": "Pwn Chain",
    "tagline": "Turn a known binary vulnerability into a working exploit for CTF or authorized targets.",
@@ -133004,6 +133343,23 @@
    "path": "jobs/it-and-development/security-and-compliance/race-condition-hunter.md",
    "url": "https://templatesgrokbot.com/bot/race-condition-hunter",
    "adapted_from": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-race-condition",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "racing-sports-art-director",
+   "name": "Racing Sports Art Director",
+   "tagline": "Art direction for racing and sports games in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/racing-sports-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/racing-sports-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-racing-sports",
    "source_license": "MIT"
   },
   {
@@ -141723,6 +142079,23 @@
    ],
    "path": "jobs/creatives/video-editing/royalty-free-resource-finder.md",
    "url": "https://templatesgrokbot.com/bot/royalty-free-resource-finder"
+  },
+  {
+   "slug": "rpg-world-art-director",
+   "name": "RPG World Art Director",
+   "tagline": "Art direction for RPG worlds: region identity, loot rarity, and class-readable gear in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/design/rpg-world-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/rpg-world-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-rpg",
+   "source_license": "MIT"
   },
   {
    "slug": "rsvp-reconciliation-assistant",
@@ -150697,6 +151070,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "session-topic-mapper",
+   "name": "Session Topic Mapper",
+   "tagline": "Builds a searchable topic graph over your session history.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "knowledge-management",
+    "data-analysis"
+   ],
+   "path": "jobs/science-and-research/knowledge-management/session-topic-mapper.md",
+   "url": "https://templatesgrokbot.com/bot/session-topic-mapper",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/session-brain",
+   "source_license": "MIT"
+  },
+  {
    "slug": "backlink-kampagne",
    "name": "Set Up a Backlink Campaign",
    "tagline": "Plans a clean link campaign across five prospect categories and ships outreach mails with it.",
@@ -151409,6 +151799,22 @@
    ],
    "path": "jobs/creatives/productivity/shoot-readiness-coordinator.md",
    "url": "https://templatesgrokbot.com/bot/shoot-readiness-coordinator"
+  },
+  {
+   "slug": "shooter-map-art-director",
+   "name": "Shooter Map Art Director",
+   "tagline": "Art direction for shooter maps and props with sightline, cover, and loot readability.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/shooter-map-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/shooter-map-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-shooter",
+   "source_license": "MIT"
   },
   {
    "slug": "shop-bay-scheduling-assistant",
@@ -154863,6 +155269,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "soulslike-art-director",
+   "name": "Soulslike Art Director",
+   "tagline": "Directs Blender art for soulslike games: monumental ruins, fog gates, and lethal-clear enemy silhouettes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/soulslike-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/soulslike-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-soulslike",
+   "source_license": "MIT"
+  },
+  {
    "slug": "sound-design-collaboration-advisor",
    "name": "Sound Design Collaboration Advisor",
    "tagline": "Helps film composers plan, create, and refine sound design across media projects.",
@@ -157650,6 +158072,22 @@
    "url": "https://templatesgrokbot.com/bot/statute-amendment-history-tracer"
   },
   {
+   "slug": "stealth-space-art-director",
+   "name": "Stealth Space Art Director",
+   "tagline": "Art-directs stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/stealth-space-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/stealth-space-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-stealth",
+   "source_license": "MIT"
+  },
+  {
    "slug": "steno-dictionary-conflict-resolver",
    "name": "Steno Dictionary Conflict Resolver",
    "tagline": "Finds conflicting steno briefs, tests fixes against your transcripts, and prepares an approved dictionary update.",
@@ -158511,6 +158949,23 @@
    ],
    "path": "jobs/executives-and-strategy/data-analysis/strategic-swot-analyst.md",
    "url": "https://templatesgrokbot.com/bot/strategic-swot-analyst"
+  },
+  {
+   "slug": "strategy-art-director",
+   "name": "Strategy Art Director",
+   "tagline": "Art direction for strategy and simulation games in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/strategy-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/strategy-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-strategy-sim",
+   "source_license": "MIT"
   },
   {
    "slug": "strategy-brief-writer",
@@ -162080,6 +162535,23 @@
    ],
    "path": "jobs/science-and-research/data-analysis/survey-weighting-assistant.md",
    "url": "https://templatesgrokbot.com/bot/survey-weighting-assistant"
+  },
+  {
+   "slug": "survival-art-director",
+   "name": "Survival Art Director",
+   "tagline": "Art direction for survival and survival-horror spaces in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/survival-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/survival-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/genre-survival",
+   "source_license": "MIT"
   },
   {
    "slug": "suspicious-job-posting-checker",
@@ -178973,6 +179445,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "wan30-video-creator",
+   "name": "Wan30 Video Creator",
+   "tagline": "Estimate, create, poll, and download Wan30 videos with your own account and explicit approval.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "marketing"
+   ],
+   "topics": [
+    "generative-video",
+    "text-to-video"
+   ],
+   "path": "jobs/creatives/generative-video/wan30-video-creator.md",
+   "url": "https://templatesgrokbot.com/bot/wan30-video-creator",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/wan30-media",
+   "source_license": "MIT"
+  },
+  {
    "slug": "warehouse",
    "name": "Warehouse",
    "tagline": "Plan and review read-only warehouse analysis with explicit scope and validation checks. No schema guessing or write operations. Hand off admin, pipeli",
@@ -181235,6 +181725,22 @@
    "url": "https://templatesgrokbot.com/bot/wiki-changelog",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "wiki-context-packer",
+   "name": "Wiki Context Packer",
+   "tagline": "Creates a token-bounded, citation-ready context slice from your Obsidian vault for a downstream task.",
+   "category": "research",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "knowledge-management"
+   ],
+   "path": "jobs/science-and-research/knowledge-management/wiki-context-packer.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-context-packer",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-context-pack",
+   "source_license": "MIT"
   },
   {
    "slug": "wiki-cross-linker",

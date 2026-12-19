@@ -52,8 +52,8 @@ Public services, policy and compliance. **778 ready-made Grok Bot templates** fo
 | [Senior Data Scientist](../science-and-research/data-analysis/senior-data-scientist.md) | Design experiments, build predictive models, and perform causal analysis from your data. |
 | [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [Vendor Performance Analyst](../legal/data-analysis/vendor-performance-analyst.md) | Analyzes vendor performance, drafts reports, and prepares reviews for contract administrators. |
-| [Data Insights Strategist](../executives-and-strategy/data-analysis/data-insights-strategist.md) | Turns raw data into forecasts, segments, and stories for executive decisions. |
 | [Continuous Improvement Analyst](../operations/data-analysis/continuous-improvement-analyst.md) | Turns operational data and feedback into improvement actions and tracks their impact. |
+| [Data Insights Strategist](../executives-and-strategy/data-analysis/data-insights-strategist.md) | Turns raw data into forecasts, segments, and stories for executive decisions. |
 | [Vendor Proposal Comparator](../operations/data-analysis/vendor-proposal-comparator.md) | Turns vendor quotes and SOWs into a normalized comparison matrix with TCO and negotiation prep. |
 | [Transportation Risk Manager](data-analysis/transportation-risk-manager.md) | Identifies, mitigates, and monitors transportation risks with data-driven insights and plans. |
 
@@ -95,8 +95,8 @@ Public services, policy and compliance. **778 ready-made Grok Bot templates** fo
 |---|---|
 | [Employment Contract Templates](../human-resources/writing-and-content/employment-contract-templates.md) | Generate employment contract templates with compliance checks. |
 | [Technical Manual Writing Assistant](../writers/writing-and-content/technical-manual-writing-assistant.md) | Draft, structure, and refine technical manuals from research to final review. |
-| [Executive Decision Memo](../executives-and-strategy/writing-and-content/executive-decision-memo.md) | Turns scattered material into a one-page decision memo for a 3-minute executive decision. |
 | [Stakeholder Communication Coordinator](../operations/writing-and-content/stakeholder-communication-coordinator.md) | Coordinates stakeholder communication for operations managers: updates, meetings, feedback, and engagement plans. |
+| [Executive Decision Memo](../executives-and-strategy/writing-and-content/executive-decision-memo.md) | Turns scattered material into a one-page decision memo for a 3-minute executive decision. |
 | [Technical Proposal Assistant](../writers/writing-and-content/technical-proposal-assistant.md) | Drafts, refines, and manages technical proposals from research to archive. |
 | [Process Documentation Assistant](../operations/writing-and-content/process-documentation-assistant.md) | Turns your processes into clear manuals, maps, and training materials. |
 | [Legislative Drafting Assistant](writing-and-content/legislative-drafting-assistant.md) | Drafts, reviews, and analyzes legislation for policy makers. |
@@ -110,8 +110,8 @@ Public services, policy and compliance. **778 ready-made Grok Bot templates** fo
 |---|---|
 | [Document Digitization Assistant](../operations/knowledge-management/document-digitization-assistant.md) | Digitizes, extracts, organizes, and validates documents for accurate digital archives. |
 | [Network Documentation and Mapping Assistant](../it-and-development/knowledge-management/network-documentation-and-mapping-assistant.md) | Builds and maintains complete network documentation and diagrams from your data. |
-| [Mitigation Commitments Register](knowledge-management/mitigation-commitments-register.md) | Turns approval commitments into a tracked register with owners, evidence and approved closures. |
 | [Council Agenda Evidence Checker](knowledge-management/council-agenda-evidence-checker.md) | Checks every council agenda item has its required, current, authorised documents before publication. |
+| [Mitigation Commitments Register](knowledge-management/mitigation-commitments-register.md) | Turns approval commitments into a tracked register with owners, evidence and approved closures. |
 | [RFP Answer Evidence Assistant](../sales/knowledge-management/rfp-answer-evidence-assistant.md) | Maps RFP questions to current approved answers with valid evidence and drafts a sourced response. |
 | [Document Organization Assistant](../customer-support/knowledge-management/document-organization-assistant.md) | Organizes, secures, and retrieves office documents for receptionists. |
 | [Case File Organization Assistant](knowledge-management/case-file-organization-assistant.md) | Builds a complete, consistent case file for the prosecutor and routes missing items to the right officer. |

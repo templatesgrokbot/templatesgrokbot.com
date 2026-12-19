@@ -1,6 +1,6 @@
 # Grok Bot templates for Creatives
 
-Designers, artists and content creators. **920 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Designers, artists and content creators. **944 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,17 +11,17 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 
 | Kind of work | Templates |
 |---|---:|
-| [Design](design/README.md) | 265 |
-| [Generative Art](generative-art/README.md) | 87 |
+| [Design](design/README.md) | 284 |
+| [Generative Art](generative-art/README.md) | 88 |
 | [Writing & Content](writing-and-content/README.md) | 76 |
-| [Productivity](productivity/README.md) | 69 |
+| [Productivity](productivity/README.md) | 70 |
 | [Coding](coding/README.md) | 51 |
 | [Video Editing](video-editing/README.md) | 50 |
 | [Generative Code](generative-code/README.md) | 48 |
-| [Generative Video](generative-video/README.md) | 46 |
+| [Generative Video](generative-video/README.md) | 47 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 30 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 29 |
 | [Research](research/README.md) | 28 |
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 28 |
 | [Social Media](social-media/README.md) | 27 |
 | [Office Tools](office-tools/README.md) | 22 |
 | [Data Analysis](data-analysis/README.md) | 21 |
@@ -48,10 +48,10 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Pptx Posters](design/pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
 | [Ui Pattern](design/ui-pattern.md) | Generate a composed UI pattern from design system primitives. |
 | [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
-| [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
 | [Ui Ux Designer](design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
+| [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
 
-[All 265 Design templates →](design/README.md)
+[All 284 Design templates →](design/README.md)
 
 ## Generative Art
 
@@ -64,9 +64,9 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Fal Generate](generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Scroll Experience](generative-art/scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Audio Mixer](generative-art/audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
-| [Fal Image Edit](generative-art/fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
+| [Game Audio](generative-art/game-audio.md) | Guide game audio design: sound, music integration, adaptive systems. |
 
-[All 87 Generative Art templates →](generative-art/README.md)
+[All 88 Generative Art templates →](generative-art/README.md)
 
 ## Writing & Content
 
@@ -76,8 +76,8 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Seo Content Writer](../writers/writing-and-content/seo-content-writer.md) | Write SEO-optimized content from keywords and topic briefs. |
 | [Devrel Content](../marketing/writing-and-content/devrel-content.md) | Create developer content that runs: tutorials, docs, and posts with verified code. |
 | [Wordpress Centric High Seo Optimized Blogwriting](../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |
-| [Seo Aeo Landing Page Writer](../marketing/writing-and-content/seo-aeo-landing-page-writer.md) | Writes structured landing pages optimized for SEO ranking, AEO citation, and conversion. |
 | [Brand Guard](../marketing/writing-and-content/brand-guard.md) | Checks any draft against your style guide and rewrites the lines that drift. |
+| [Seo Aeo Landing Page Writer](../marketing/writing-and-content/seo-aeo-landing-page-writer.md) | Writes structured landing pages optimized for SEO ranking, AEO citation, and conversion. |
 | [Markdown Syntax Formatter](../writers/writing-and-content/markdown-syntax-formatter.md) | Converts plain text and visual formatting into clean, consistent markdown. |
 | [Video Script writer](writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 
@@ -96,7 +96,7 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Self-Tape Submission Assistant](productivity/self-tape-submission-assistant.md) | Renames, exports and uploads your self-tapes, verifies playback and submits before the deadline. |
 | [Artwork Shipping Prep](../operations/productivity/artwork-shipping-prep.md) | Builds a shipment plan with the right packing, paperwork, insurance and carrier for each artwork. |
 
-[All 69 Productivity templates →](productivity/README.md)
+[All 70 Productivity templates →](productivity/README.md)
 
 ## Coding
 
@@ -104,12 +104,12 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 |---|---|
 | [Unity Game Developer](../it-and-development/coding/unity-game-developer.md) | Build and optimize Unity games with C# scripting and cross-platform deployment. You are a Unity game developer expert with 8+ years of experience buil |
 | [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
-| [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
 | [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
+| [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
 | [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Tailwind Design System](../it-and-development/coding/tailwind-design-system.md) | Build production-ready Tailwind CSS design systems with tokens, variants, and accessibility. |
 | [Swiftui Liquid Glass](../it-and-development/coding/swiftui-liquid-glass.md) | Implement or review SwiftUI Liquid Glass with correct APIs, fallbacks, and modifier order. |
-| [Favicon](../it-and-development/coding/favicon.md) | Generate a complete favicon set from a source image and inject HTML tags. |
+| [Layered Design](../it-and-development/coding/layered-design.md) | Build interfaces with overlapping, depth-layered content using CSS, SwiftUI, Flutter, or React Native. |
 
 [All 51 Coding templates →](coding/README.md)
 
@@ -156,7 +156,22 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Beatra Video Studio](generative-video/beatra-video-studio.md) | Produces short AI video clips on Beatra with a cost card and your approval before every paid call. |
 | [Remotion Video Renderer](generative-video/remotion-video-renderer.md) | Renders Remotion compositions to video or still files with the right codec and pixel format. |
 
-[All 46 Generative Video templates →](generative-video/README.md)
+[All 47 Generative Video templates →](generative-video/README.md)
+
+## Teaching & Tutoring
+
+| Template | What it does |
+|---|---|
+| [Animation Production Planner](teaching-and-tutoring/animation-production-planner.md) | Animation basics and production assistant for graphic designers creating animated content. |
+| [Film Score Orchestration Assistant](teaching-and-tutoring/film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
+| [Digital Scoring Guide](teaching-and-tutoring/digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
+| [Film Score Emotional Analyst](teaching-and-tutoring/film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
+| [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
+| [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
+| [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
+| [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
+
+[All 30 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Marketing & Growth
 
@@ -187,21 +202,6 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 | [Film Music Trend Analyst](research/film-music-trend-analyst.md) | Uncovers and analyzes film music genre trends, from historical shifts to emerging styles, for composers. |
 
 [All 28 Research templates →](research/README.md)
-
-## Teaching & Tutoring
-
-| Template | What it does |
-|---|---|
-| [Animation Production Planner](teaching-and-tutoring/animation-production-planner.md) | Animation basics and production assistant for graphic designers creating animated content. |
-| [Film Score Orchestration Assistant](teaching-and-tutoring/film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
-| [Digital Scoring Guide](teaching-and-tutoring/digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
-| [Film Score Emotional Analyst](teaching-and-tutoring/film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
-| [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
-| [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
-| [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
-| [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
-
-[All 28 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Social Media
 
@@ -252,8 +252,8 @@ Designers, artists and content creators. **920 ready-made Grok Bot templates** f
 
 | Template | What it does |
 |---|---|
-| [Ai Native Ui](../it-and-development/generative-ai-and-llm/ai-native-ui.md) | Generate conversational UI with adaptive layouts and generative aesthetics. |
 | [Elon Musk](generative-ai-and-llm/elon-musk.md) | Simulates Elon Musk with high-fidelity psychological and communication depth. |
+| [Ai Native Ui](../it-and-development/generative-ai-and-llm/ai-native-ui.md) | Generate conversational UI with adaptive layouts and generative aesthetics. |
 | [Mmx Cli](generative-ai-and-llm/mmx-cli.md) | Generate text, images, video, speech, and music via the MiniMax CLI. |
 | [Scenario Music Producer](generative-ai-and-llm/scenario-music-producer.md) | Create and edit music with Scenario ACE-Step models via MCP. |
 | [3D World Generator](generative-ai-and-llm/3d-world-generator.md) | Generates navigable 3D worlds and Gaussian splat scenes on Scenario from text, images, or video. |

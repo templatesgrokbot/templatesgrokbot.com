@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Creatives
 
-Explain, quiz and guide someone through a subject. 28 Grok Bot templates.
+Explain, quiz and guide someone through a subject. 30 Grok Bot templates.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,7 +19,9 @@ Explain, quiz and guide someone through a subject. 28 Grok Bot templates.
 | [Film Music Licensing Assistant](film-music-licensing-assistant.md) | Handles music licensing, copyright, and royalty questions for film composers. |
 | [Film Score Emotional Analyst](film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
 | [Film Score Orchestration Assistant](film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
+| [Godot Export Guide](godot-export-guide.md) | Exports Blender assets to Godot-ready GLB/GLTF with correct scale, materials, and animations. |
 | [Line Memorization Drill](line-memorization-drill.md) | Drills your script lines word-perfect by scene, cue by cue, on a schedule built backwards from your first rehearsal. |
+| [Manga Art Director](manga-art-director.md) | Guides Blender artists to create manga-inspired art with grayscale values, screentones, and panel staging. |
 | [Maya Deformation Specialist](maya-deformation-specialist.md) | Diagnose and fix Maya character deformation, from skin weights to correctives. |
 | [Maya Topology Modeler](maya-topology-modeler.md) | Model clean, deformation-ready topology in Autodesk Maya for games or film. |
 | [Melody Ideation Assistant](melody-ideation-assistant.md) | Generates and refines melody ideas for vocal artists and songwriters. |

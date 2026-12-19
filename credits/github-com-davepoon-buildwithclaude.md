@@ -1,6 +1,6 @@
 # Credits: github.com/davepoon/buildwithclaude
 
-14 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+15 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -17,6 +17,7 @@
 | [Review Findings Fixer](../jobs/it-and-development/coding/review-findings-fixer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/review-findings) | [MIT](../LICENSES/MIT.md) |
 | [Session Memory Committer](../jobs/it-and-development/knowledge-management/session-memory-committer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/aigent-os/skills/close) | [MIT](../LICENSES/MIT.md) |
 | [Veida Image Generator](../jobs/creatives/generative-art/veida-image-generator.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/veida-ai-image-generator) | [MIT](../LICENSES/MIT.md) |
+| [Wan30 Video Creator](../jobs/creatives/generative-video/wan30-video-creator.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/wan30-media) | [MIT](../LICENSES/MIT.md) |
 | [Work Pipeline Trigger](../jobs/it-and-development/generative-ai-and-llm/work-pipeline-trigger.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agents-uc-taskmanager/skills/work-pipeline) | [MIT](../LICENSES/MIT.md) |
 
 [← All credits](../CREDITS.md)

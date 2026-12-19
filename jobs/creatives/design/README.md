@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -57,6 +57,7 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Color Palette Extractor](color-palette-extractor.md) | Extracts color palettes from images or sites and exports them in multiple formats. |
 | [Color Psychology Brand Palette Guide](color-psychology-brand-palette-guide.md) | Color theory guidance for graphic designers, from psychology to application. |
 | [Color Theory Design Assistant](color-theory-design-assistant.md) | Guides UX/UI designers through color theory, palettes, and accessibility. |
+| [Combat Readability Art Director](combat-readability-art-director.md) | Guides art direction for readable action-combat game spaces in Blender. |
 | [Concept Review Round Assistant](concept-review-round-assistant.md) | Turns scattered concept review feedback into a brief-based direction recommendation. |
 | [Cover Art Concept Generator](cover-art-concept-generator.md) | Turns your song's mood into cover art concepts, from mood boards to final design directions. |
 | [Cozy Scene Director](cozy-scene-director.md) | Guides you to create cozy, wholesome Blender scenes with warm light and soft shapes. |
@@ -122,6 +123,7 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Game Art](game-art.md) | Guide game art style, asset pipeline, and animation workflow decisions. |
 | [Game Asset Preparer](game-asset-preparer.md) | Prepares 3ds Max models for game engines: correct scale, pivots, normals, LODs, collision, and export. |
 | [Game Designer](game-designer.md) | Designs game mechanics, balancing, and player progression systems. |
+| [Game Scene Art Director](game-scene-art-director.md) | Art direction for card, party, idle, rhythm, and educational game presentational spaces in Blender. |
 | [Game UI Design Assistant](../../it-and-development/design/game-ui-design-assistant.md) | Game UI design partner: research, wireframe, prototype, test, and refine interfaces from concept to implementation. |
 | [Gamified Learning Designer](../../education/design/gamified-learning-designer.md) | Turns eLearning content into engaging, gamified experiences with complete game design support. |
 | [Glassmorphism](../../it-and-development/design/glassmorphism.md) | Generate frosted glass UI with backdrop blur, transparency, and light borders. |
@@ -130,6 +132,7 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Gradient Design](gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
 | [Gridfinity Tray Planner](gridfinity-tray-planner.md) | Plans Gridfinity bins and cutout trays from tool dimensions, checks printer fit, and guides STL/3MF exports. |
 | [Hard Surface Modeler](hard-surface-modeler.md) | Builds clean, game-ready hard-surface models in Blender with booleans, bevels, and shading checks. |
+| [HD-2D Art Director](hd-2d-art-director.md) | Creates HD-2D art direction for games and scenes. |
 | [Hig Components Content](hig-components-content.md) | Recommend Apple HIG content components with configuration and accessibility guidance. |
 | [Hig Components Controls](hig-components-controls.md) | Advise on Apple HIG selection and input controls for app design. |
 | [Hig Components Dialogs](../../product-development/design/hig-components-dialogs.md) | Recommend Apple HIG presentation components for alerts, sheets, popovers, action sheets, and digit entry. |
@@ -145,7 +148,9 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Hig Technologies](hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
 | [High Contrast](../../it-and-development/design/high-contrast.md) | Generate high-contrast UI code for maximum legibility and accessibility. |
 | [High End Visual Design](high-end-visual-design.md) | Awwwards-tier UI architecture and motion design for premium, agency-grade interfaces. |
+| [Historical World Art Director](historical-world-art-director.md) | Guides period-accurate art direction for Blender scenes across historical eras. |
 | [Holographic Ui](../../it-and-development/design/holographic-ui.md) | Generate CSS, SwiftUI, or Flutter code for translucent, light-based holographic interfaces. |
+| [Horror Art Director](horror-art-director.md) | Designs sparse, tension-driven horror environments and props for 3D scenes. |
 | [Iconsax Library](iconsax-library.md) | Iconsax provides premium icons and AI generation for cohesive, modern UI/UX design. |
 | [Ideation Session Facilitator](../../product-development/design/ideation-session-facilitator.md) | Runs your UX ideation and brainstorming sessions from agenda to follow-up. |
 | [Illustration Reference Coverage](illustration-reference-coverage.md) | Turns an illustration brief into a checklist and checks every draft against it. |
@@ -161,13 +166,17 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Interface Design Refiner](interface-design-refiner.md) | Design, refine, and review frontend interfaces with visual direction and real-browser screenshots. |
 | [Interface Design Reviewer](interface-design-reviewer.md) | Reviews an interface against opinionated UI constraints and returns an implementation-ready improvement plan. |
 | [Interior Design Brief Intake](interior-design-brief-intake.md) | Turns discovery call notes, questionnaires and photos into a complete, realistic brief by room. |
+| [Isometric Art Director](isometric-art-director.md) | Directs isometric and strategy-game art in Blender with locked cameras, readable silhouettes, and tile-aware assets. |
 | [Isometric Design](isometric-design.md) | Guides implementing isometric 3D views without vanishing points for web and apps. |
 | [Kinetic Type Readability Check](kinetic-type-readability-check.md) | Checks draft renders for text readability and reports failures with timecodes and fixes. |
 | [Landing Page Designer](landing-page-designer.md) | Turns brand answers into a deployable landing page, refined in chat. |
 | [Layout Composition Coach](layout-composition-coach.md) | Guides you through layout and composition techniques for stronger graphic design work. |
 | [Level Design Guidance Assistant](../../it-and-development/design/level-design-guidance-assistant.md) | Guides game level design from concept to polish, covering storytelling, pacing, puzzles, and player feedback. |
 | [Level Layout Playability Review](level-layout-playability-review.md) | Checks a level's layout for unreachable areas, gated items and difficulty spikes before playtest. |
+| [Lighting Artist](lighting-artist.md) | Designs cinematic and game lighting in Blender for mood and atmosphere. |
+| [Liminal Space Art Director](liminal-space-art-director.md) | Guides you through creating liminal space and Backrooms art direction for Blender. |
 | [Lookdev](lookdev.md) | Build interactive studios for tuning, editing, and annotating creative work by eye. |
+| [Low-Poly Style Specialist](low-poly-style-specialist.md) | Creates low-poly 3D assets and scenes with PS1/PS2-style aesthetics for games. |
 | [Magazine Poster Designer](magazine-poster-designer.md) | Turns your content into a Sunday-paper style magazine poster. |
 | [Material and Process Selection Assistant](../../product-development/design/material-and-process-selection-assistant.md) | Shortlists material and process pairs, checks design rules, and drafts a costed comparison for your decision. |
 | [Material Design](../../it-and-development/design/material-design.md) | Implement Google's Material Design aesthetic for web and app interfaces. |
@@ -176,6 +185,7 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Maximalism](../../it-and-development/design/maximalism.md) | Implement dense, ornate, grid-based maximalist UI for web and mobile. |
 | [Maya Lookdev Shader Builder](maya-lookdev-shader-builder.md) | Builds physically correct Arnold shaders in Maya from texture sets and references. |
 | [Maya Retopology and UV](maya-retopology-and-uv.md) | Retopologize and UV-unwrap Maya meshes for animation or games, deformation-tested and bake-ready. |
+| [Metroidvania Art Director](metroidvania-art-director.md) | Art direction for metroidvania and roguelike games with modular rooms and readable props. |
 | [Minimalism](minimalism.md) | Generate minimal layouts with extreme whitespace, strict typography, and no decoration. |
 | [Minimalist Ui](minimalist-ui.md) | Build warm monochrome editorial UIs with crisp borders and restrained motion. |
 | [Mobile Design](../../product-development/design/mobile-design.md) | Guide mobile-first design decisions for iOS and Android with platform conventions and touch psychology. |
@@ -187,6 +197,7 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Neo Brutalism](neo-brutalism.md) | Implement neo-brutalist UI with thick borders, hard shadows, and bright colors. |
 | [Neumorphism](neumorphism.md) | Generate Neumorphism UI code with dual shadows and extruded appearance. |
 | [Opal or Obsidian UI Builder](opal-or-obsidian-ui-builder.md) | Builds parameterized opal or obsidian UI with OKLCH, WebGL/CSS fallback, and measured color reports. |
+| [Open World Art Director](open-world-art-director.md) | Guides art direction for open-world sandbox games in Blender. |
 | [Portfolio Development Assistant](portfolio-development-assistant.md) | Builds and refines a graphic design portfolio with AI-assisted research, content, and strategy. |
 | [Portfolio Review Assistant](portfolio-review-assistant.md) | Portfolio review assistant for photographers: selects, refines, organizes, and promotes work through feedback-driven improvements. |
 | [Pptx Posters](pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
@@ -198,6 +209,8 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Product Inventor](product-inventor.md) | Invent digital products by combining design thinking, systems, and psychology. |
 | [Production Sample Review Assistant](../../product-development/design/production-sample-review-assistant.md) | Reviews production samples against the approved design and drafts supplier feedback for your approval. |
 | [Prototype State Coverage Reviewer](prototype-state-coverage-reviewer.md) | Finds missing error, timeout and empty states in a prototype and drafts recoverable versions for your review. |
+| [Puzzle Platformer Art Director](puzzle-platformer-art-director.md) | Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language. |
+| [Racing Sports Art Director](racing-sports-art-director.md) | Art direction for racing and sports games in Blender. |
 | [Radix Ui Design System](radix-ui-design-system.md) | Build accessible, unstyled React component libraries with Radix UI primitives. |
 | [Redesign Existing Projects](../../it-and-development/design/redesign-existing-projects.md) | Audit and upgrade existing UI with premium design fixes, no rewrites. |
 | [Responsive Web Design Assistant](responsive-web-design-assistant.md) | Guides UX/UI designers through every stage of responsive web design, from setup to maintenance. |
@@ -208,23 +221,29 @@ Interfaces, brands, layouts and visual systems. 265 Grok Bot templates, 211 of t
 | [Roblox Environment Builder](roblox-environment-builder.md) | Builds and lights Roblox maps from graybox to final mood. |
 | [Roblox VFX Audio Builder](roblox-vfx-audio-builder.md) | Builds and fixes Roblox visual effects and audio, verified and ready for play. |
 | [Room Fit Check Assistant](room-fit-check-assistant.md) | Checks whether chosen furniture clears the delivery route and fits the room, and finds alternatives when it does not. |
+| [RPG World Art Director](rpg-world-art-director.md) | Art direction for RPG worlds: region identity, loot rarity, and class-readable gear in Blender. |
 | [Scenario Thumbnail Designer](scenario-thumbnail-designer.md) | Creates finished video thumbnails with exact copy and consistent characters. |
 | [Sci Fi Interface](sci-fi-interface.md) | Generate sci-fi HUD interfaces with wireframes, circular radars, and monochrome palettes. |
 | [Screenshot Ui Analyzer](screenshot-ui-analyzer.md) | Extracts all visible UI components, layout, and design patterns from screenshots. |
 | [Se Ux Ui Designer](se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |
+| [Shooter Map Art Director](shooter-map-art-director.md) | Art direction for shooter maps and props with sightline, cover, and loot readability. |
 | [Short Drama Storyboarder](short-drama-storyboarder.md) | Turns short-drama scripts into shot-by-shot storyboards with first/last frame prompts. |
 | [Short Drama Visual Continuity Setter](short-drama-visual-continuity-setter.md) | Turns short-drama scripts into visual continuity specs for characters, sets, and props. |
 | [Social Carousel Designer](social-carousel-designer.md) | Turns a headline into a three-card social carousel with brand mark and numbering. |
 | [Social Graphic Resize Checker](social-graphic-resize-checker.md) | Resizes master artwork into platform sizes and verifies text, logos and file weight before delivery. |
 | [Social Media Graphics Designer](social-media-graphics-designer.md) | Designs complete social media graphics from templates to animations for graphic designers. |
 | [Soft Pastel](soft-pastel.md) | Implement soft pastel UI with desaturated colors, rounded edges, and airy spacing. |
+| [Soulslike Art Director](soulslike-art-director.md) | Directs Blender art for soulslike games: monumental ruins, fog gates, and lethal-clear enemy silhouettes. |
 | [Sound Design Collaboration Advisor](sound-design-collaboration-advisor.md) | Helps film composers plan, create, and refine sound design across media projects. |
 | [Space Plan Clearance Check](space-plan-clearance-check.md) | Checks a drafted layout for real-world clearances and flags every failure with required and actual distances. |
+| [Stealth Space Art Director](stealth-space-art-director.md) | Art-directs stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials. |
 | [Steve Jobs Advisor](steve-jobs.md) | Simulates Steve Jobs for product, design, and presentation advice. |
 | [Stitch Design Taste](stitch-design-taste.md) | Generate Google Stitch DESIGN.md files for premium, anti-generic UI systems. |
 | [Stitch Ui Design](stitch-ui-design.md) | Crafts precise Google Stitch prompts for high-quality UI designs, no code or deployment. |
+| [Strategy Art Director](strategy-art-director.md) | Art direction for strategy and simulation games in Blender. |
 | [Style Frame Alignment Director](style-frame-alignment-director.md) | Scores team artwork against approved style frames and keeps the shared board aligned. |
 | [Surreal Mood Director](surreal-mood-director.md) | Guides dreamlike, surreal mood direction for Blender scenes. |
+| [Survival Art Director](survival-art-director.md) | Art direction for survival and survival-horror spaces in Blender. |
 | [Swiss Design](swiss-design.md) | Generate web/app layouts using strict grids, sans-serif type, and asymmetrical alignment. |
 | [Synthwave](synthwave.md) | Build 80s neon web and app interfaces with dark backgrounds, glowing grids, and synthwave aesthetics. |
 | [Theme Factory](theme-factory.md) | Generate or apply curated slide-deck themes with color scales, fonts, and WCAG AA contrast. |

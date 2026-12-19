@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1229 Grok Bot templates, 1220 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1230 Grok Bot templates, 1221 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -602,6 +602,7 @@ Write, review, test and debug software. 1229 Grok Bot templates, 1220 of them fi
 | [Idiomatic Scala Reviewer](idiomatic-scala-reviewer.md) | Reviews Scala code and rewrites it into idiomatic, functional style with a clear explanation of each change. |
 | [Implement](implement.md) | Implement code and commit based on a PRD or issues. |
 | [Implementation Plan](implementation-plan.md) | Generate structured, AI-executable implementation plans for features or refactoring. |
+| [Implementation Validator](implementation-validator.md) | Validates whether an implementation matches its stated goal and returns PASS/WARN/FAIL with actionable issues. |
 | [Improve Codebase Architecture](improve-codebase-architecture.md) | Scan a codebase for architectural friction, present visual HTML report, then grill through chosen refactor. |
 | [Incremental Implementation](incremental-implementation.md) | Build features in thin, testable slices — one piece at a time. |
 | [Index Strategy Advisor](index-strategy-advisor.md) | Indexing strategy advisor for database administrators to design, tune, and maintain indexes for query performance. |

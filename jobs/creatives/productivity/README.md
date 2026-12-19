@@ -1,6 +1,6 @@
 # Productivity templates for Creatives
 
-Plan, prioritise and clear the recurring admin. 69 Grok Bot templates, 58 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, prioritise and clear the recurring admin. 70 Grok Bot templates, 59 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -43,6 +43,7 @@ Plan, prioritise and clear the recurring admin. 69 Grok Bot templates, 58 of the
 | [Illustration Deadline Stage Reporter](illustration-deadline-stage-reporter.md) | Projects realistic finish dates for every commission and flags clashes early. |
 | [Instrument And Gear Maintenance](instrument-and-gear-maintenance.md) | Keeps your gear serviced on time so nothing fails on stage. |
 | [Live Recording Supervisor](live-recording-supervisor.md) | Supervises live recording sessions for film scores, from setup to post-production. |
+| [LOD Pipeline Validator](lod-pipeline-validator.md) | Generates and validates LOD chains for game meshes, preserving silhouette and naming. |
 | [Master Delivery Spec Check](master-delivery-spec-check.md) | Checks every delivery file against the receiver's spec and drafts the delivery note for your approval. |
 | [Mix Revision Tracker](mix-revision-tracker.md) | Logs each mix version, tracks every note to done, and checks the right file before you send it. |
 | [Music Collaboration Coordinator](music-collaboration-coordinator.md) | Finds collaborators, plans projects, and prepares releases for vocal artists and songwriters. |

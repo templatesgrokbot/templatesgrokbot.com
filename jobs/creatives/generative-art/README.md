@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 87 Grok Bot templates, 82 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 88 Grok Bot templates, 83 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -42,6 +42,7 @@ Make images, illustrations and artwork. 87 Grok Bot templates, 82 of them filed 
 | [Image Studio](image-studio.md) | Automatically routes between realistic photo AI and art/editing. |
 | [Imagegen](imagegen.md) | Generates or edits images via the OpenAI Image API for project assets. |
 | [Imagen](imagen.md) | Generate images from text prompts using Google Gemini. |
+| [Indie Horror Scene Builder](indie-horror-scene-builder.md) | Create indie horror 3D scenes in Blender from reference-driven aesthetic packs. |
 | [Knowledge Comic Creator](knowledge-comic-creator.md) | Turns source material into original educational comics with panel layouts and generated images. |
 | [Lookdev Auto](lookdev-auto.md) | Automated visual tuning loop using a vision model as rater for subjective quality. |
 | [Luma Imagegen](luma-imagegen.md) | Generates images from text descriptions using Luma AI's Photon model. |

@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **388 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **390 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,11 +15,11 @@ Authors, copywriters, editors and journalists. **388 ready-made Grok Bot templat
 | [Research](research/README.md) | 54 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
 | [Data Analysis](data-analysis/README.md) | 13 |
-| [Knowledge Management](knowledge-management/README.md) | 12 |
+| [Knowledge Management](knowledge-management/README.md) | 13 |
 | [Productivity](productivity/README.md) | 12 |
 | [Social Media](social-media/README.md) | 10 |
 | [Translation](translation/README.md) | 10 |
-| [Design](design/README.md) | 8 |
+| [Design](design/README.md) | 9 |
 | [Office Tools](office-tools/README.md) | 8 |
 | [Coding](coding/README.md) | 5 |
 | [Security & Compliance](security-and-compliance/README.md) | 5 |
@@ -364,6 +364,7 @@ Authors, copywriters, editors and journalists. **388 ready-made Grok Bot templat
 | [Image Rights Register](knowledge-management/image-rights-register.md) | Keeps a documented, licensed image register for your book so layout never stalls on rights. |
 | [Ingest Youtube](../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
 | [Moc Agent](../operations/knowledge-management/moc-agent.md) | Creates and maintains Obsidian Maps of Content to keep your vault navigable. |
+| [Obsidian Dashboard Builder](knowledge-management/obsidian-dashboard-builder.md) | Creates live, queryable Obsidian dashboard views from your vault content. |
 | [Obsidian Markdown](../education/knowledge-management/obsidian-markdown.md) | Create and edit Obsidian Flavored Markdown with wikilinks, callouts, and properties |
 | [Obsidian Vault Assistant](knowledge-management/obsidian-vault-assistant.md) | Builds and maintains your Obsidian vault: daily notes, meeting notes, links, and vault health checks. |
 | [Script Notes Consolidation](knowledge-management/script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
@@ -428,6 +429,7 @@ Authors, copywriters, editors and journalists. **388 ready-made Grok Bot templat
 | [Editorial Layout Design Assistant](../pr-and-communications/design/editorial-layout-design-assistant.md) | Design layout and typography suggestions for editors, from fonts to responsive grids. |
 | [Format and Layout Optimizer](design/format-and-layout-optimizer.md) | Optimizes content format and layout for readability, engagement, and accessibility. |
 | [Kami Parchment Document Designer](design/kami-parchment-document-designer.md) | Turns notes and data into composed, print-ready editorial documents. |
+| [Obsidian Layout Adjuster](design/obsidian-layout-adjuster.md) | Adjusts Obsidian's visual layout via CSS snippets with safe checkpoints and screenshots. |
 | [Photo Selection and Curation Assistant](../pr-and-communications/design/photo-selection-and-curation-assistant.md) | Helps editors select, organize, and enhance photos while ensuring rights compliance. |
 | [Technical Visual Aids Planner](design/technical-visual-aids-planner.md) | Turns technical documentation into clear visual aids, from flowcharts to VR simulations. |
 

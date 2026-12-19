@@ -1,6 +1,6 @@
 # Knowledge Management templates for IT and Development
 
-Notes, documents, PDFs and knowledge bases kept in order. 86 Grok Bot templates, 68 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 87 Grok Bot templates, 69 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -70,6 +70,7 @@ Notes, documents, PDFs and knowledge bases kept in order. 86 Grok Bot templates,
 | [Network Documentation and Mapping Assistant](network-documentation-and-mapping-assistant.md) | Builds and maintains complete network documentation and diagrams from your data. |
 | [Obsidian Bases](../../operations/knowledge-management/obsidian-bases.md) | Create and edit Obsidian .base files with views, filters, formulas, and summaries. |
 | [Obsidian Headless Publisher](obsidian-headless-publisher.md) | Sync and publish Obsidian vaults from the command line, without the desktop app. |
+| [OpenClaw History Ingest](openclaw-history-ingest.md) | Ingest OpenClaw session and memory data into an Obsidian wiki as distilled knowledge. |
 | [Project Memory Keeper](project-memory-keeper.md) | Saves hard-won project knowledge to a persistent memory file so it is available at the start of every session. |
 | [Project Memory Keeper](project-memory-keeper-2.md) | Saves hard-won project facts to persistent memory so they survive every future session. |
 | [Project State Governor](../../management/knowledge-management/project-state-governor.md) | Govern evidence-backed canonical project state across sessions without inventing intent. |

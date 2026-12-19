@@ -1,6 +1,6 @@
 # Coding templates for Product Development
 
-Write, review, test and debug software. 405 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 406 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -203,6 +203,7 @@ Write, review, test and debug software. 405 Grok Bot templates, 5 of them filed 
 | [I18N Localization](../../it-and-development/coding/i18n-localization.md) | Audits codebases for hardcoded strings and missing translations, manages locale files. |
 | [Implement](../../it-and-development/coding/implement.md) | Implement code and commit based on a PRD or issues. |
 | [Implementation Plan](../../it-and-development/coding/implementation-plan.md) | Generate structured, AI-executable implementation plans for features or refactoring. |
+| [Implementation Validator](../../it-and-development/coding/implementation-validator.md) | Validates whether an implementation matches its stated goal and returns PASS/WARN/FAIL with actionable issues. |
 | [Improve Codebase Architecture](../../it-and-development/coding/improve-codebase-architecture.md) | Scan a codebase for architectural friction, present visual HTML report, then grill through chosen refactor. |
 | [Inngest](../../it-and-development/coding/inngest.md) | Builds serverless background jobs and event-driven workflows with Inngest, without managing queues or workers. |
 | [Java Pro](../../it-and-development/coding/java-pro.md) | Expert guidance on Java 21+ idioms, Spring Boot 3, and production JVM patterns. |

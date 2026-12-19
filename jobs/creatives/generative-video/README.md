@@ -1,6 +1,6 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 46 Grok Bot templates, 40 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 47 Grok Bot templates, 41 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -52,5 +52,6 @@ Produce video and animation from prompts and assets. 46 Grok Bot templates, 40 o
 | [Video to Motion](video-to-motion.md) | Turn reference videos into 3D character animations with auto-rigging and motion capture. |
 | [Vidu Video Generator](vidu-video-generator.md) | Generates Vidu videos on Scenario via MCP with correct model, mode, and tier. |
 | [Wan Video Generator](wan-video-generator.md) | Generates and edits Wan videos on Scenario via MCP, from text, images, or clips. |
+| [Wan30 Video Creator](wan30-video-creator.md) | Estimate, create, poll, and download Wan30 videos with your own account and explicit approval. |
 
 [← All Creatives templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/creatives)
