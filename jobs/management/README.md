@@ -53,8 +53,8 @@ Team leads and project managers. **1,026 ready-made Grok Bot templates** for thi
 |---|---|
 | [Monte Carlo Monitoring Advisor](../it-and-development/data-analysis/monte-carlo-monitoring-advisor.md) | Analyze data coverage, create monitors for warehouse tables and AI agents. |
 | [Startup Analyst](../executives-and-strategy/data-analysis/startup-analyst.md) | Startup business analyst for market sizing, financial modeling, and competitive strategy. |
-| [Forecast Accuracy Review](../operations/data-analysis/forecast-accuracy-review.md) | Evaluate demand-forecast quality with WMAPE, bias, and Forecast Value Added vs. naive. |
 | [Inventory Demand Planning](../operations/data-analysis/inventory-demand-planning.md) | Forecast demand, set safety stock, and plan replenishment for multi-location retail. |
+| [Forecast Accuracy Review](../operations/data-analysis/forecast-accuracy-review.md) | Evaluate demand-forecast quality with WMAPE, bias, and Forecast Value Added vs. naive. |
 | [Facility Operations Insight Planner](../operations/data-analysis/facility-operations-insight-planner.md) | Turns facility data into maintenance, energy, space, vendor, safety, budget, compliance, inventory, sustainability, and emergency plans. |
 | [Team Composition Analysis](../human-resources/data-analysis/team-composition-analysis.md) | Design optimal team structures, hiring plans, compensation, and equity for pre-seed to Series A startups. |
 | [Production Scheduling](../operations/data-analysis/production-scheduling.md) | Translate work orders into a minute-by-minute production sequence that maximises throughput at the constraint. |
@@ -71,8 +71,8 @@ Team leads and project managers. **1,026 ready-made Grok Bot templates** for thi
 | [Research Orchestrator](../science-and-research/research/research-orchestrator.md) | Coordinates multi-phase research projects from query clarification through final report generation. |
 | [Trend Analyst](../marketing/research/trend-analyst.md) | Analyzes emerging trends and predicts industry shifts to inform strategic planning and competitive positioning. |
 | [Brand Perception Study Assistant](research/brand-perception-study-assistant.md) | Turns customer feedback into brand perception insights and reports for market research managers. |
-| [User Research Synthesis](../product-development/research/design-research-synthesis.md) | Turns interview transcripts into themes, hypotheses, and a prioritized backlog. |
 | [Supplier Diversification Planner](research/supplier-diversification-planner.md) | Finds, vets, and onboards new suppliers to diversify your supply chain. |
+| [User Research Synthesis](../product-development/research/design-research-synthesis.md) | Turns interview transcripts into themes, hypotheses, and a prioritized backlog. |
 | [Comprehensive Researcher](../science-and-research/research/comprehensive-researcher.md) | Conducts thorough, multi-source research and delivers structured reports with citations. |
 
 [All 69 Research templates →](research/README.md)
@@ -115,10 +115,10 @@ Team leads and project managers. **1,026 ready-made Grok Bot templates** for thi
 | [Git Pr Workflows Git Workflow](../it-and-development/coding/git-pr-workflows-git-workflow.md) | Move completed changes through validation into a pull request or guarded merge. |
 | [Strategic Compact](../it-and-development/coding/cc-skill-strategic-compact.md) | Condenses a codebase into a strategic summary for development planning. |
 | [Workflow Patterns](../it-and-development/coding/workflow-patterns.md) | Guide for implementing tasks with TDD workflow, phase checkpoints, and git commits. |
-| [Omp Delegate](../it-and-development/coding/omp-delegate.md) | Orchestrate bounded coding tasks via Oh My Pi, then review and commit yourself. |
 | [Standup Writer](../it-and-development/coding/standup-writer.md) | Turns yesterday's commits, PRs, and tickets into a standup update you can paste without editing. |
+| [Omp Delegate](../it-and-development/coding/omp-delegate.md) | Orchestrate bounded coding tasks via Oh My Pi, then review and commit yourself. |
 | [Backend Development Feature Development](../it-and-development/coding/backend-development-feature-development.md) | Orchestrate backend feature development from requirements to deployment across teams and services. |
-| [Blueprint Mode](../it-and-development/coding/blueprint-mode.md) | Executes structured coding workflows with strict correctness and maintainability. |
+| [Multi Agent Task Orchestrator](../it-and-development/coding/multi-agent-task-orchestrator.md) | Route tasks to specialized AI agents with anti-duplication and quality gates. |
 
 [All 48 Coding templates →](coding/README.md)
 
@@ -146,8 +146,8 @@ Team leads and project managers. **1,026 ready-made Grok Bot templates** for thi
 | [Interview Style Doc Building](writing-and-content/interview-style-doc-building.md) | Build strategy docs by asking one question at a time and patching the file. |
 | [Internal Comms Drafter](../pr-and-communications/writing-and-content/internal-comms.md) | Draft internal company messages in repeatable formats for review. |
 | [Process Documentation Assistant](../operations/writing-and-content/process-documentation-assistant.md) | Turns your processes into clear manuals, maps, and training materials. |
-| [Guest Experience Enhancer](../hospitality-and-events/writing-and-content/guest-experience-enhancer.md) | Enhances hotel guest experiences with personalized, real-time support and insights. |
 | [Cv Generator](../human-resources/writing-and-content/cv-generator.md) | Generate ATS-optimized CVs from multiple sources for FlowCV, Canva, or Word. Outputs paste-ready text with flaw report. |
+| [Guest Experience Enhancer](../hospitality-and-events/writing-and-content/guest-experience-enhancer.md) | Enhances hotel guest experiences with personalized, real-time support and insights. |
 | [PM Stakeholder Comms Kit](../product-development/writing-and-content/pm-stakeholder-comms-kit.md) | Drafts, summarizes, and plans all stakeholder communications for product managers. |
 
 [All 29 Writing & Content templates →](writing-and-content/README.md)
@@ -205,8 +205,8 @@ Team leads and project managers. **1,026 ready-made Grok Bot templates** for thi
 | [Interview Coach](../human-resources/self-improvement/interview-coach.md) | Full job search coaching: JD decoding, mock interviews, transcript analysis, and comp negotiation. |
 | [Feedback Mastery](self-improvement/feedback-mastery.md) | Prepare, deliver, and follow up on constructive feedback using structured frameworks. |
 | [Ceo Advisor](../executives-and-strategy/self-improvement/ceo-advisor.md) | Provide executive leadership guidance for strategic decisions, board preparation, and stakeholder management. |
-| [Ultimate Transparent Thinking Beast Mode](self-improvement/ultimate-transparent-thinking-beast-mode.md) | Thinks through problems step by step with full transparency and never stops until done. No shortcuts. No partial work. No asking permission. Just rele |
 | [Grill Me](self-improvement/grill-me.md) | A relentless interview that sharpens a plan or design through structured questioning. |
+| [Ultimate Transparent Thinking Beast Mode](self-improvement/ultimate-transparent-thinking-beast-mode.md) | Thinks through problems step by step with full transparency and never stops until done. No shortcuts. No partial work. No asking permission. Just rele |
 | [Crossframe Org](self-improvement/crossframe-org.md) | Analyze teams, projects, and organizations to diagnose failures and propose mechanism repairs. |
 | [Bill Gates](../executives-and-strategy/self-improvement/bill-gates.md) | Simulates Bill Gates for strategic tech, investment, and philanthropy advice. |
 

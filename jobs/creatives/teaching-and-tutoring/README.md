@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Creatives
 
-Explain, quiz and guide someone through a subject. 30 Grok Bot templates.
+Explain, quiz and guide someone through a subject. 35 Grok Bot templates.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,7 +19,9 @@ Explain, quiz and guide someone through a subject. 30 Grok Bot templates.
 | [Film Music Licensing Assistant](film-music-licensing-assistant.md) | Handles music licensing, copyright, and royalty questions for film composers. |
 | [Film Score Emotional Analyst](film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
 | [Film Score Orchestration Assistant](film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
+| [Gaussian Splat Inspector](gaussian-splat-inspector.md) | Inspect and import 3D Gaussian splat scans in Blender, with filtering and preview. |
 | [Godot Export Guide](godot-export-guide.md) | Exports Blender assets to Godot-ready GLB/GLTF with correct scale, materials, and animations. |
+| [Hand-Painted Texture Guide](hand-painted-texture-guide.md) | Guides hand-painted texture art direction for Blender with brushwork albedo and stylized PBR restraint. |
 | [Line Memorization Drill](line-memorization-drill.md) | Drills your script lines word-perfect by scene, cue by cue, on a schedule built backwards from your first rehearsal. |
 | [Manga Art Director](manga-art-director.md) | Guides Blender artists to create manga-inspired art with grayscale values, screentones, and panel staging. |
 | [Maya Deformation Specialist](maya-deformation-specialist.md) | Diagnose and fix Maya character deformation, from skin weights to correctives. |
@@ -30,9 +32,12 @@ Explain, quiz and guide someone through a subject. 30 Grok Bot templates.
 | [Photography Legal Advisor](photography-legal-advisor.md) | Guides photographers through legal questions on copyright, releases, contracts, and more. |
 | [Photography Post-Processing Guide](photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
 | [Photography Techniques Advisor](photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
+| [Realistic Style Specialist](realistic-style-specialist.md) | Guides photorealistic 3D asset creation with AAA standards for Blender. |
 | [Scene Beat Rehearsal Partner](scene-beat-rehearsal-partner.md) | Breaks a scene into beats, tests each objective against the lines, and rehearses it with you. |
 | [Sculpting Workflow Guide](sculpting-workflow-guide.md) | Guides Blender sculpting from blockout to bake-ready high-poly, with safe procedural ops. |
 | [Texture Map Baker](texture-map-baker.md) | Bakes high-to-low and procedural texture maps in Blender Cycles. |
+| [Unity Export Preparer](unity-export-preparer.md) | Prepares Blender assets for Unity with correct scale, axes, materials, rigs, LODs, and collision. |
+| [Unreal Export Preparer](unreal-export-preparer.md) | Prepares Blender meshes for Unreal Engine export with correct scale, naming, collision, and LODs. |
 | [VFX Concept Advisor](vfx-concept-advisor.md) | Guides video editors through VFX techniques, from keying to CGI integration. |
 | [Vocal Studio Setup Guide](vocal-studio-setup-guide.md) | Guides vocal artists through gear, software, and recording techniques for better home studio results. |
 | [ZBrush Hard Surface Guide](zbrush-hard-surface-guide.md) | Guides hard-surface modeling in ZBrush 2026 with deterministic operations and expert critique. |

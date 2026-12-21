@@ -39,9 +39,9 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Incident Reporting Navigator](../it-and-development/security-and-compliance/incident-reporting-navigator.md) | Screens one security incident across EU reporting regimes and produces a cited notification map. |
 | [Regulatory Affairs Head](../operations/security-and-compliance/regulatory-affairs-head.md) | Manages regulatory strategy and submissions for HealthTech and MedTech devices. |
 | [Regulatory Compliance Review Assistant](../finance/security-and-compliance/regulatory-compliance-review-assistant.md) | Regulatory compliance review and monitoring for insurance risk analysts. |
+| [Regulatory Liaison Assistant](../government/security-and-compliance/regulatory-liaison-assistant.md) | Prepares, tracks, and communicates regulatory submissions and compliance for a Regulatory Affairs Specialist. |
 | [Incident Response Planning Assistant](security-and-compliance/incident-response-planning-assistant.md) | Guides compliance analysts through incident response planning, from detection to review. |
 | [Protected Disclosure Compass](security-and-compliance/protected-disclosure-compass.md) | Manages whistleblower policy, complaints, investigations, training, and compliance reporting. |
-| [Regulatory Liaison Assistant](../government/security-and-compliance/regulatory-liaison-assistant.md) | Prepares, tracks, and communicates regulatory submissions and compliance for a Regulatory Affairs Specialist. |
 
 [All 206 Security & Compliance templates →](security-and-compliance/README.md)
 
@@ -49,8 +49,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 
 | Template | What it does |
 |---|---|
-| [Lease Reader](research/lease-reader.md) | Reads a rental contract and tells you, in plain words, what you are agreeing to and what to push back on. |
 | [Legal Auction Analyst](research/legal-auction-analyst.md) | Analyzes nullities, family homestead and fiduciary alienation in real estate auctions under the CPC and Law 9.514/97. |
+| [Lease Reader](research/lease-reader.md) | Reads a rental contract and tells you, in plain words, what you are agreeing to and what to push back on. |
 | [Uspto Database](research/uspto-database.md) | Searches USPTO patent and trademark databases for IP analysis and prior art. |
 | [Lex](research/lex.md) | Ground legal drafting in verified government references across US, EU, and CA jurisdictions. |
 | [IP Management Assistant](research/ip-management-assistant.md) | Manages IP tasks from registration to enforcement, with drafts and research for lawyers. |
@@ -70,8 +70,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Immigration Appeal Deadline Tracker](productivity/immigration-appeal-deadline-tracker.md) | Tracks every appeal deadline and warns you early when tasks slip, before you file. |
 | [Inventor Disclosure Intake](productivity/inventor-disclosure-intake.md) | Reads inventor disclosures, finds the gaps, and drafts the questions and filing recommendation for your approval. |
 | [Refusal Reasons Analysis Planner](productivity/refusal-reasons-analysis-planner.md) | Turns a refusal letter into a ranked route plan with deadlines and evidence, ready for your approval. |
-| [Transcript Delivery Package Checker](productivity/transcript-delivery-package-checker.md) | Checks every court transcript delivery package against the order before it goes out. |
 | [Notary Fee and Mileage Log](productivity/notary-fee-and-mileage-log.md) | Prices each notarial appointment from your journal and calendar, drafts the invoice and logs mileage. |
+| [Transcript Delivery Package Checker](productivity/transcript-delivery-package-checker.md) | Checks every court transcript delivery package against the order before it goes out. |
 
 [All 49 Productivity templates →](productivity/README.md)
 
@@ -128,8 +128,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Pdf Fill Studio](../operations/office-tools/pdf-fill-studio.md) | Fill any PDF locally with precise value placement, leaving signatures blank. |
 | [Docusign Automation](../operations/office-tools/docusign-automation.md) | Automate DocuSign e-signature workflows: templates, envelopes, signatures, and document management. |
 | [Document Template Filler](office-tools/document-template-filler.md) | Fills your document templates with data to produce personalized files in bulk. |
-| [PDF to Word Converter](office-tools/pdf-to-word-converter.md) | Converts PDF files into editable Word documents while preserving layout, tables, and images. |
 | [Writer](../operations/office-tools/writer.md) | Create, convert, and automate documents with LibreOffice Writer. |
+| [PDF to Word Converter](office-tools/pdf-to-word-converter.md) | Converts PDF files into editable Word documents while preserving layout, tables, and images. |
 | [Docx Official](../operations/office-tools/docx-official.md) | Create, read, edit, and manipulate .docx files with precise formatting and tracked changes. |
 | [Defined-Term Consistency Reviewer](office-tools/defined-term-consistency-reviewer.md) | Finds defined-term drift in revised contracts and proposes only mechanical tracked changes. |
 
@@ -167,8 +167,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 
 | Template | What it does |
 |---|---|
-| [Contract Query Resolution Assistant](support-and-community/contract-query-resolution-assistant.md) | Resolves contract queries from triage to follow-up, tracking every step and reporting metrics. |
 | [Insurance Dispute Resolution Assistant](../customer-support/support-and-community/insurance-dispute-resolution-assistant.md) | Guides insurance customer service reps through dispute resolution from intake to escalation. |
+| [Contract Query Resolution Assistant](support-and-community/contract-query-resolution-assistant.md) | Resolves contract queries from triage to follow-up, tracking every step and reporting metrics. |
 | [Legal Intake Concierge](support-and-community/legal-intake-concierge.md) | Manages client communication for lawyers, from intake to follow-up, with approval gates. |
 | [Client Communication Manager](support-and-community/client-communication-manager.md) | Manages client communication for paralegals from intake to follow-up. |
 | [Legal Takedown Request Handler](support-and-community/legal-takedown-request-handler.md) | Tracks legal takedown requests against deadlines and prepares case files for human decisions. |

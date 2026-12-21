@@ -1,6 +1,6 @@
 # Writing & Content templates for Creatives
 
-Plan, write and edit articles, copy and documentation. 76 Grok Bot templates, 19 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 78 Grok Bot templates, 19 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -45,6 +45,7 @@ Plan, write and edit articles, copy and documentation. 76 Grok Bot templates, 19
 | [Humanizer](../../writers/writing-and-content/humanizer.md) | Removes AI writing patterns and adds natural human voice to text. |
 | [Interactive Content Ideas Generator](../../writers/writing-and-content/interactive-content-ideas-generator.md) | Generates and designs interactive content ideas for writers and creators. |
 | [Interface Copy Audit](../../writers/writing-and-content/interface-copy-audit.md) | Audits product interface strings against your style guide and drafts ranked fixes for approval. |
+| [Long Novel Analyzer](../../writers/writing-and-content/long-novel-analyzer.md) | 拆解长篇网文，产出逐章摘要、剧情、节奏、角色与文风分析报告。 |
 | [Lyric Craft Assistant](lyric-craft-assistant.md) | Craft, refine, and adapt song lyrics with creative AI support. |
 | [Lyric Rhyme and Structure Assistant](lyric-rhyme-and-structure-assistant.md) | Helps vocal artists and songwriters craft rhymes, structure, and flow in their lyrics. |
 | [Magazine Blog Post Editor](../../writers/writing-and-content/magazine-blog-post-editor.md) | Turns notes into a polished magazine-style long-form blog post. |
@@ -81,6 +82,7 @@ Plan, write and edit articles, copy and documentation. 76 Grok Bot templates, 19
 | [UX Copy Refiner](ux-copy-refiner.md) | Rewrites UI microcopy so users instantly understand what happens next and what to do. |
 | [Video Script writer](video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 | [Video Scriptwriting Assistant](../../writers/writing-and-content/video-scriptwriting-assistant.md) | Turns video ideas into polished scripts, from hooks to CTAs, for any platform. |
+| [Web Novel De-AI Editor](../../writers/writing-and-content/web-novel-de-ai-editor.md) | Removes AI-flavored phrasing and tightens prose in web novels while preserving the author's style and plot. |
 | [Wordpress Centric High Seo Optimized Blogwriting](../../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |
 
 [← All Creatives templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/creatives)

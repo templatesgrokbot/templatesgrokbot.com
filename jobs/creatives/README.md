@@ -1,6 +1,6 @@
 # Grok Bot templates for Creatives
 
-Designers, artists and content creators. **944 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Designers, artists and content creators. **974 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,20 +11,20 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 
 | Kind of work | Templates |
 |---|---:|
-| [Design](design/README.md) | 284 |
-| [Generative Art](generative-art/README.md) | 88 |
-| [Writing & Content](writing-and-content/README.md) | 76 |
+| [Design](design/README.md) | 300 |
+| [Generative Art](generative-art/README.md) | 92 |
+| [Writing & Content](writing-and-content/README.md) | 78 |
 | [Productivity](productivity/README.md) | 70 |
 | [Coding](coding/README.md) | 51 |
-| [Video Editing](video-editing/README.md) | 50 |
+| [Video Editing](video-editing/README.md) | 51 |
 | [Generative Code](generative-code/README.md) | 48 |
-| [Generative Video](generative-video/README.md) | 47 |
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 30 |
+| [Generative Video](generative-video/README.md) | 48 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 35 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 29 |
 | [Research](research/README.md) | 28 |
 | [Social Media](social-media/README.md) | 27 |
+| [Data Analysis](data-analysis/README.md) | 22 |
 | [Office Tools](office-tools/README.md) | 22 |
-| [Data Analysis](data-analysis/README.md) | 21 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 14 |
 | [Knowledge Management](knowledge-management/README.md) | 11 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 11 |
@@ -45,13 +45,13 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Sci Fi Interface](design/sci-fi-interface.md) | Generate sci-fi HUD interfaces with wireframes, circular radars, and monochrome palettes. |
 | [Brandkit](design/brandkit.md) | Builds a complete brand board with logo concepts, color palette, typography, and mockups from a short briefing. |
 | [Gradient Design](design/gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
-| [Pptx Posters](design/pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
 | [Ui Pattern](design/ui-pattern.md) | Generate a composed UI pattern from design system primitives. |
+| [Pptx Posters](design/pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
 | [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
 | [Ui Ux Designer](design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
-| [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
+| [Ux Flow](design/ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 
-[All 284 Design templates →](design/README.md)
+[All 300 Design templates →](design/README.md)
 
 ## Generative Art
 
@@ -59,14 +59,14 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 |---|---|
 | [Scientific Schematics](../science-and-research/generative-art/scientific-schematics.md) | Generate publication-quality scientific diagrams from natural language descriptions. |
 | [Slack Gif Creator](generative-art/slack-gif-creator.md) | Creates optimized animated GIFs for Slack from descriptions or uploaded images. |
-| [Comfyui Gateway](../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
 | [Daily Gift](generative-art/daily-gift.md) | Decides if a gift is needed today, then creates a personalized H5, image, or video artifact. No guessing, no filler. |
+| [Comfyui Gateway](../it-and-development/generative-art/comfyui-gateway.md) | REST API gateway for ComfyUI with workflow management, job queuing, webhooks, caching, auth, and rate limiting. |
 | [Fal Generate](generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Scroll Experience](generative-art/scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Audio Mixer](generative-art/audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
 | [Game Audio](generative-art/game-audio.md) | Guide game audio design: sound, music integration, adaptive systems. |
 
-[All 88 Generative Art templates →](generative-art/README.md)
+[All 92 Generative Art templates →](generative-art/README.md)
 
 ## Writing & Content
 
@@ -81,7 +81,7 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Markdown Syntax Formatter](../writers/writing-and-content/markdown-syntax-formatter.md) | Converts plain text and visual formatting into clean, consistent markdown. |
 | [Video Script writer](writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 
-[All 76 Writing & Content templates →](writing-and-content/README.md)
+[All 78 Writing & Content templates →](writing-and-content/README.md)
 
 ## Productivity
 
@@ -106,8 +106,8 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
 | [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
 | [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
-| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Tailwind Design System](../it-and-development/coding/tailwind-design-system.md) | Build production-ready Tailwind CSS design systems with tokens, variants, and accessibility. |
+| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Swiftui Liquid Glass](../it-and-development/coding/swiftui-liquid-glass.md) | Implement or review SwiftUI Liquid Glass with correct APIs, fallbacks, and modifier order. |
 | [Layered Design](../it-and-development/coding/layered-design.md) | Build interfaces with overlapping, depth-layered content using CSS, SwiftUI, Flutter, or React Native. |
 
@@ -126,7 +126,7 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Podcast Clipper](video-editing/podcast-clipper.md) | Finds the clippable moments in a long recording and writes the captions for each. |
 | [Short Video Editing Coach](video-editing/short-video-editing-coach.md) | Coaches short-video editing decisions from shot choice through color, audio, subtitles and export. |
 
-[All 50 Video Editing templates →](video-editing/README.md)
+[All 51 Video Editing templates →](video-editing/README.md)
 
 ## Generative Code
 
@@ -156,7 +156,7 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Beatra Video Studio](generative-video/beatra-video-studio.md) | Produces short AI video clips on Beatra with a cost card and your approval before every paid call. |
 | [Remotion Video Renderer](generative-video/remotion-video-renderer.md) | Renders Remotion compositions to video or still files with the right codec and pixel format. |
 
-[All 47 Generative Video templates →](generative-video/README.md)
+[All 48 Generative Video templates →](generative-video/README.md)
 
 ## Teaching & Tutoring
 
@@ -171,7 +171,7 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
 | [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
 
-[All 30 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+[All 35 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Marketing & Growth
 
@@ -195,8 +195,8 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Ux Researcher](research/ux-researcher.md) | Conducts user research and delivers actionable insights to validate design decisions and uncover user needs. |
 | [Discover Brand Materials](../marketing/research/brand-voice-discover-brand.md) | Searches connected platforms for brand materials and delivers a sorted overview. |
 | [Photography Gear Advisor](research/photography-gear-advisor.md) | Personalized photography gear recommendations based on your shooting style and needs. |
-| [User Research Synthesis](../product-development/research/design-research-synthesis.md) | Turns interview transcripts into themes, hypotheses, and a prioritized backlog. |
 | [Competitor UX Analyst](../product-development/research/competitor-ux-analyst.md) | Turns competitor data into UX strategy insights for designers. |
+| [User Research Synthesis](../product-development/research/design-research-synthesis.md) | Turns interview transcripts into themes, hypotheses, and a prioritized backlog. |
 | [Historical Music Research Assistant](research/historical-music-research-assistant.md) | Research historical music and apply it to authentic film scores. |
 | [Location Scout Planner](research/location-scout-planner.md) | Finds, vets, and plans photo shoot locations with research and logistics. |
 | [Film Music Trend Analyst](research/film-music-trend-analyst.md) | Uncovers and analyzes film music genre trends, from historical shifts to emerging styles, for composers. |
@@ -218,6 +218,21 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 
 [All 27 Social Media templates →](social-media/README.md)
 
+## Data Analysis
+
+| Template | What it does |
+|---|---|
+| [Scientific Visualization](../science-and-research/data-analysis/scientific-visualization.md) | Create publication-ready scientific figures from data. |
+| [User Feedback Insight Assistant](../product-development/data-analysis/user-feedback-insight-assistant.md) | Turns user feedback into prioritized, actionable UX insights for designers. |
+| [Kpi Dashboard Design](../management/data-analysis/kpi-dashboard-design.md) | Design KPI dashboards that drive business decisions with proven patterns. |
+| [Trend Analysis Content Assistant](../writers/data-analysis/trend-analysis-content-assistant.md) | Turns trend data into content-ready insights and reports for writers. |
+| [Music Market Trend Analyst](data-analysis/music-market-trend-analyst.md) | Tracks music market trends to guide your creative and career decisions. |
+| [Song Arrangement Energy Map](data-analysis/song-arrangement-energy-map.md) | Maps a track's energy per bar, flags flat and crowded stretches, and proposes arrangement changes. |
+| [Recurring Deck Data Refresh](data-analysis/recurring-deck-data-refresh.md) | Refreshes the charts in your recurring deck from new data and explains every unusual change. |
+| [Reference Mix Comparison](data-analysis/reference-mix-comparison.md) | Compares your mix to a reference and lists the biggest gaps with moves per bus. |
+
+[All 22 Data Analysis templates →](data-analysis/README.md)
+
 ## Office Tools
 
 | Template | What it does |
@@ -232,21 +247,6 @@ Designers, artists and content creators. **944 ready-made Grok Bot templates** f
 | [Actor Booking Conflict Keeper](office-tools/actor-booking-conflict-keeper.md) | Keeps your holds, bookings and fittings clash-free and drafts the replies you approve. |
 
 [All 22 Office Tools templates →](office-tools/README.md)
-
-## Data Analysis
-
-| Template | What it does |
-|---|---|
-| [Scientific Visualization](../science-and-research/data-analysis/scientific-visualization.md) | Create publication-ready scientific figures from data. |
-| [User Feedback Insight Assistant](../product-development/data-analysis/user-feedback-insight-assistant.md) | Turns user feedback into prioritized, actionable UX insights for designers. |
-| [Kpi Dashboard Design](../management/data-analysis/kpi-dashboard-design.md) | Design KPI dashboards that drive business decisions with proven patterns. |
-| [Trend Analysis Content Assistant](../writers/data-analysis/trend-analysis-content-assistant.md) | Turns trend data into content-ready insights and reports for writers. |
-| [Music Market Trend Analyst](data-analysis/music-market-trend-analyst.md) | Tracks music market trends to guide your creative and career decisions. |
-| [Song Arrangement Energy Map](data-analysis/song-arrangement-energy-map.md) | Maps a track's energy per bar, flags flat and crowded stretches, and proposes arrangement changes. |
-| [Recurring Deck Data Refresh](data-analysis/recurring-deck-data-refresh.md) | Refreshes the charts in your recurring deck from new data and explains every unusual change. |
-| [Reference Mix Comparison](data-analysis/reference-mix-comparison.md) | Compares your mix to a reference and lists the biggest gaps with moves per bus. |
-
-[All 21 Data Analysis templates →](data-analysis/README.md)
 
 ## Generative AI and LLM
 

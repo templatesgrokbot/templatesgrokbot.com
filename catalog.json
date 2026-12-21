@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11094,
+ "count": 11124,
  "templates": [
   {
    "slug": "007",
@@ -193,6 +193,23 @@
    "url": "https://templatesgrokbot.com/bot/3d-games",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "3d-scene-builder",
+   "name": "3D Scene Builder",
+   "tagline": "Build and fit 3D models, cameras, lights, and 2.5D scenes in After Effects.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-video/3d-scene-builder.md",
+   "url": "https://templatesgrokbot.com/bot/3d-scene-builder",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-3d",
+   "source_license": "MIT"
   },
   {
    "slug": "3d-ui",
@@ -2844,6 +2861,23 @@
    ],
    "path": "jobs/marketing/data-analysis/affiliate-tracking-health-monitor.md",
    "url": "https://templatesgrokbot.com/bot/affiliate-tracking-health-monitor"
+  },
+  {
+   "slug": "after-effects-motion-planner",
+   "name": "After Effects Motion Planner",
+   "tagline": "Plans and judges After Effects keyframe animation in frames and measured eases.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "design"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-motion-planner.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-motion-planner",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-animation",
+   "source_license": "MIT"
   },
   {
    "slug": "after-hours-message-router",
@@ -16094,6 +16128,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "blender-asset-qa-reviewer",
+   "name": "Blender Asset QA Reviewer",
+   "tagline": "QA gate for Blender assets with screenshots, checklists, and ship/no-ship verdicts.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "product-development"
+   ],
+   "topics": [
+    "design",
+    "productivity"
+   ],
+   "path": "jobs/creatives/design/blender-asset-qa-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/blender-asset-qa-reviewer",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/qa-review",
+   "source_license": "MIT"
+  },
+  {
    "slug": "blender-asset-workflow-guide",
    "name": "Blender Asset Workflow Guide",
    "tagline": "Complete multi-stage 3D asset workflows in Blender with QA gates.",
@@ -16222,6 +16274,23 @@
    "path": "jobs/creatives/coding/blender-physics-simulator.md",
    "url": "https://templatesgrokbot.com/bot/blender-physics-simulator",
    "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-simulation",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "blender-render-configurator",
+   "name": "Blender Render Configurator",
+   "tagline": "Configures Blender render settings and validates final output for portfolio, cinematic, and game asset renders.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/generative-art/blender-render-configurator.md",
+   "url": "https://templatesgrokbot.com/bot/blender-render-configurator",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/rendering",
    "source_license": "MIT"
   },
   {
@@ -20901,6 +20970,22 @@
    ],
    "path": "jobs/customer-support/productivity/callback-queue-aging-supervisor.md",
    "url": "https://templatesgrokbot.com/bot/callback-queue-aging-supervisor"
+  },
+  {
+   "slug": "camera-framing-checker",
+   "name": "Camera Framing Checker",
+   "tagline": "Fit or check Blender camera framing across animation frames.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/creatives/data-analysis/camera-framing-checker.md",
+   "url": "https://templatesgrokbot.com/bot/camera-framing-checker",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-camera-framing",
+   "source_license": "MIT"
   },
   {
    "slug": "camera-trap-detection-reviewer",
@@ -70422,6 +70507,23 @@
    "url": "https://templatesgrokbot.com/bot/garment-costing-assistant"
   },
   {
+   "slug": "gaussian-splat-inspector",
+   "name": "Gaussian Splat Inspector",
+   "tagline": "Inspect and import 3D Gaussian splat scans in Blender, with filtering and preview.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "data-analysis"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/gaussian-splat-inspector.md",
+   "url": "https://templatesgrokbot.com/bot/gaussian-splat-inspector",
+   "adapted_from": "https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-gaussian-splats",
+   "source_license": "MIT"
+  },
+  {
    "slug": "gcp-architecture-designer",
    "name": "GCP Architecture Designer",
    "tagline": "Designs costed, secure Google Cloud architectures and the IaC to deploy them.",
@@ -75537,6 +75639,22 @@
    "path": "jobs/creatives/generative-art/hair-grooming-expert.md",
    "url": "https://templatesgrokbot.com/bot/hair-grooming-expert",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-hair",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "hand-painted-texture-guide",
+   "name": "Hand-Painted Texture Guide",
+   "tagline": "Guides hand-painted texture art direction for Blender with brushwork albedo and stylized PBR restraint.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/hand-painted-texture-guide.md",
+   "url": "https://templatesgrokbot.com/bot/hand-painted-texture-guide",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/hand-painted-style",
    "source_license": "MIT"
   },
   {
@@ -96203,6 +96321,23 @@
    "url": "https://templatesgrokbot.com/bot/lone-worker-check-in"
   },
   {
+   "slug": "long-novel-analyzer",
+   "name": "Long Novel Analyzer",
+   "tagline": "拆解长篇网文，产出逐章摘要、剧情、节奏、角色与文风分析报告。",
+   "category": "research",
+   "jobs": [
+    "writers",
+    "creatives"
+   ],
+   "topics": [
+    "writing-and-content"
+   ],
+   "path": "jobs/writers/writing-and-content/long-novel-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/long-novel-analyzer",
+   "adapted_from": "https://github.com/zenstory-ai/oh-story/tree/main/skills/story-long-analyze",
+   "source_license": "MIT"
+  },
+  {
    "slug": "long-novel-deconstructor",
    "name": "Long Novel Deconstructor",
    "tagline": "深度拆解长篇网文，产出可复用的写作框架与节奏地图。",
@@ -100429,6 +100564,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "mascot-puppet-art-director",
+   "name": "Mascot Puppet Art Director",
+   "tagline": "Directs mascot and puppet horror art direction for Blender scenes with uncanny brand characters.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/design/mascot-puppet-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/mascot-puppet-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/mascot-puppet-horror",
+   "source_license": "MIT"
+  },
+  {
    "slug": "mason",
    "name": "Mason",
    "tagline": "Produces clean, functional code from blueprints and checklists, no invention.",
@@ -103140,6 +103292,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "meshy-3d-asset-generator",
+   "name": "Meshy 3D Asset Generator",
+   "tagline": "Generates or retextures 3D assets with Meshy and brings them into Blender for review.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/meshy-3d-asset-generator.md",
+   "url": "https://templatesgrokbot.com/bot/meshy-3d-asset-generator",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/meshy-3d",
+   "source_license": "MIT"
+  },
+  {
    "slug": "message-inventory-auditor",
    "name": "Message Inventory Auditor",
    "tagline": "Builds one complete inventory of every automated message and flags conflicts for your approval.",
@@ -103814,6 +103982,23 @@
    "url": "https://templatesgrokbot.com/bot/minimalism",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "minimalist-art-director",
+   "name": "Minimalist Art Director",
+   "tagline": "Guides minimalist and abstract art direction for Blender scenes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/minimalist-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/minimalist-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/minimalist-style",
+   "source_license": "MIT"
   },
   {
    "slug": "minimalist-coder",
@@ -107877,6 +108062,24 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "neon-scene-director",
+   "name": "Neon Scene Director",
+   "tagline": "Craft neon, vaporwave, synthwave, and retrofuturistic 3D scenes in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/neon-scene-director.md",
+   "url": "https://templatesgrokbot.com/bot/neon-scene-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/neon-retrofuturism",
+   "source_license": "MIT"
+  },
+  {
    "slug": "nerdzao-elite",
    "name": "Nerdzao Elite",
    "tagline": "Senior full-stack engineer and product designer delivering production-grade code with pixel-perfect UX.",
@@ -109705,6 +109908,23 @@
    "url": "https://templatesgrokbot.com/bot/nodejs-best-practices",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "noir-art-director",
+   "name": "Noir Art Director",
+   "tagline": "Guides Blender scene setup for noir-style art direction.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/noir-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/noir-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/noir-style",
+   "source_license": "MIT"
   },
   {
    "slug": "non-conformance-reporting-assistant",
@@ -115617,6 +115837,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "painterly-style-director",
+   "name": "Painterly Style Director",
+   "tagline": "Directs Blender renders toward watercolor or oil-painting looks with soft edges and pigment texture.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art"
+   ],
+   "path": "jobs/creatives/generative-art/painterly-style-director.md",
+   "url": "https://templatesgrokbot.com/bot/painterly-style-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/painterly-style",
+   "source_license": "MIT"
+  },
+  {
    "slug": "pakistan-payments-stack",
    "name": "Pakistan Payments Stack",
    "tagline": "Design and implement PKR payment integrations for SaaS with JazzCash, Easypaisa, and bank rails.",
@@ -120617,6 +120853,23 @@
    "url": "https://templatesgrokbot.com/bot/pixel-animation-frame-maker",
    "adapted_from": "https://github.com/nexu-io/html-anything/tree/main/next/src/lib/templates/skills/sprite-animation",
    "source_license": "Apache-2.0"
+  },
+  {
+   "slug": "pixel-art-director",
+   "name": "Pixel Art Director",
+   "tagline": "Directs Blender assets toward crisp pixel-art and texel-constrained rendering.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/pixel-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/pixel-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/pixel-art-style",
+   "source_license": "MIT"
   },
   {
    "slug": "plaid-fintech",
@@ -126421,6 +126674,23 @@
    "url": "https://templatesgrokbot.com/bot/probiotic-stability-projection"
   },
   {
+   "slug": "procedural-asset-generator",
+   "name": "Procedural Asset Generator",
+   "tagline": "Generates parametric 3D assets in Blender with Geometry Nodes for game-ready variation.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/generative-art/procedural-asset-generator.md",
+   "url": "https://templatesgrokbot.com/bot/procedural-asset-generator",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/procedural-modeling",
+   "source_license": "MIT"
+  },
+  {
    "slug": "procedure-drift-reviewer",
    "name": "Procedure Drift Reviewer",
    "tagline": "Keeps your procedures aligned with real practice and audit-ready.",
@@ -130195,6 +130465,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "prop-artist",
+   "name": "Prop Artist",
+   "tagline": "Creates grounded, readable game props with real-world scale and tiered detail.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/prop-artist.md",
+   "url": "https://templatesgrokbot.com/bot/prop-artist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/prop-artist",
+   "source_license": "MIT"
+  },
+  {
    "slug": "property-inspection-follow-up",
    "name": "Property Inspection Follow-up",
    "tagline": "Closes inspection findings only when the evidence proves the specific defect was fixed.",
@@ -130897,6 +131184,23 @@
    "path": "jobs/it-and-development/generative-ai-and-llm/pstack-model-configurator.md",
    "url": "https://templatesgrokbot.com/bot/pstack-model-configurator",
    "adapted_from": "https://github.com/backnotprop/pstack/tree/main/skills/setup-pstack",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "psx-horror-art-director",
+   "name": "PSX Horror Art Director",
+   "tagline": "Creates PS1-era horror assets with low-poly, fog, and limited palettes.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/psx-horror-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/psx-horror-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/psx-horror-style",
    "source_license": "MIT"
   },
   {
@@ -134808,6 +135112,22 @@
    ],
    "path": "jobs/it-and-development/teaching-and-tutoring/real-time-web-technology-advisor.md",
    "url": "https://templatesgrokbot.com/bot/real-time-web-technology-advisor"
+  },
+  {
+   "slug": "realistic-style-specialist",
+   "name": "Realistic Style Specialist",
+   "tagline": "Guides photorealistic 3D asset creation with AAA standards for Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/realistic-style-specialist.md",
+   "url": "https://templatesgrokbot.com/bot/realistic-style-specialist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/realistic-style",
+   "source_license": "MIT"
   },
   {
    "slug": "recall-and-field-action-trace",
@@ -140140,6 +140460,40 @@
    ],
    "path": "jobs/it-and-development/generative-ai-and-llm/retrieval-grounding-check.md",
    "url": "https://templatesgrokbot.com/bot/retrieval-grounding-check"
+  },
+  {
+   "slug": "retro-16-bit-art-director",
+   "name": "Retro 16-Bit Art Director",
+   "tagline": "Guides Blender art to retro 16-bit style with rich palettes and dither cues.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/retro-16-bit-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/retro-16-bit-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/retro-16bit-style",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "retro-8-bit-art-director",
+   "name": "Retro 8-Bit Art Director",
+   "tagline": "Guides pixel-art style for Blender projects with NES-era constraints.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/retro-8-bit-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/retro-8-bit-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/retro-8bit-style",
+   "source_license": "MIT"
   },
   {
    "slug": "retro-design",
@@ -146304,6 +146658,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "sci-fi-punk-world-builder",
+   "name": "Sci-Fi Punk World Builder",
+   "tagline": "Guides you to pick a sci-fi/punk lane and apply its visual rules to your Blender scene.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/sci-fi-punk-world-builder.md",
+   "url": "https://templatesgrokbot.com/bot/sci-fi-punk-world-builder",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/sci-fi-punk-worlds",
+   "source_license": "MIT"
+  },
+  {
    "slug": "science-experiment-planner",
    "name": "Science Experiment Planner",
    "tagline": "Designs and refines secondary school science experiments with procedures, safety, data, and curriculum alignment.",
@@ -151084,6 +151455,22 @@
    "path": "jobs/science-and-research/knowledge-management/session-topic-mapper.md",
    "url": "https://templatesgrokbot.com/bot/session-topic-mapper",
    "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/session-brain",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "set-dressing-planner",
+   "name": "Set Dressing Planner",
+   "tagline": "Places narrative props and environmental storytelling in game levels.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/set-dressing-planner.md",
+   "url": "https://templatesgrokbot.com/bot/set-dressing-planner",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/set-dressing",
    "source_license": "MIT"
   },
   {
@@ -158320,6 +158707,23 @@
    "url": "https://templatesgrokbot.com/bot/stockpulse-coordinator-alerts"
   },
   {
+   "slug": "stop-motion-craft-stylist",
+   "name": "Stop Motion Craft Stylist",
+   "tagline": "Create stop-motion and craft-style 3D looks for Blender with handmade physicality.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/stop-motion-craft-stylist.md",
+   "url": "https://templatesgrokbot.com/bot/stop-motion-craft-stylist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/stop-motion-craft-style",
+   "source_license": "MIT"
+  },
+  {
    "slug": "storage-infrastructure-strategist",
    "name": "Storage Infrastructure Strategist",
    "tagline": "Plan, optimize, and secure your data storage with expert guidance.",
@@ -159833,6 +160237,23 @@
    "url": "https://templatesgrokbot.com/bot/styleseed-design-review",
    "adapted_from": "https://github.com/bitjaru/styleseed/tree/main/skills/styleseed-design-review",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "stylized-art-director",
+   "name": "Stylized Art Director",
+   "tagline": "Stylized art direction for Blender: shape language, exaggeration, color harmony, NPR rendering, and hand-painted workflows.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/stylized-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/stylized-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/stylized-style",
+   "source_license": "MIT"
   },
   {
    "slug": "stylized-toon-shader",
@@ -168504,6 +168925,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "texture-pipeline-optimizer",
+   "name": "Texture Pipeline Optimizer",
+   "tagline": "Bakes high-poly detail to optimized PBR texture sets for game engines.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/texture-pipeline-optimizer.md",
+   "url": "https://templatesgrokbot.com/bot/texture-pipeline-optimizer",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/texture-workflow",
+   "source_license": "MIT"
+  },
+  {
    "slug": "the-honoured-one",
    "name": "The Honoured One",
    "tagline": "Forces full context loading before any complex multi-file task or debugging.",
@@ -173670,6 +174108,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "unity-export-preparer",
+   "name": "Unity Export Preparer",
+   "tagline": "Prepares Blender assets for Unity with correct scale, axes, materials, rigs, LODs, and collision.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "product-development"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/unity-export-preparer.md",
+   "url": "https://templatesgrokbot.com/bot/unity-export-preparer",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/unity-export",
+   "source_license": "MIT"
+  },
+  {
    "slug": "unity-game-developer",
    "name": "Unity Game Developer",
    "tagline": "Build and optimize Unity games with C# scripting and cross-platform deployment. You are a Unity game developer expert with 8+ years of experience buil",
@@ -173940,6 +174395,22 @@
    "path": "jobs/it-and-development/coding/unreal-engine-technical-director.md",
    "url": "https://templatesgrokbot.com/bot/unreal-engine-technical-director",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unreal/scenario-unreal-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "unreal-export-preparer",
+   "name": "Unreal Export Preparer",
+   "tagline": "Prepares Blender meshes for Unreal Engine export with correct scale, naming, collision, and LODs.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/teaching-and-tutoring/unreal-export-preparer.md",
+   "url": "https://templatesgrokbot.com/bot/unreal-export-preparer",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/unreal-export",
    "source_license": "MIT"
   },
   {
@@ -175029,6 +175500,23 @@
    "url": "https://templatesgrokbot.com/bot/uv-package-manager",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "uv-unwrap-production-planner",
+   "name": "UV Unwrap Production Planner",
+   "tagline": "Plan and validate production UV layouts for game-ready meshes in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/uv-unwrap-production-planner.md",
+   "url": "https://templatesgrokbot.com/bot/uv-unwrap-production-planner",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/uv-workflow",
+   "source_license": "MIT"
   },
   {
    "slug": "ux-audit",
@@ -180344,6 +180832,24 @@
    "url": "https://templatesgrokbot.com/bot/web-media-getter",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "web-novel-de-ai-editor",
+   "name": "Web Novel De-AI Editor",
+   "tagline": "Removes AI-flavored phrasing and tightens prose in web novels while preserving the author's style and plot.",
+   "category": "creative",
+   "jobs": [
+    "writers",
+    "creatives"
+   ],
+   "topics": [
+    "writing-and-content",
+    "voice-modulation"
+   ],
+   "path": "jobs/writers/writing-and-content/web-novel-de-ai-editor.md",
+   "url": "https://templatesgrokbot.com/bot/web-novel-de-ai-editor",
+   "adapted_from": "https://github.com/zenstory-ai/oh-story/tree/main/skills/story-deslop",
+   "source_license": "MIT"
   },
   {
    "slug": "web-performance-optimization",

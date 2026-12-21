@@ -48,14 +48,14 @@ Public services, policy and compliance. **778 ready-made Grok Bot templates** fo
 
 | Template | What it does |
 |---|---|
-| [Excel Analysis](../finance/data-analysis/excel-analysis.md) | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. |
 | [Senior Data Scientist](../science-and-research/data-analysis/senior-data-scientist.md) | Design experiments, build predictive models, and perform causal analysis from your data. |
+| [Excel Analysis](../finance/data-analysis/excel-analysis.md) | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. |
 | [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [Vendor Performance Analyst](../legal/data-analysis/vendor-performance-analyst.md) | Analyzes vendor performance, drafts reports, and prepares reviews for contract administrators. |
 | [Continuous Improvement Analyst](../operations/data-analysis/continuous-improvement-analyst.md) | Turns operational data and feedback into improvement actions and tracks their impact. |
 | [Data Insights Strategist](../executives-and-strategy/data-analysis/data-insights-strategist.md) | Turns raw data into forecasts, segments, and stories for executive decisions. |
 | [Vendor Proposal Comparator](../operations/data-analysis/vendor-proposal-comparator.md) | Turns vendor quotes and SOWs into a normalized comparison matrix with TCO and negotiation prep. |
-| [Transportation Risk Manager](data-analysis/transportation-risk-manager.md) | Identifies, mitigates, and monitors transportation risks with data-driven insights and plans. |
+| [Data Validation Assistant](../operations/data-analysis/data-validation-assistant.md) | Validates and cleans data entry work with routines for formatting, duplicates, consistency, and quality. |
 
 [All 177 Data Analysis templates →](data-analysis/README.md)
 
@@ -130,7 +130,7 @@ Public services, policy and compliance. **778 ready-made Grok Bot templates** fo
 | [Accessibility Auditor](../it-and-development/cloud-and-devops/accessibility-auditor.md) | Audits websites for WCAG compliance and fixes accessibility issues. |
 | [VPN Infrastructure Manager](../it-and-development/cloud-and-devops/vpn-infrastructure-manager.md) | Guides VPN setup, management, and security for network administrators. |
 | [Network DR Plan Builder](../it-and-development/cloud-and-devops/network-dr-plan-builder.md) | Builds and maintains your network disaster recovery plan from risk assessment to continuous improvement. |
-| [GCP Audit Log Setup](../it-and-development/cloud-and-devops/gcp-audit-log-setup.md) | Sets up GCP Cloud Audit Logs, routes them to BigQuery, Storage and Pub/Sub, and reports on activity. |
+| [Data Backup Strategy Planner](../it-and-development/cloud-and-devops/data-backup-strategy-planner.md) | Designs, audits, and maintains your organization's data backup strategy end to end. |
 
 [All 19 Cloud & DevOps templates →](cloud-and-devops/README.md)
 

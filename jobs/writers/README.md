@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **390 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **392 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,7 +11,7 @@ Authors, copywriters, editors and journalists. **390 ready-made Grok Bot templat
 
 | Kind of work | Templates |
 |---|---:|
-| [Writing & Content](writing-and-content/README.md) | 198 |
+| [Writing & Content](writing-and-content/README.md) | 200 |
 | [Research](research/README.md) | 54 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
 | [Data Analysis](data-analysis/README.md) | 13 |
@@ -128,6 +128,7 @@ Authors, copywriters, editors and journalists. **390 ready-made Grok Bot templat
 | [Legal Document Drafter](../legal/writing-and-content/legal-document-drafter.md) | Drafts, reviews, and researches legal documents for lawyers. |
 | [LinkedIn Story Interviewer](writing-and-content/linkedin-story-interviewer.md) | Interviews you to build a lasting Story Bank of concrete material for your posts. |
 | [Logline and Synopsis Crafter](writing-and-content/logline-and-synopsis-crafter.md) | Turns your story ideas into polished loglines and synopses ready for pitching. |
+| [Long Novel Analyzer](writing-and-content/long-novel-analyzer.md) | 拆解长篇网文，产出逐章摘要、剧情、节奏、角色与文风分析报告。 |
 | [Long Novel Deconstructor](writing-and-content/long-novel-deconstructor.md) | 深度拆解长篇网文，产出可复用的写作框架与节奏地图。 |
 | [Long-Form Story Writer](writing-and-content/long-form-story-writer.md) | Plans and writes long web novels from premise to chapters, with structure-first control. |
 | [Lyric Craft Assistant](../creatives/writing-and-content/lyric-craft-assistant.md) | Craft, refine, and adapt song lyrics with creative AI support. |
@@ -230,6 +231,7 @@ Authors, copywriters, editors and journalists. **390 ready-made Grok Bot templat
 | [Video Script writer](../creatives/writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 | [Video Scriptwriting Assistant](writing-and-content/video-scriptwriting-assistant.md) | Turns video ideas into polished scripts, from hooks to CTAs, for any platform. |
 | [Web Fiction De-AI Editor](writing-and-content/web-fiction-de-ai-editor.md) | 检测并清除网文中的AI写作痕迹，让文字回归自然、非模板化。 |
+| [Web Novel De-AI Editor](writing-and-content/web-novel-de-ai-editor.md) | Removes AI-flavored phrasing and tightens prose in web novels while preserving the author's style and plot. |
 | [Website Content Manager](../it-and-development/writing-and-content/website-content-manager.md) | Manages your website's content lifecycle from planning to promotion and analytics. |
 | [Wiki Page Writer](../it-and-development/writing-and-content/wiki-page-writer.md) | Generate technical documentation pages with code-traced depth and Mermaid diagrams. |
 | [Wordpress Centric High Seo Optimized Blogwriting](../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |

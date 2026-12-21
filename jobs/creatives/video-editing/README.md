@@ -1,11 +1,12 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 50 Grok Bot templates, 48 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 51 Grok Bot templates, 49 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [After Effects Motion Planner](after-effects-motion-planner.md) | Plans and judges After Effects keyframe animation in frames and measured eases. |
 | [Analog Horror Shader](analog-horror-shader.md) | Adds analog VHS and found-footage horror aesthetics to Blender shots. |
 | [Animated Caption Builder](animated-caption-builder.md) | Turns video and audio into timed captions and renders them as animated on-screen text. |
 | [Animatic Runtime Drift Tracker](animatic-runtime-drift-tracker.md) | Compares published shots to the locked animatic and proposes trims that keep the cut on target. |

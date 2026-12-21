@@ -1,11 +1,12 @@
 # Credits: github.com/scenario-labs/skills
 
-152 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+154 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
 | [2D Game Feel Tuner](../jobs/it-and-development/coding/2d-game-feel-tuner.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/game-engines/godot/scenario-godot-2d) | [MIT](../LICENSES/MIT.md) |
 | [3D Asset Generator](../jobs/creatives/generative-art/3d-asset-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-3d) | [MIT](../LICENSES/MIT.md) |
+| [3D Scene Builder](../jobs/creatives/generative-video/3d-scene-builder.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-3d) | [MIT](../LICENSES/MIT.md) |
 | [3D World Generator](../jobs/creatives/generative-ai-and-llm/3d-world-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-3d-worlds) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max Asset Generator](../jobs/creatives/generative-ai-and-llm/3ds-max-asset-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-generation) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max FX Guide](../jobs/creatives/teaching-and-tutoring/3ds-max-fx-guide.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-fx) | [MIT](../LICENSES/MIT.md) |
@@ -15,6 +16,7 @@
 | [3ds Max Rigging Assistant](../jobs/creatives/coding/3ds-max-rigging-assistant.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max Scene Operator](../jobs/creatives/coding/3ds-max-scene-operator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-expert) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max Scripting Assistant](../jobs/it-and-development/coding/3ds-max-scripting-assistant.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-scripting) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Motion Planner](../jobs/creatives/video-editing/after-effects-motion-planner.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-animation) | [MIT](../LICENSES/MIT.md) |
 | [Archviz Production Manager](../jobs/management/design/archviz-production-manager.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-archviz) | [MIT](../LICENSES/MIT.md) |
 | [Blender Animation Expert](../jobs/creatives/generative-video/blender-animation-expert.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-animation) | [MIT](../LICENSES/MIT.md) |
 | [Blender Asset Finisher](../jobs/creatives/generative-art/blender-asset-finisher.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-expert) | [MIT](../LICENSES/MIT.md) |

@@ -1,11 +1,12 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 47 Grok Bot templates, 41 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 48 Grok Bot templates, 42 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [3D Scene Builder](3d-scene-builder.md) | Build and fit 3D models, cameras, lights, and 2.5D scenes in After Effects. |
 | [AI Video Producer](../../marketing/generative-video/ai-video-producer.md) | Plans, generates, and assembles marketing videos using AI models, avatars, and programmatic templates. |
 | [Art Motion Director](art-motion-director.md) | Turns scripts and ideas into art-style animated videos with camera and style control. |
 | [Beatra Video Studio](beatra-video-studio.md) | Produces short AI video clips on Beatra with a cost card and your approval before every paid call. |

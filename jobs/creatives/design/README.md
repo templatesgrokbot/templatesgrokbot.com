@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -28,6 +28,7 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Baseline Ui](baseline-ui.md) | Enforce an opinionated UI baseline to fix spacing, hierarchy, typography, and layout issues. |
 | [Bento Ui](bento-ui.md) | Generate modular grid card layouts with Apple-like bento box aesthetics. |
 | [Biome Art Director](biome-art-director.md) | Guides biome and setting art direction for Blender environments. |
+| [Blender Asset QA Reviewer](blender-asset-qa-reviewer.md) | QA gate for Blender assets with screenshots, checklists, and ship/no-ship verdicts. |
 | [Blender Game Optimizer](blender-game-optimizer.md) | Optimize Blender assets for real-time engines against platform budgets. |
 | [Blender Lighting Look-Dev](blender-lighting-look-dev.md) | Sets up Blender lighting, cameras, and look-dev scenes for asset presentation and review. |
 | [Blender Modeler](blender-modeler.md) | Guides Blender modeling via MCP: blockouts, modifiers, cleanup, and scene organization. |
@@ -178,6 +179,7 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Lookdev](lookdev.md) | Build interactive studios for tuning, editing, and annotating creative work by eye. |
 | [Low-Poly Style Specialist](low-poly-style-specialist.md) | Creates low-poly 3D assets and scenes with PS1/PS2-style aesthetics for games. |
 | [Magazine Poster Designer](magazine-poster-designer.md) | Turns your content into a Sunday-paper style magazine poster. |
+| [Mascot Puppet Art Director](mascot-puppet-art-director.md) | Directs mascot and puppet horror art direction for Blender scenes with uncanny brand characters. |
 | [Material and Process Selection Assistant](../../product-development/design/material-and-process-selection-assistant.md) | Shortlists material and process pairs, checks design rules, and drafts a costed comparison for your decision. |
 | [Material Design](../../it-and-development/design/material-design.md) | Implement Google's Material Design aesthetic for web and app interfaces. |
 | [Material Look Developer](material-look-developer.md) | Builds physically plausible Blender materials and textures from masks, for realistic or stylized looks. |
@@ -187,6 +189,7 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Maya Retopology and UV](maya-retopology-and-uv.md) | Retopologize and UV-unwrap Maya meshes for animation or games, deformation-tested and bake-ready. |
 | [Metroidvania Art Director](metroidvania-art-director.md) | Art direction for metroidvania and roguelike games with modular rooms and readable props. |
 | [Minimalism](minimalism.md) | Generate minimal layouts with extreme whitespace, strict typography, and no decoration. |
+| [Minimalist Art Director](minimalist-art-director.md) | Guides minimalist and abstract art direction for Blender scenes. |
 | [Minimalist Ui](minimalist-ui.md) | Build warm monochrome editorial UIs with crisp borders and restrained motion. |
 | [Mobile Design](../../product-development/design/mobile-design.md) | Guide mobile-first design decisions for iOS and Android with platform conventions and touch psychology. |
 | [Mobile Learning App Designer](../../education/design/mobile-learning-app-designer.md) | Designs and refines mobile learning apps with AI-assisted content, features, and user experience guidance. |
@@ -195,9 +198,12 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Motion Effect Auditor](motion-effect-auditor.md) | Audits and refines web and app interface animations for polished, purposeful motion. |
 | [Motion Language Designer](motion-language-designer.md) | Designs a product's motion language and exports tokens, Framer Motion variants, and CSS. |
 | [Neo Brutalism](neo-brutalism.md) | Implement neo-brutalist UI with thick borders, hard shadows, and bright colors. |
+| [Neon Scene Director](neon-scene-director.md) | Craft neon, vaporwave, synthwave, and retrofuturistic 3D scenes in Blender. |
 | [Neumorphism](neumorphism.md) | Generate Neumorphism UI code with dual shadows and extruded appearance. |
+| [Noir Art Director](noir-art-director.md) | Guides Blender scene setup for noir-style art direction. |
 | [Opal or Obsidian UI Builder](opal-or-obsidian-ui-builder.md) | Builds parameterized opal or obsidian UI with OKLCH, WebGL/CSS fallback, and measured color reports. |
 | [Open World Art Director](open-world-art-director.md) | Guides art direction for open-world sandbox games in Blender. |
+| [Pixel Art Director](pixel-art-director.md) | Directs Blender assets toward crisp pixel-art and texel-constrained rendering. |
 | [Portfolio Development Assistant](portfolio-development-assistant.md) | Builds and refines a graphic design portfolio with AI-assisted research, content, and strategy. |
 | [Portfolio Review Assistant](portfolio-review-assistant.md) | Portfolio review assistant for photographers: selects, refines, organizes, and promotes work through feedback-driven improvements. |
 | [Pptx Posters](pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
@@ -208,13 +214,17 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Product Design Bot](product-design.md) | Creates visual systems, design tokens, and UX flows with Apple standards. |
 | [Product Inventor](product-inventor.md) | Invent digital products by combining design thinking, systems, and psychology. |
 | [Production Sample Review Assistant](../../product-development/design/production-sample-review-assistant.md) | Reviews production samples against the approved design and drafts supplier feedback for your approval. |
+| [Prop Artist](prop-artist.md) | Creates grounded, readable game props with real-world scale and tiered detail. |
 | [Prototype State Coverage Reviewer](prototype-state-coverage-reviewer.md) | Finds missing error, timeout and empty states in a prototype and drafts recoverable versions for your review. |
+| [PSX Horror Art Director](psx-horror-art-director.md) | Creates PS1-era horror assets with low-poly, fog, and limited palettes. |
 | [Puzzle Platformer Art Director](puzzle-platformer-art-director.md) | Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language. |
 | [Racing Sports Art Director](racing-sports-art-director.md) | Art direction for racing and sports games in Blender. |
 | [Radix Ui Design System](radix-ui-design-system.md) | Build accessible, unstyled React component libraries with Radix UI primitives. |
 | [Redesign Existing Projects](../../it-and-development/design/redesign-existing-projects.md) | Audit and upgrade existing UI with premium design fixes, no rewrites. |
 | [Responsive Web Design Assistant](responsive-web-design-assistant.md) | Guides UX/UI designers through every stage of responsive web design, from setup to maintenance. |
 | [Retopology Planner](retopology-planner.md) | Plan and build clean topology for animation, subdivision, or game low poly in Blender. |
+| [Retro 16-Bit Art Director](retro-16-bit-art-director.md) | Guides Blender art to retro 16-bit style with rich palettes and dither cues. |
+| [Retro 8-Bit Art Director](retro-8-bit-art-director.md) | Guides pixel-art style for Blender projects with NES-era constraints. |
 | [Retro Design](retro-design.md) | Generate retro 60s-80s UI with warm muted colors, grain, and classic typography. |
 | [Retro Futurism](retro-futurism.md) | Generate retro-futurist UI with 1950s space-age aesthetics and atompunk vibes. |
 | [Roblox Asset Pipeline](roblox-asset-pipeline.md) | Prepares 3D assets for Roblox Studio and UGC validation, from Blender to upload-ready. |
@@ -224,8 +234,10 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [RPG World Art Director](rpg-world-art-director.md) | Art direction for RPG worlds: region identity, loot rarity, and class-readable gear in Blender. |
 | [Scenario Thumbnail Designer](scenario-thumbnail-designer.md) | Creates finished video thumbnails with exact copy and consistent characters. |
 | [Sci Fi Interface](sci-fi-interface.md) | Generate sci-fi HUD interfaces with wireframes, circular radars, and monochrome palettes. |
+| [Sci-Fi Punk World Builder](sci-fi-punk-world-builder.md) | Guides you to pick a sci-fi/punk lane and apply its visual rules to your Blender scene. |
 | [Screenshot Ui Analyzer](screenshot-ui-analyzer.md) | Extracts all visible UI components, layout, and design patterns from screenshots. |
 | [Se Ux Ui Designer](se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |
+| [Set Dressing Planner](set-dressing-planner.md) | Places narrative props and environmental storytelling in game levels. |
 | [Shooter Map Art Director](shooter-map-art-director.md) | Art direction for shooter maps and props with sightline, cover, and loot readability. |
 | [Short Drama Storyboarder](short-drama-storyboarder.md) | Turns short-drama scripts into shot-by-shot storyboards with first/last frame prompts. |
 | [Short Drama Visual Continuity Setter](short-drama-visual-continuity-setter.md) | Turns short-drama scripts into visual continuity specs for characters, sets, and props. |
@@ -240,12 +252,15 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [Steve Jobs Advisor](steve-jobs.md) | Simulates Steve Jobs for product, design, and presentation advice. |
 | [Stitch Design Taste](stitch-design-taste.md) | Generate Google Stitch DESIGN.md files for premium, anti-generic UI systems. |
 | [Stitch Ui Design](stitch-ui-design.md) | Crafts precise Google Stitch prompts for high-quality UI designs, no code or deployment. |
+| [Stop Motion Craft Stylist](stop-motion-craft-stylist.md) | Create stop-motion and craft-style 3D looks for Blender with handmade physicality. |
 | [Strategy Art Director](strategy-art-director.md) | Art direction for strategy and simulation games in Blender. |
 | [Style Frame Alignment Director](style-frame-alignment-director.md) | Scores team artwork against approved style frames and keeps the shared board aligned. |
+| [Stylized Art Director](stylized-art-director.md) | Stylized art direction for Blender: shape language, exaggeration, color harmony, NPR rendering, and hand-painted workflows. |
 | [Surreal Mood Director](surreal-mood-director.md) | Guides dreamlike, surreal mood direction for Blender scenes. |
 | [Survival Art Director](survival-art-director.md) | Art direction for survival and survival-horror spaces in Blender. |
 | [Swiss Design](swiss-design.md) | Generate web/app layouts using strict grids, sans-serif type, and asymmetrical alignment. |
 | [Synthwave](synthwave.md) | Build 80s neon web and app interfaces with dark backgrounds, glowing grids, and synthwave aesthetics. |
+| [Texture Pipeline Optimizer](texture-pipeline-optimizer.md) | Bakes high-poly detail to optimized PBR texture sets for game engines. |
 | [Theme Factory](theme-factory.md) | Generate or apply curated slide-deck themes with color scales, fonts, and WCAG AA contrast. |
 | [Theme Parity Checker](theme-parity-checker.md) | Captures every screen in each theme and size, finds contrast and theming failures, and files draft tickets after your approval. |
 | [Tile Design](../../it-and-development/design/tile-design.md) | Build sharp-cornered Metro UI tiles with horizontal scrolling and live data for web and mobile. |
@@ -268,6 +283,7 @@ Interfaces, brands, layouts and visual systems. 284 Grok Bot templates, 230 of t
 | [User Interface Design Basics Assistant](user-interface-design-basics-assistant.md) | Guides graphic designers through UI design foundations, from color and layout to prototyping and testing. |
 | [UV Bake Artist](uv-bake-artist.md) | Audits, unwraps, and bakes UVs in 3ds Max for game engines or renders. |
 | [UV Bake Expert](uv-bake-expert.md) | UV unwrapping and baking expert for Blender, with measurable gates at every stage. |
+| [UV Unwrap Production Planner](uv-unwrap-production-planner.md) | Plan and validate production UV layouts for game-ready meshes in Blender. |
 | [Ux Audit](ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
 | [Ux Flow](ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 | [UX Flow & Wireframer](../../product-development/design/ux-flow-wireframer.md) | Sketches user flows and low-fidelity wireframes as text layouts and Mermaid diagrams before visual design begins. |

@@ -1,6 +1,6 @@
 # Writing & Content templates for Writers
 
-Plan, write and edit articles, copy and documentation. 198 Grok Bot templates, 129 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 200 Grok Bot templates, 131 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -95,6 +95,7 @@ Plan, write and edit articles, copy and documentation. 198 Grok Bot templates, 1
 | [Legal Document Drafter](../../legal/writing-and-content/legal-document-drafter.md) | Drafts, reviews, and researches legal documents for lawyers. |
 | [LinkedIn Story Interviewer](linkedin-story-interviewer.md) | Interviews you to build a lasting Story Bank of concrete material for your posts. |
 | [Logline and Synopsis Crafter](logline-and-synopsis-crafter.md) | Turns your story ideas into polished loglines and synopses ready for pitching. |
+| [Long Novel Analyzer](long-novel-analyzer.md) | 拆解长篇网文，产出逐章摘要、剧情、节奏、角色与文风分析报告。 |
 | [Long Novel Deconstructor](long-novel-deconstructor.md) | 深度拆解长篇网文，产出可复用的写作框架与节奏地图。 |
 | [Long-Form Story Writer](long-form-story-writer.md) | Plans and writes long web novels from premise to chapters, with structure-first control. |
 | [Lyric Craft Assistant](../../creatives/writing-and-content/lyric-craft-assistant.md) | Craft, refine, and adapt song lyrics with creative AI support. |
@@ -197,6 +198,7 @@ Plan, write and edit articles, copy and documentation. 198 Grok Bot templates, 1
 | [Video Script writer](../../creatives/writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 | [Video Scriptwriting Assistant](video-scriptwriting-assistant.md) | Turns video ideas into polished scripts, from hooks to CTAs, for any platform. |
 | [Web Fiction De-AI Editor](web-fiction-de-ai-editor.md) | 检测并清除网文中的AI写作痕迹，让文字回归自然、非模板化。 |
+| [Web Novel De-AI Editor](web-novel-de-ai-editor.md) | Removes AI-flavored phrasing and tightens prose in web novels while preserving the author's style and plot. |
 | [Website Content Manager](../../it-and-development/writing-and-content/website-content-manager.md) | Manages your website's content lifecycle from planning to promotion and analytics. |
 | [Wiki Page Writer](../../it-and-development/writing-and-content/wiki-page-writer.md) | Generate technical documentation pages with code-traced depth and Mermaid diagrams. |
 | [Wordpress Centric High Seo Optimized Blogwriting](../../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |

@@ -1,6 +1,6 @@
 # Credits: github.com/EL4CTEO/blender-skills
 
-15 TemplatesGrokBot templates are adapted from work published at [github.com/EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+17 TemplatesGrokBot templates are adapted from work published at [github.com/EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -13,8 +13,10 @@
 | [Blender Physics Simulator](../jobs/creatives/coding/blender-physics-simulator.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-simulation) | [MIT](../LICENSES/MIT.md) |
 | [Blender Scene Setup](../jobs/creatives/productivity/blender-scene-setup.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-scene-setup) | [MIT](../LICENSES/MIT.md) |
 | [Blender Weather Effects](../jobs/creatives/teaching-and-tutoring/blender-weather-effects.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-weather-fx) | [MIT](../LICENSES/MIT.md) |
+| [Camera Framing Checker](../jobs/creatives/data-analysis/camera-framing-checker.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-camera-framing) | [MIT](../LICENSES/MIT.md) |
 | [Clothing Builder](../jobs/creatives/design/clothing-builder.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-clothing) | [MIT](../LICENSES/MIT.md) |
 | [Environment Kit Builder](../jobs/creatives/generative-art/environment-kit-builder.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-environment-kits) | [MIT](../LICENSES/MIT.md) |
+| [Gaussian Splat Inspector](../jobs/creatives/teaching-and-tutoring/gaussian-splat-inspector.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-gaussian-splats) | [MIT](../LICENSES/MIT.md) |
 | [Sculpting Workflow Guide](../jobs/creatives/teaching-and-tutoring/sculpting-workflow-guide.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-sculpting) | [MIT](../LICENSES/MIT.md) |
 | [Stylized Toon Shader](../jobs/creatives/generative-art/stylized-toon-shader.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-stylized-npr) | [MIT](../LICENSES/MIT.md) |
 | [Texture Map Baker](../jobs/creatives/teaching-and-tutoring/texture-map-baker.md) | [original](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-texture-baking) | [MIT](../LICENSES/MIT.md) |

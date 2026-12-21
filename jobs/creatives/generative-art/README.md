@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 88 Grok Bot templates, 83 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 92 Grok Bot templates, 87 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,6 +19,7 @@ Make images, illustrations and artwork. 88 Grok Bot templates, 83 of them filed 
 | [Audio Mixer](audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
 | [Blender Asset Finisher](blender-asset-finisher.md) | Expert Blender modeling, sculpting, and asset finishing through Python or MCP, with professional checks. |
 | [Blender Lighting Composer](blender-lighting-composer.md) | Light, render, and composite Blender scenes with expert-level control and critique. |
+| [Blender Render Configurator](blender-render-configurator.md) | Configures Blender render settings and validates final output for portfolio, cinematic, and game asset renders. |
 | [Canva Automation](canva-automation.md) | Automate Canva design operations: create, export, organize, and autofill via Rube MCP. |
 | [Canvas Art Generator](canvas-design.md) | Generates original visual art and design philosophy as PNG or PDF files. |
 | [Character Sculptor](character-sculptor.md) | Sculpts realistic ZBrush characters and creatures with expert anatomy and detail workflow. |
@@ -50,6 +51,7 @@ Make images, illustrations and artwork. 88 Grok Bot templates, 83 of them filed 
 | [Marketing Image Producer](../../marketing/generative-art/marketing-image-producer.md) | Creates and optimizes marketing images — blog heroes, social graphics, banners, and product mockups. |
 | [Maya Lighting Supervisor](maya-lighting-supervisor.md) | Light and render Maya/Arnold shots with measurable, reference-driven decisions. |
 | [Meme Factory](meme-factory.md) | Generates memes from user requests using memegen.link with 100+ templates. |
+| [Meshy 3D Asset Generator](meshy-3d-asset-generator.md) | Generates or retextures 3D assets with Meshy and brings them into Blender for review. |
 | [Modellix](modellix.md) | Generate images, videos, and speech via the Modellix CLI workflow. |
 | [Muapi Media](muapi-media.md) | Generate images and videos via MuAPI's async API with key protection, polling, and safe downloads. |
 | [Multi-Reference Composer](multi-reference-composer.md) | Composes one image from several reference pictures, each with one job. |
@@ -58,9 +60,11 @@ Make images, illustrations and artwork. 88 Grok Bot templates, 83 of them filed 
 | [Multimodal Stable Diffusion](multimodal-stable-diffusion.md) | Generate images from text prompts using Stable Diffusion models. |
 | [Novel Cover Designer](novel-cover-designer.md) | Generates professional web novel covers with title and author name from book details. |
 | [Orbit View Generator](orbit-view-generator.md) | Creates consistent multi-angle views of a subject from a single image. |
+| [Painterly Style Director](painterly-style-director.md) | Directs Blender renders toward watercolor or oil-painting looks with soft edges and pigment texture. |
 | [Patentfig](patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
 | [PATINA PBR Retexturer](patina-pbr-retexturer.md) | Repaint a 3D asset with PATINA PBR materials and render a before/after film. |
 | [Pet Sprite Sheet Creator](pet-sprite-sheet-creator.md) | Turns a text idea or reference photo into a ChatGPT or Codex pet sprite sheet and GIF. |
+| [Procedural Asset Generator](procedural-asset-generator.md) | Generates parametric 3D assets in Blender with Geometry Nodes for game-ready variation. |
 | [Product Shot Producer](product-shot-producer.md) | Turns real product photos into e-commerce packshots and lifestyle scenes with exact label fidelity. |
 | [Rayden Use](rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
 | [Reddit Post Card Generator](reddit-post-card-generator.md) | Renders user stories into realistic Reddit post cards for video overlays and social sharing. |

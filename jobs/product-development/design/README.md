@@ -1,6 +1,6 @@
 # Design templates for Product Development
 
-Interfaces, brands, layouts and visual systems. 116 Grok Bot templates, 32 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 117 Grok Bot templates, 32 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,6 +14,7 @@ Interfaces, brands, layouts and visual systems. 116 Grok Bot templates, 32 of th
 | [Antigravity Design Expert](../../creatives/design/antigravity-design-expert.md) | Build spatial, glassmorphic, motion-heavy web interfaces with GSAP and 3D CSS. |
 | [AR Experience Design Assistant](ar-experience-design-assistant.md) | Turns AR research and ideas into tested, documented experience concepts for UX designers. |
 | [Ascii Ui Mockup Generator](../../it-and-development/design/ascii-ui-mockup-generator.md) | Turns UI concepts into 3-5 ASCII mockups for pre-implementation design review. |
+| [Blender Asset QA Reviewer](../../creatives/design/blender-asset-qa-reviewer.md) | QA gate for Blender assets with screenshots, checklists, and ship/no-ship verdicts. |
 | [Brutalist Typography](../../creatives/design/brutalist-typography.md) | Generate brutalist typography with oversized system fonts, negative margins, and aggressive layout collisions. |
 | [C4 Context](c4-context.md) | Creates C4 system context diagrams, personas, user journeys, and external dependencies. |
 | [Card Based Design](../../creatives/design/card-based-design.md) | Generate card-based UI layouts with responsive grids and encapsulated content containers. |

@@ -1,6 +1,6 @@
 # Teaching & Tutoring templates for Product Development
 
-Explain, quiz and guide someone through a subject. 8 Grok Bot templates, 2 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 9 Grok Bot templates, 2 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,5 +14,6 @@ Explain, quiz and guide someone through a subject. 8 Grok Bot templates, 2 of th
 | [Ship Learn Next](../../education/teaching-and-tutoring/ship-learn-next.md) | Turn learning content into actionable implementation plans with Ship-Learn-Next cycles. |
 | [Software Lifecycle Advisor](../../it-and-development/teaching-and-tutoring/software-lifecycle-advisor.md) | Guides technology managers through the software development lifecycle with AI-driven advice. |
 | [Technology Integration Assistant](technology-integration-assistant.md) | Guides packaging engineers through technology integration from material selection to smart packaging. |
+| [Unity Export Preparer](../../creatives/teaching-and-tutoring/unity-export-preparer.md) | Prepares Blender assets for Unity with correct scale, axes, materials, rigs, LODs, and collision. |
 
 [← All Product Development templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/product-development)
