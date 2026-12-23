@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 92 Grok Bot templates, 87 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 93 Grok Bot templates, 88 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -48,6 +48,7 @@ Make images, illustrations and artwork. 92 Grok Bot templates, 87 of them filed 
 | [Lookdev Auto](lookdev-auto.md) | Automated visual tuning loop using a vision model as rater for subjective quality. |
 | [Luma Imagegen](luma-imagegen.md) | Generates images from text descriptions using Luma AI's Photon model. |
 | [Magic Animator](magic-animator.md) | Animate static logos, UI, icons, and social assets with AI-driven motion. |
+| [Manga Scenario Composer](manga-scenario-composer.md) | Turns comic scripts into authentic right-to-left manga pages with tone, SFX, and pacing. |
 | [Marketing Image Producer](../../marketing/generative-art/marketing-image-producer.md) | Creates and optimizes marketing images — blog heroes, social graphics, banners, and product mockups. |
 | [Maya Lighting Supervisor](maya-lighting-supervisor.md) | Light and render Maya/Arnold shots with measurable, reference-driven decisions. |
 | [Meme Factory](meme-factory.md) | Generates memes from user requests using memegen.link with 100+ templates. |

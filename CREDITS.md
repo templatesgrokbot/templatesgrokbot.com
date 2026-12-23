@@ -1,6 +1,6 @@
 # Credits
 
-4,605 of the 11,124 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
+4,635 of the 11,154 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
 
 Every adapted template also names its original (`adapted_from`) and its license (`source_license`) in its front matter, and links back here at the end of the file.
 
@@ -9,11 +9,11 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 1,845 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-sickn33-agentic-awesome-skills.md) |
 | [aitmpl.com](https://www.aitmpl.com) | 817 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md), [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/aitmpl-com.md) |
 | [github.com/bestagentkits/agency-skills](https://github.com/bestagentkits/agency-skills) | 306 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-bestagentkits-agency-skills.md) |
-| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 154 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-scenario-labs-skills.md) |
+| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 167 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-scenario-labs-skills.md) |
 | [github.com/OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) | 118 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-onewave-ai-claude-skills.md) |
 | [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) | 105 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-parcadei-continuous-claude-v3.md) |
+| [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 76 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-arjun988-blender-skills.md) |
 | [github.com/browser-act/skills](https://github.com/browser-act/skills) | 72 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-browser-act-skills.md) |
-| [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 70 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-arjun988-blender-skills.md) |
 | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 68 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-elementalsouls-claude-bughunter.md) |
 | [collectivebrain.de](https://collectivebrain.de) | 61 | [see the original](LICENSES/README.md) | [list](credits/collectivebrain-de.md) |
 | [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 55 | [MIT](LICENSES/MIT.md), [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-alirezarezvani-claude-skills.md) |
@@ -23,7 +23,7 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 43 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-zhaoxuya520-reverse-skill.md) |
 | [github.com/SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 40 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-snailsploit-claude-red.md) |
 | [github.com/michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | 36 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-michael-denyer-pstack-claude.md) |
-| [github.com/wshobson/agents](https://github.com/wshobson/agents) | 34 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-wshobson-agents.md) |
+| [github.com/wshobson/agents](https://github.com/wshobson/agents) | 35 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-wshobson-agents.md) |
 | [github.com/whyashthakker/agent-skills-marketing](https://github.com/whyashthakker/agent-skills-marketing) | 25 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-whyashthakker-agent-skills-marketing.md) |
 | [github.com/jonathimer/devmarketing-skills](https://github.com/jonathimer/devmarketing-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-jonathimer-devmarketing-skills.md) |
 | [github.com/LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-lambdatest-agent-skills.md) |
@@ -31,14 +31,14 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 23 | [CC BY 4.0](LICENSES/CC-BY-4.0.md), [MIT](LICENSES/MIT.md) | [list](credits/github-com-coreyhaines31-marketingskills.md) |
 | [github.com/huggingface/skills](https://github.com/huggingface/skills) | 22 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-huggingface-skills.md) |
 | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 20 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-addyosmani-agent-skills.md) |
+| [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) | 20 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-davepoon-buildwithclaude.md) |
 | [github.com/amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) | 18 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-amelnagdy-delegate-skills.md) |
 | [github.com/backnotprop/pstack](https://github.com/backnotprop/pstack) | 18 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-backnotprop-pstack.md) |
 | [github.com/EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) | 17 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-el4cteo-blender-skills.md) |
+| [github.com/Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) | 15 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-ar9av-obsidian-wiki.md) |
 | [github.com/bitjaru/styleseed](https://github.com/bitjaru/styleseed) | 15 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-bitjaru-styleseed.md) |
-| [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) | 15 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-davepoon-buildwithclaude.md) |
 | [github.com/AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 12 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-agricidaniel-claude-seo.md) |
 | [github.com/alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 12 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-alchaincyf-nuwa-skill.md) |
-| [github.com/Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) | 12 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-ar9av-obsidian-wiki.md) |
 | [github.com/Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 12 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-orchestra-research-ai-research-skills.md) |
 | [github.com/zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | 12 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-zenstory-ai-drama-skills.md) |
 | [github.com/zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) | 12 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-zenstory-ai-oh-story-claudecode.md) |
@@ -78,6 +78,7 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/longbridge/skills](https://github.com/longbridge/skills) | 3 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-longbridge-skills.md) |
 | [github.com/maxbaluev/accreted-intelligence](https://github.com/maxbaluev/accreted-intelligence) | 3 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-maxbaluev-accreted-intelligence.md) |
 | [github.com/MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop) | 3 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-mohamedabdallah-14-unslop.md) |
+| [github.com/oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | 3 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-oil-oil-oil-ui.md) |
 | [github.com/vostride/agent-qa](https://github.com/vostride/agent-qa) | 3 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-vostride-agent-qa.md) |
 | [github.com/whatiskadudoing/fp-ts-skills](https://github.com/whatiskadudoing/fp-ts-skills) | 3 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-whatiskadudoing-fp-ts-skills.md) |
 | [github.com/amElnagdy/review-skills](https://github.com/amElnagdy/review-skills) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-amelnagdy-review-skills.md) |
@@ -87,7 +88,6 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/mattpocock/skills](https://github.com/mattpocock/skills) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-mattpocock-skills.md) |
 | [github.com/muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-muratcankoylan-agent-skills-for-context-engineering.md) |
 | [github.com/obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 2 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-obsidianmd-obsidian-skills.md) |
-| [github.com/oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | 2 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-oil-oil-oil-ui.md) |
 | [github.com/playbookTV/rayden-ui-design-skill](https://github.com/playbookTV/rayden-ui-design-skill) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-playbooktv-rayden-ui-design-skill.md) |
 | [github.com/Shpigford/skills](https://github.com/Shpigford/skills) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-shpigford-skills.md) |
 | [github.com/supabase/agent-skills](https://github.com/supabase/agent-skills) | 2 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-supabase-agent-skills.md) |
@@ -112,6 +112,7 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-conorbronsdon-avoid-ai-writing.md) |
 | [github.com/dmno-dev/varlock](https://github.com/dmno-dev/varlock) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-dmno-dev-varlock.md) |
 | [github.com/ejentum/ejentum-mcp](https://github.com/ejentum/ejentum-mcp) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-ejentum-ejentum-mcp.md) |
+| [github.com/erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 1 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-erkamyaman-unslop-anything.md) |
 | [github.com/Forward-Future/loop-library](https://github.com/Forward-Future/loop-library) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-forward-future-loop-library.md) |
 | [github.com/fullstackcrew-alpha/privacy-mask](https://github.com/fullstackcrew-alpha/privacy-mask) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-fullstackcrew-alpha-privacy-mask.md) |
 | [github.com/go-rod/rod](https://github.com/go-rod/rod) | 1 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-go-rod-rod.md) |

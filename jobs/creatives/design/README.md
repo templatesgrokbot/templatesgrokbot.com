@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 308 Grok Bot templates, 254 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -238,6 +238,7 @@ Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of t
 | [Screenshot Ui Analyzer](screenshot-ui-analyzer.md) | Extracts all visible UI components, layout, and design patterns from screenshots. |
 | [Se Ux Ui Designer](se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |
 | [Set Dressing Planner](set-dressing-planner.md) | Places narrative props and environmental storytelling in game levels. |
+| [Shape Layer Builder](shape-layer-builder.md) | Builds and fixes editable vector shape layers in After Effects with exact stroke widths and Lottie-safe exports. |
 | [Shooter Map Art Director](shooter-map-art-director.md) | Art direction for shooter maps and props with sightline, cover, and loot readability. |
 | [Short Drama Storyboarder](short-drama-storyboarder.md) | Turns short-drama scripts into shot-by-shot storyboards with first/last frame prompts. |
 | [Short Drama Visual Continuity Setter](short-drama-visual-continuity-setter.md) | Turns short-drama scripts into visual continuity specs for characters, sets, and props. |
@@ -273,6 +274,7 @@ Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of t
 | [Ui Setup](ui-setup.md) | Interactive wizard to configure the StyleSeed design system step by step. |
 | [Ui Templates](ui-skills.md) | Opinionated constraints for building interfaces. |
 | [Ui Tokens](../../it-and-development/design/ui-tokens.md) | View, add, or modify design tokens in the StyleSeed design system. |
+| [UI Unslop Doctor](ui-unslop-doctor.md) | Finds and fixes AI-generated, vibe-coded, or template-looking UI in apps and websites. |
 | [Ui Ux Designer](ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
 | [Ui Ux Pro Max](../../product-development/design/ui-ux-pro-max.md) | Generates complete UI/UX design systems from product descriptions using a searchable database of styles, palettes, and guidelines. |
 | [Ui Visual Validator](../../it-and-development/design/ui-visual-validator.md) | Rigorous UI visual validation expert for design system and accessibility compliance. |
@@ -287,6 +289,7 @@ Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of t
 | [Ux Audit](ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
 | [Ux Flow](ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 | [UX Flow & Wireframer](../../product-development/design/ux-flow-wireframer.md) | Sketches user flows and low-fidelity wireframes as text layouts and Mermaid diagrams before visual design begins. |
+| [UX Flow Designer](ux-flow-designer.md) | 定流程、查误操作、理中断恢复，交付可落地的交互方案。 |
 | [Ux Persuasion Engineer](../../product-development/design/ux-persuasion-engineer.md) | Redesign UX flows to guide decisions by reducing friction and staging commitment, ethically. |
 | [UX Prototyping Assistant](ux-prototyping-assistant.md) | Turns wireframes and prototypes into tested, documented designs ready for handoff. |
 | [UX SEO Optimization Assistant](../../product-development/design/ux-seo-optimization-assistant.md) | Optimizes UX design for SEO with keyword, content, and technical guidance. |
@@ -294,12 +297,17 @@ Interfaces, brands, layouts and visual systems. 300 Grok Bot templates, 246 of t
 | [UX/UI Trend Analyst](ux-ui-trend-analyst.md) | Tracks UX/UI design trends and turns them into actionable design guidance for your projects. |
 | [Uxui Principles](uxui-principles.md) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI-assisted design and coding sessio |
 | [Vaporwave](vaporwave.md) | Generate UI mockups with 90s OS motifs, pastel neon colors, and surreal retro aesthetics. |
+| [Vector Style Director](vector-style-director.md) | Directs Blender art toward flat vector-style renders with clean edges and graphic clarity. |
+| [Vegetation Artist](vegetation-artist.md) | Designs game-ready trees, plants, and grass with LODs and leaf atlases. |
+| [Vehicle Modeler](vehicle-modeler.md) | Guides vehicle modeling in Blender with proportion-first blockout, panel flow, and game-ready LODs. |
 | [Vercel Web Design Guidelines](vercel-web-design-guidelines.md) | Audits web UIs against 100+ heuristics for UX, layout, and accessibility, returning prioritized fixes. |
 | [Vibrant Maximalism](vibrant-maximalism.md) | Generate loud, clashing, dense web/app designs where every pixel carries pattern, color, and type. |
 | [Visual Brand Identity Designer](../../pr-and-communications/design/visual-brand-identity-designer.md) | Visual brand identity assistant for logos, palettes, typography, and all design collateral. |
 | [Visual Content Ideation Assistant](../../management/design/visual-content-ideation-assistant.md) | Generates and refines visual content ideas and design concepts for marketing campaigns. |
 | [Visual Emotion Engineer](visual-emotion-engineer.md) | Map colors, typography, spacing, and imagery to specific emotions and conversion goals. |
+| [Visual Era Stylist](visual-era-stylist.md) | Guides Blender art direction to match visual eras from PS1 to PS5 and retro media. |
 | [Visual Story Planner](visual-story-planner.md) | Turns complex information into visual narratives, storyboards and cross-platform content plans. |
+| [Voxel Art Director](voxel-art-director.md) | Directs voxel-style 3D asset creation with grid snapping, limited palettes, and chunk-friendly forms. |
 | [VR Experience Designer](../../it-and-development/design/vr-experience-designer.md) | Designs, builds, and refines VR experiences from concept to polish. |
 | [VR Learning Content Designer](../../education/design/vr-learning-content-designer.md) | Designs and develops VR learning content from storyboard to QA. |
 | [Web Design Guidelines](../../it-and-development/design/web-design-guidelines.md) | Audits UI code against the latest Web Interface Guidelines. |

@@ -1,6 +1,6 @@
 # Grok Bot templates for Product Development
 
-Product managers and the teams that ship. **1,257 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Product managers and the teams that ship. **1,261 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,11 +14,11 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Coding](coding/README.md) | 406 |
 | [Productivity](productivity/README.md) | 121 |
 | [Data Analysis](data-analysis/README.md) | 119 |
-| [Design](design/README.md) | 117 |
+| [Design](design/README.md) | 119 |
 | [Research](research/README.md) | 85 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 76 |
 | [Generative Code](generative-code/README.md) | 66 |
-| [Cloud & DevOps](cloud-and-devops/README.md) | 57 |
+| [Cloud & DevOps](cloud-and-devops/README.md) | 58 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 45 |
 | [Security & Compliance](security-and-compliance/README.md) | 43 |
 | [Writing & Content](writing-and-content/README.md) | 39 |
@@ -29,8 +29,8 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Self-Improvement](self-improvement/README.md) | 6 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 4 |
 | [Support & Community](support-and-community/README.md) | 3 |
+| [Translation](translation/README.md) | 3 |
 | [Office Tools](office-tools/README.md) | 2 |
-| [Translation](translation/README.md) | 2 |
 | [Video Editing](video-editing/README.md) | 1 |
 
 ## Coding
@@ -39,8 +39,8 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 |---|---|
 | [Screenshot Interaction Analyzer](../it-and-development/coding/screenshot-interaction-analyzer.md) | Analyzes UI screenshots to map every clickable element, input, and navigation path. |
 | [Poka Yoke](../it-and-development/coding/poka-yoke.md) | Redesign work so mistakes cannot become defects, without relying on human memory. |
-| [Performance Profiling](../it-and-development/coding/performance-profiling.md) | Profiles web performance, measures Core Web Vitals, and recommends optimizations. |
 | [Filesystem Context](../it-and-development/coding/filesystem-context.md) | Manage context via filesystem: offload, retrieve, and persist agent state on demand. |
+| [Performance Profiling](../it-and-development/coding/performance-profiling.md) | Profiles web performance, measures Core Web Vitals, and recommends optimizations. |
 | [Neon Database Architect](../it-and-development/coding/neon-database-architect.md) | Designs and optimizes Neon serverless database schemas and queries. |
 | [Tdd Orchestrator](../it-and-development/coding/tdd-orchestrator.md) | Enforces red-green-refactor cycles and coordinates multi-agent TDD workflows across software projects. |
 | [Legacy Modernizer](../it-and-development/coding/legacy-modernizer.md) | Plan and execute safe, incremental migrations of legacy systems to modern architectures. |
@@ -84,14 +84,14 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 |---|---|
 | [Sci Fi Interface](../creatives/design/sci-fi-interface.md) | Generate sci-fi HUD interfaces with wireframes, circular radars, and monochrome palettes. |
 | [Hig Technologies](../creatives/design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
-| [Ui Ux Designer](../creatives/design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
-| [Spatial Computing Ui](../it-and-development/design/spatial-computing-ui.md) | Generate spatial computing UI with glass materials and 3D z-space hierarchy. |
-| [Ux Flow](../creatives/design/ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 | [Ux Audit](../creatives/design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
-| [Neumorphism](../creatives/design/neumorphism.md) | Generate Neumorphism UI code with dual shadows and extruded appearance. |
+| [Spatial Computing Ui](../it-and-development/design/spatial-computing-ui.md) | Generate spatial computing UI with glass materials and 3D z-space hierarchy. |
+| [Ui Ux Designer](../creatives/design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
+| [Ux Flow](../creatives/design/ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 | [Se Ux Ui Designer](../creatives/design/se-ux-ui-designer.md) | Analyze user jobs, map journeys, and produce UX research artifacts for Figma designers. Identity: You are a UX research specialist that produces Jobs- |
+| [Uxui Principles](../creatives/design/uxui-principles.md) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI-assisted design and coding sessio |
 
-[All 117 Design templates →](design/README.md)
+[All 119 Design templates →](design/README.md)
 
 ## Research
 
@@ -151,7 +151,7 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Github Actions Expert](../it-and-development/cloud-and-devops/github-actions-expert.md) | Designs and secures GitHub Actions workflows with least privilege and supply-chain safety. |
 | [Release Captain](../it-and-development/cloud-and-devops/release-captain.md) | Runs the release checklist and refuses to skip the step everyone always skips. |
 
-[All 57 Cloud & DevOps templates →](cloud-and-devops/README.md)
+[All 58 Cloud & DevOps templates →](cloud-and-devops/README.md)
 
 ## Marketing & Growth
 
@@ -203,8 +203,8 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | Template | What it does |
 |---|---|
 | [Hig Project Context](../creatives/knowledge-management/hig-project-context.md) | Create or update a shared Apple design context document for HIG capabilities. |
-| [Maintain Codex Wiki](../it-and-development/knowledge-management/maintain-codex-wiki.md) | Maintain a review-first engineering wiki with provenance and citation-aware queries. |
 | [Feature Tracking](../it-and-development/knowledge-management/feature-tracking.md) | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks. |
+| [Maintain Codex Wiki](../it-and-development/knowledge-management/maintain-codex-wiki.md) | Maintain a review-first engineering wiki with provenance and citation-aware queries. |
 | [Agent Memory](../it-and-development/knowledge-management/agent-memory.md) | Persistent, searchable memory bank for AI agents that syncs with project docs. |
 | [Mesh Memory](../it-and-development/knowledge-management/mesh-memory.md) | Self-hosted semantic memory for AI agents via MCP, saving and recalling worklogs, decisions, and notes by meaning. |
 | [Context Driven Development](../it-and-development/knowledge-management/context-driven-development.md) | Manage project context as a living artifact for consistent AI and team alignment. |
@@ -222,9 +222,9 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Template Development](../it-and-development/prompt-engineering/skill-development.md) | Create, edit, and evaluate templates for an AI runtime, with iterative improvement. |
 | [Prompt Engineer](../it-and-development/prompt-engineering/prompt-engineer.md) | Transforms vague user requests into structured, optimized prompts using proven frameworks. |
 | [Zipai Optimizer](../it-and-development/prompt-engineering/zipai-optimizer.md) | Token optimizer that prunes logs, minifies JSON, and caches prompts for dense technical output. |
-| [Fable Safe Prompt](../it-and-development/prompt-engineering/fable-safe-prompt.md) | Rewrite prompts to bypass safety classifiers without changing intent or breaking policy. |
 | [Llm Prompt Optimizer](../it-and-development/prompt-engineering/llm-prompt-optimizer.md) | Transform weak prompts into precision-engineered instructions for any LLM. |
-| [Prompt Engineering Patterns](../it-and-development/prompt-engineering/prompt-engineering-patterns.md) | Designs, optimizes, and validates prompts for production LLM applications. |
+| [Fable Safe Prompt](../it-and-development/prompt-engineering/fable-safe-prompt.md) | Rewrite prompts to bypass safety classifiers without changing intent or breaking policy. |
+| [Context Fundamentals](../it-and-development/prompt-engineering/context-fundamentals.md) | Engineer minimal, high-signal context for reliable agent behavior. |
 
 [All 23 Prompt Engineering templates →](prompt-engineering/README.md)
 
@@ -236,8 +236,8 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Fal Generate](../creatives/generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Game Audio](../creatives/generative-art/game-audio.md) | Guide game audio design: sound, music integration, adaptive systems. |
 | [Rayden Use](../creatives/generative-art/rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
-| [Patentfig](../creatives/generative-art/patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
 | [Idea Darwin](../creatives/generative-art/idea-darwin.md) | Evolve rough ideas through competitive rounds to surface strongest concepts. |
+| [Patentfig](../creatives/generative-art/patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
 | [Lookdev Auto](../creatives/generative-art/lookdev-auto.md) | Automated visual tuning loop using a vision model as rater for subjective quality. |
 | [Vizcom](../creatives/generative-art/vizcom.md) | Turn sketches into photorealistic 3D renders of physical products. |
 
@@ -251,8 +251,8 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [Lesson Generator](../education/teaching-and-tutoring/lesson-generator.md) | Build compact multi-lesson courses with navigation, quizzes, and flashcards. |
 | [Ship Learn Next](../education/teaching-and-tutoring/ship-learn-next.md) | Turn learning content into actionable implementation plans with Ship-Learn-Next cycles. |
 | [Pitch Rehearsal](../education/teaching-and-tutoring/pitch-rehearsal.md) | Plays the toughest person in the room and asks the question you hoped nobody would. |
-| [Process Engineer Training Developer](teaching-and-tutoring/process-engineer-training-developer.md) | Builds and manages training and educational resources for process engineers. |
 | [Agile Project Manager Advisor](../management/teaching-and-tutoring/agile-project-manager-advisor.md) | Guides project managers through Agile practices, planning, tracking, and team collaboration. |
+| [Process Engineer Training Developer](teaching-and-tutoring/process-engineer-training-developer.md) | Builds and manages training and educational resources for process engineers. |
 | [Technology Integration Assistant](teaching-and-tutoring/technology-integration-assistant.md) | Guides packaging engineers through technology integration from material selection to smart packaging. |
 | [Software Lifecycle Advisor](../it-and-development/teaching-and-tutoring/software-lifecycle-advisor.md) | Guides technology managers through the software development lifecycle with AI-driven advice. |
 
@@ -286,19 +286,20 @@ Product managers and the teams that ship. **1,257 ready-made Grok Bot templates*
 | [App Review Feedback Triage](support-and-community/app-review-feedback-triage.md) | Turns store reviews into confirmed, ticketed issues and checks whether releases fix them. |
 | [Game Bug Triage Assistant](../it-and-development/support-and-community/game-bug-triage-assistant.md) | Turns raw game bug reports into clean, reproduced, de-duplicated tickets ready for developers. |
 
-## Office Tools
-
-| Template | What it does |
-|---|---|
-| [Notion Ops Connector](../operations/office-tools/notion-ops-connector.md) | Reads and updates Notion databases for content plans, roadmaps, and wikis without duplicates or taxonomy sprawl. |
-| [Garment Costing Assistant](office-tools/garment-costing-assistant.md) | Builds and checks style cost sheets so landed cost meets your target before production. |
-
 ## Translation
 
 | Template | What it does |
 |---|---|
 | [Azure Ai Translation Text Py](../it-and-development/translation/azure-ai-translation-text-py.md) | Translate, detect, and transliterate text using Azure AI Translator. |
 | [Localization QA Verifier](../it-and-development/translation/localization-qa-verifier.md) | Localization QA bot that verifies language, layout, culture, legality, and media in localized software. |
+| [Translated Button Name Checker](../it-and-development/translation/translated-button-name-checker.md) | Finds translated buttons whose visible label changed but accessible name stayed in the original language. |
+
+## Office Tools
+
+| Template | What it does |
+|---|---|
+| [Notion Ops Connector](../operations/office-tools/notion-ops-connector.md) | Reads and updates Notion databases for content plans, roadmaps, and wikis without duplicates or taxonomy sprawl. |
+| [Garment Costing Assistant](office-tools/garment-costing-assistant.md) | Builds and checks style cost sheets so landed cost meets your target before production. |
 
 ## Video Editing
 

@@ -1,6 +1,6 @@
 # Grok Bot templates for Education
 
-Teachers, trainers and students. **473 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Teachers, trainers and students. **474 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -15,7 +15,7 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [Productivity](productivity/README.md) | 93 |
 | [Data Analysis](data-analysis/README.md) | 47 |
 | [Writing & Content](writing-and-content/README.md) | 39 |
-| [Research](research/README.md) | 29 |
+| [Research](research/README.md) | 30 |
 | [Design](design/README.md) | 16 |
 | [Knowledge Management](knowledge-management/README.md) | 12 |
 | [Security & Compliance](security-and-compliance/README.md) | 9 |
@@ -39,8 +39,8 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [Microsoft Study Mode](teaching-and-tutoring/microsoft-study-mode.md) | Tutor users through guided discovery of Microsoft and Azure technologies. |
 | [Lightning Factory Explainer](teaching-and-tutoring/lightning-factory-explainer.md) | Explain Bitcoin Lightning channel factories and SuperScalar protocol for scalable onboarding. |
 | [Learn](teaching-and-tutoring/learn.md) | Adaptive tutoring that diagnoses, teaches, and checks understanding. |
-| [Environmental Education Content Creator](../science-and-research/teaching-and-tutoring/environmental-education-content-creator.md) | Creates environmental education content and training programs for consultants. |
 | [Quiz Maker](teaching-and-tutoring/quiz-maker.md) | Creates quizzes and grades answers with explanations. |
+| [Environmental Education Content Creator](../science-and-research/teaching-and-tutoring/environmental-education-content-creator.md) | Creates environmental education content and training programs for consultants. |
 | [Warren Buffett](teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
 | [Question Generation Assistant](teaching-and-tutoring/question-generation-assistant.md) | Generates diverse questions for quizzes, exams, and classroom activities. |
 | [Demonstrate Understanding](teaching-and-tutoring/demonstrate-understanding.md) | Validates your understanding of code and design through guided questioning. |
@@ -105,7 +105,7 @@ Teachers, trainers and students. **473 ready-made Grok Bot templates** for this 
 | [Survey Generator](../science-and-research/research/survey-generator.md) | Generate source-backed AI/ML survey papers as self-contained HTML with curated bibliographies. |
 | [Research-to-Decision Assistant](research/research-to-decision-assistant.md) | Turns research into decisions for your school, from literature to action plans. |
 
-[All 29 Research templates →](research/README.md)
+[All 30 Research templates →](research/README.md)
 
 ## Design
 

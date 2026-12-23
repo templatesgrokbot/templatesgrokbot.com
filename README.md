@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/templates-11%2C124-0852A8?style=flat-square" alt="templates: 11,124">
+  <img src="https://img.shields.io/badge/templates-11%2C154-0852A8?style=flat-square" alt="templates: 11,154">
   <img src="https://img.shields.io/badge/job%20fields-21-E67E22?style=flat-square" alt="job fields: 21">
   <img src="https://img.shields.io/badge/kinds%20of%20work-27-1767C9?style=flat-square" alt="kinds of work: 27">
   <img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="license: MIT">
@@ -64,7 +64,7 @@ Every template is free to use. Each file ends with a link to its page on [templa
 
 <p align="center"><img src="assets/how-it-works.svg" alt="Describe your job, get matched templates, Grok Bot sets them up" width="100%"></p>
 
-Finding the right 11,124 templates by hand takes a while. The **[job plan](https://templatesgrokbot.com/for-my-job)** does it for you:
+Finding the right 11,154 templates by hand takes a while. The **[job plan](https://templatesgrokbot.com/for-my-job)** does it for you:
 
 - **Matched to your actual week.** Type your job title and describe what repeats. We turn that into tasks and search every template for them; templates that cover several of your tasks rank first.
 - **Grok Bot sets the agents up.** Paste one setup message, click *Authorize* and tell Grok Bot your job. It lists the templates, you pick, and it sets them up.
@@ -84,27 +84,27 @@ Every template is filed under its main job field, then by the kind of work it do
 
 | Job field | What it covers | Templates |
 |---|---|---:|
-| [Creatives](jobs/creatives/README.md) | Designers, artists and content creators. | 974 |
+| [Creatives](jobs/creatives/README.md) | Designers, artists and content creators. | 995 |
 | [Customer Support](jobs/customer-support/README.md) | Answering, routing and resolving customer requests. | 265 |
-| [Education](jobs/education/README.md) | Teachers, trainers and students. | 473 |
-| [Executives and Strategy](jobs/executives-and-strategy/README.md) | Leaders making decisions from the whole picture. | 858 |
+| [Education](jobs/education/README.md) | Teachers, trainers and students. | 474 |
+| [Executives and Strategy](jobs/executives-and-strategy/README.md) | Leaders making decisions from the whole picture. | 859 |
 | [Finance](jobs/finance/README.md) | Accounting, budgeting, analysis and risk. | 833 |
 | [Government](jobs/government/README.md) | Public services, policy and compliance. | 778 |
 | [Healthcare](jobs/healthcare/README.md) | Clinicians, care teams and health administrators. | 375 |
-| [Hospitality and Events](jobs/hospitality-and-events/README.md) | Hotels, venues, travel and event teams. | 312 |
-| [Human Resources](jobs/human-resources/README.md) | Recruiting, onboarding and people operations. | 566 |
+| [Hospitality and Events](jobs/hospitality-and-events/README.md) | Hotels, venues, travel and event teams. | 313 |
+| [Human Resources](jobs/human-resources/README.md) | Recruiting, onboarding and people operations. | 567 |
 | [Insurance](jobs/insurance/README.md) | Underwriting, claims and policy work. | 245 |
-| [IT and Development](jobs/it-and-development/README.md) | Engineers, DevOps, security and IT teams. | 3,792 |
+| [IT and Development](jobs/it-and-development/README.md) | Engineers, DevOps, security and IT teams. | 3,794 |
 | [Legal](jobs/legal/README.md) | Contracts, research, compliance and review. | 510 |
-| [Management](jobs/management/README.md) | Team leads and project managers. | 1,026 |
-| [Marketing](jobs/marketing/README.md) | Campaigns, SEO, content and growth. | 1,245 |
-| [Operations](jobs/operations/README.md) | Processes, logistics and the systems that run a business. | 2,130 |
+| [Management](jobs/management/README.md) | Team leads and project managers. | 1,027 |
+| [Marketing](jobs/marketing/README.md) | Campaigns, SEO, content and growth. | 1,246 |
+| [Operations](jobs/operations/README.md) | Processes, logistics and the systems that run a business. | 2,131 |
 | [PR and Communications](jobs/pr-and-communications/README.md) | Press, internal comms and reputation. | 326 |
-| [Product Development](jobs/product-development/README.md) | Product managers and the teams that ship. | 1,257 |
+| [Product Development](jobs/product-development/README.md) | Product managers and the teams that ship. | 1,261 |
 | [Real Estate and Construction](jobs/real-estate-and-construction/README.md) | Property, building and site work. | 399 |
 | [Sales](jobs/sales/README.md) | Prospecting, pipeline and closing. | 584 |
-| [Science and Research](jobs/science-and-research/README.md) | Scientists, analysts and academic researchers. | 952 |
-| [Writers](jobs/writers/README.md) | Authors, copywriters, editors and journalists. | 392 |
+| [Science and Research](jobs/science-and-research/README.md) | Scientists, analysts and academic researchers. | 953 |
+| [Writers](jobs/writers/README.md) | Authors, copywriters, editors and journalists. | 395 |
 
 <p align="center"><img src="assets/screenshots/jobs.png" alt="Job fields on templatesgrokbot.com" width="49%">
   <img src="assets/screenshots/template.png" alt="A template page on templatesgrokbot.com" width="49%"></p>
@@ -115,18 +115,18 @@ The folders are organised by job; on the website you can also browse every kind 
 
 | Kind of work | What it covers | Templates |
 |---|---|---:|
-| [Data Analysis](https://templatesgrokbot.com/topics/data-analysis) | Clean, query, chart and explain data. | 3,876 |
-| [Research](https://templatesgrokbot.com/topics/research) | Find sources, compare evidence and summarise what is known. | 2,764 |
-| [Productivity](https://templatesgrokbot.com/topics/productivity) | Plan, prioritise and clear the recurring admin. | 2,551 |
-| [Writing & Content](https://templatesgrokbot.com/topics/writing-and-content) | Plan, write and edit articles, copy and documentation. | 2,492 |
-| [Coding](https://templatesgrokbot.com/topics/coding) | Write, review, test and debug software. | 2,070 |
+| [Data Analysis](https://templatesgrokbot.com/topics/data-analysis) | Clean, query, chart and explain data. | 3,880 |
+| [Research](https://templatesgrokbot.com/topics/research) | Find sources, compare evidence and summarise what is known. | 2,766 |
+| [Productivity](https://templatesgrokbot.com/topics/productivity) | Plan, prioritise and clear the recurring admin. | 2,556 |
+| [Writing & Content](https://templatesgrokbot.com/topics/writing-and-content) | Plan, write and edit articles, copy and documentation. | 2,494 |
+| [Coding](https://templatesgrokbot.com/topics/coding) | Write, review, test and debug software. | 2,074 |
 | [Office Tools](https://templatesgrokbot.com/topics/office-tools) | Spreadsheets, documents, slides, email and calendars. | 1,413 |
-| [Security & Compliance](https://templatesgrokbot.com/topics/security-and-compliance) | Authorised security testing, audits and regulatory work. | 1,317 |
-| [Cloud & DevOps](https://templatesgrokbot.com/topics/cloud-and-devops) | Infrastructure, deployments, monitoring and incident response. | 1,205 |
-| [Teaching & Tutoring](https://templatesgrokbot.com/topics/teaching-and-tutoring) | Explain, quiz and guide someone through a subject. | 1,102 |
-| [Marketing & Growth](https://templatesgrokbot.com/topics/marketing-and-growth) | Campaigns, ads, conversion and launch plans. | 808 |
-| [Knowledge Management](https://templatesgrokbot.com/topics/knowledge-management) | Notes, documents, PDFs and knowledge bases kept in order. | 806 |
-| [Design](https://templatesgrokbot.com/topics/design) | Interfaces, brands, layouts and visual systems. | 696 |
+| [Security & Compliance](https://templatesgrokbot.com/topics/security-and-compliance) | Authorised security testing, audits and regulatory work. | 1,318 |
+| [Cloud & DevOps](https://templatesgrokbot.com/topics/cloud-and-devops) | Infrastructure, deployments, monitoring and incident response. | 1,206 |
+| [Teaching & Tutoring](https://templatesgrokbot.com/topics/teaching-and-tutoring) | Explain, quiz and guide someone through a subject. | 1,109 |
+| [Marketing & Growth](https://templatesgrokbot.com/topics/marketing-and-growth) | Campaigns, ads, conversion and launch plans. | 810 |
+| [Knowledge Management](https://templatesgrokbot.com/topics/knowledge-management) | Notes, documents, PDFs and knowledge bases kept in order. | 809 |
+| [Design](https://templatesgrokbot.com/topics/design) | Interfaces, brands, layouts and visual systems. | 705 |
 | [Generative AI and LLM](https://templatesgrokbot.com/topics/generative-ai-and-llm) | Work with language models, agents and their plumbing. | 694 |
 | [Generative Code](https://templatesgrokbot.com/topics/generative-code) | Scaffold apps, components and whole projects from a brief. | 512 |
 | [Sales & Negotiation](https://templatesgrokbot.com/topics/sales-and-negotiation) | Prospecting, outreach, proposals and negotiating terms. | 418 |
@@ -134,10 +134,10 @@ The folders are organised by job; on the website you can also browse every kind 
 | [Social Media](https://templatesgrokbot.com/topics/social-media) | Plan, write and measure posts across networks. | 281 |
 | [Prompt Engineering](https://templatesgrokbot.com/topics/prompt-engineering) | Write, test and improve prompts and instructions. | 197 |
 | [Self-Improvement](https://templatesgrokbot.com/topics/self-improvement) | Coaching, learning, health and personal goals. | 164 |
-| [Generative Art](https://templatesgrokbot.com/topics/generative-art) | Make images, illustrations and artwork. | 156 |
-| [Video Editing](https://templatesgrokbot.com/topics/video-editing) | Cut, caption and polish video. | 85 |
-| [Generative Video](https://templatesgrokbot.com/topics/generative-video) | Produce video and animation from prompts and assets. | 84 |
-| [Translation](https://templatesgrokbot.com/topics/translation) | Translate and localise text and media. | 69 |
+| [Generative Art](https://templatesgrokbot.com/topics/generative-art) | Make images, illustrations and artwork. | 162 |
+| [Video Editing](https://templatesgrokbot.com/topics/video-editing) | Cut, caption and polish video. | 95 |
+| [Generative Video](https://templatesgrokbot.com/topics/generative-video) | Produce video and animation from prompts and assets. | 88 |
+| [Translation](https://templatesgrokbot.com/topics/translation) | Translate and localise text and media. | 70 |
 | [Speech-To-Text](https://templatesgrokbot.com/topics/speech-to-text) | Transcribe calls, meetings and recordings. | 46 |
 | [Text-To-Video](https://templatesgrokbot.com/topics/text-to-video) | Turn written scripts into finished video. | 39 |
 | [Text-To-Speech](https://templatesgrokbot.com/topics/text-to-speech) | Turn scripts into voiceovers and audio. | 32 |
@@ -198,23 +198,23 @@ TemplatesGrokBot is made by [Jeroen Erne](https://www.linkedin.com/in/jeroenerne
 
 **Not affiliated with xAI, Grok, or X.** Grok Bot is a product of xAI; we cannot control how it interprets a template, so review what a Bot does before you rely on it.
 
-**License.** TemplatesGrokBot's own work in this repository is under the [MIT License](LICENSE). 4,605 templates are adapted from work other people published: each of those files names its original (`adapted_from`) and license (`source_license`), ends with a credits line, and those terms still apply to it. **[All credits → CREDITS.md](CREDITS.md)** · [License texts](LICENSES/README.md). The largest sources:
+**License.** TemplatesGrokBot's own work in this repository is under the [MIT License](LICENSE). 4,635 templates are adapted from work other people published: each of those files names its original (`adapted_from`) and license (`source_license`), ends with a credits line, and those terms still apply to it. **[All credits → CREDITS.md](CREDITS.md)** · [License texts](LICENSES/README.md). The largest sources:
 
 | Source | Templates | License | Credits |
 |---|---:|---|---|
 | [github.com/sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 1,845 | CC BY 4.0 | [list](credits/github-com-sickn33-agentic-awesome-skills.md) |
 | [aitmpl.com](https://www.aitmpl.com) | 817 | MIT, CC BY 4.0, Apache-2.0 | [list](credits/aitmpl-com.md) |
 | [github.com/bestagentkits/agency-skills](https://github.com/bestagentkits/agency-skills) | 306 | MIT | [list](credits/github-com-bestagentkits-agency-skills.md) |
-| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 154 | MIT | [list](credits/github-com-scenario-labs-skills.md) |
+| [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills) | 167 | MIT | [list](credits/github-com-scenario-labs-skills.md) |
 | [github.com/OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) | 118 | MIT | [list](credits/github-com-onewave-ai-claude-skills.md) |
 | [github.com/parcadei/Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3) | 105 | MIT | [list](credits/github-com-parcadei-continuous-claude-v3.md) |
+| [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 76 | MIT | [list](credits/github-com-arjun988-blender-skills.md) |
 | [github.com/browser-act/skills](https://github.com/browser-act/skills) | 72 | MIT, CC BY 4.0 | [list](credits/github-com-browser-act-skills.md) |
-| [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills) | 70 | MIT | [list](credits/github-com-arjun988-blender-skills.md) |
 | [github.com/elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 68 | MIT | [list](credits/github-com-elementalsouls-claude-bughunter.md) |
 | [collectivebrain.de](https://collectivebrain.de) | 61 | see the original | [list](credits/collectivebrain-de.md) |
 | [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 55 | MIT, CC BY 4.0 | [list](credits/github-com-alirezarezvani-claude-skills.md) |
 | [github.com/claude-office-skills/skills](https://github.com/claude-office-skills/skills) | 52 | MIT | [list](credits/github-com-claude-office-skills-skills.md) |
 
-…and 148 more in [CREDITS.md](CREDITS.md). Thank you to everyone who published the work these templates build on.
+…and 149 more in [CREDITS.md](CREDITS.md). Thank you to everyone who published the work these templates build on.
 
-<p align="center"><a href="https://templatesgrokbot.com"><img src="https://img.shields.io/badge/Browse%20all%2011%2C124%20templates-templatesgrokbot.com-E67E22?style=for-the-badge" alt="Browse all templates on templatesgrokbot.com"></a></p>
+<p align="center"><a href="https://templatesgrokbot.com"><img src="https://img.shields.io/badge/Browse%20all%2011%2C154%20templates-templatesgrokbot.com-E67E22?style=for-the-badge" alt="Browse all templates on templatesgrokbot.com"></a></p>

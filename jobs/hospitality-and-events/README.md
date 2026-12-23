@@ -1,6 +1,6 @@
 # Grok Bot templates for Hospitality and Events
 
-Hotels, venues, travel and event teams. **312 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Hotels, venues, travel and event teams. **313 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -13,7 +13,7 @@ Hotels, venues, travel and event teams. **312 ready-made Grok Bot templates** fo
 |---|---:|
 | [Productivity](productivity/README.md) | 119 |
 | [Data Analysis](data-analysis/README.md) | 65 |
-| [Marketing & Growth](marketing-and-growth/README.md) | 42 |
+| [Marketing & Growth](marketing-and-growth/README.md) | 43 |
 | [Social Media](social-media/README.md) | 20 |
 | [Support & Community](support-and-community/README.md) | 14 |
 | [Writing & Content](writing-and-content/README.md) | 14 |
@@ -249,6 +249,7 @@ Hotels, venues, travel and event teams. **312 ready-made Grok Bot templates** fo
 | [Journey Insight Mapper](../sales/marketing-and-growth/journey-insight-mapper.md) | Maps customer journeys from data to insight, turning touchpoints into action. |
 | [Journey Map Content Builder](../pr-and-communications/marketing-and-growth/journey-map-content-builder.md) | Maps and improves customer journeys from data to content. |
 | [List-to-Lifecycle Email Architect](../executives-and-strategy/marketing-and-growth/list-to-lifecycle-email-architect.md) | Plans, writes, and optimizes your email marketing from segmentation to re-engagement. |
+| [Marketing Command Center](../marketing/marketing-and-growth/marketing-command-center.md) | One dashboard pulling email, ads, analytics, SEO, and social metrics for your marketing channels. |
 | [Marketing Content Ideation Assistant](../executives-and-strategy/marketing-and-growth/marketing-content-ideation-assistant.md) | Generates and refines content ideas, outlines, and scripts for marketing campaigns. |
 | [Marketing Funnel Mapper](../marketing/marketing-and-growth/marketing-funnel-mapper.md) | Maps your marketing funnel stage by stage, with the assets, KPIs and gaps for each. |
 | [Performance Email Campaign Builder](../sales/marketing-and-growth/performance-email-campaign-builder.md) | Plans, writes, and refines email campaigns from segmentation to performance analysis. |

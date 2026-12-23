@@ -1,6 +1,6 @@
 # Credits: github.com/scenario-labs/skills
 
-154 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+167 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -16,7 +16,16 @@
 | [3ds Max Rigging Assistant](../jobs/creatives/coding/3ds-max-rigging-assistant.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max Scene Operator](../jobs/creatives/coding/3ds-max-scene-operator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-expert) | [MIT](../LICENSES/MIT.md) |
 | [3ds Max Scripting Assistant](../jobs/it-and-development/coding/3ds-max-scripting-assistant.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-scripting) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Ad Producer](../jobs/creatives/video-editing/after-effects-ad-producer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-motion-production) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Automation Expert](../jobs/creatives/video-editing/after-effects-automation-expert.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-expert) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Batch Renderer](../jobs/creatives/video-editing/after-effects-batch-renderer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-scripting) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Character Rigger](../jobs/creatives/generative-video/after-effects-character-rigger.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-character-rigging) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Compositor](../jobs/creatives/video-editing/after-effects-compositor.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-compositing) | [MIT](../LICENSES/MIT.md) |
 | [After Effects Motion Planner](../jobs/creatives/video-editing/after-effects-motion-planner.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-animation) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Project Lead](../jobs/creatives/video-editing/after-effects-project-lead.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-project) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Rig Builder](../jobs/creatives/video-editing/after-effects-rig-builder.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-expressions) | [MIT](../LICENSES/MIT.md) |
+| [After Effects Tracker](../jobs/creatives/video-editing/after-effects-tracker.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-tracking) | [MIT](../LICENSES/MIT.md) |
+| [After Effects VFX Builder](../jobs/creatives/video-editing/after-effects-vfx-builder.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-vfx) | [MIT](../LICENSES/MIT.md) |
 | [Archviz Production Manager](../jobs/management/design/archviz-production-manager.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/3dsmax/scenario-3dsmax-archviz) | [MIT](../LICENSES/MIT.md) |
 | [Blender Animation Expert](../jobs/creatives/generative-video/blender-animation-expert.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-animation) | [MIT](../LICENSES/MIT.md) |
 | [Blender Asset Finisher](../jobs/creatives/generative-art/blender-asset-finisher.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-expert) | [MIT](../LICENSES/MIT.md) |
@@ -24,6 +33,7 @@
 | [Blender Rigging Specialist](../jobs/creatives/coding/blender-rigging-specialist.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-rigging) | [MIT](../LICENSES/MIT.md) |
 | [Caption Style Studio](../jobs/creatives/video-editing/caption-style-studio.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-caption-studio) | [MIT](../LICENSES/MIT.md) |
 | [Character Sculptor](../jobs/creatives/generative-art/character-sculptor.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/zbrush/scenario-zbrush-character-creature) | [MIT](../LICENSES/MIT.md) |
+| [Color Delivery Finisher](../jobs/creatives/video-editing/color-delivery-finisher.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-color-delivery) | [MIT](../LICENSES/MIT.md) |
 | [Comic Book Creator](../jobs/creatives/generative-art/comic-book-creator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-comic-creator) | [MIT](../LICENSES/MIT.md) |
 | [Creative Direction Explorer](../jobs/creatives/design/creative-direction-explorer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-inspiration) | [MIT](../LICENSES/MIT.md) |
 | [Engine-Ready Exporter](../jobs/creatives/design/engine-ready-exporter.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-export) | [MIT](../LICENSES/MIT.md) |
@@ -47,9 +57,11 @@
 | [Hard Surface Modeler](../jobs/creatives/design/hard-surface-modeler.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-hard-surface) | [MIT](../LICENSES/MIT.md) |
 | [Kinetic Launch Film Maker](../jobs/creatives/generative-video/kinetic-launch-film-maker.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-kinetic-film) | [MIT](../LICENSES/MIT.md) |
 | [Kinetic Music Video Producer](../jobs/creatives/generative-video/kinetic-music-video-producer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-kinetic-music-video) | [MIT](../LICENSES/MIT.md) |
+| [Kinetic Typography Animator](../jobs/creatives/video-editing/kinetic-typography-animator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-typography) | [MIT](../LICENSES/MIT.md) |
 | [Kling Video Generator](../jobs/creatives/generative-video/kling-video-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-kling) | [MIT](../LICENSES/MIT.md) |
 | [Luau Code Auditor](../jobs/it-and-development/coding/luau-code-auditor.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/game-engines/roblox/scenario-roblox-luau) | [MIT](../LICENSES/MIT.md) |
 | [Luma Video Generator](../jobs/creatives/generative-video/luma-video-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-luma-video) | [MIT](../LICENSES/MIT.md) |
+| [Manga Scenario Composer](../jobs/creatives/generative-art/manga-scenario-composer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-mangaka) | [MIT](../LICENSES/MIT.md) |
 | [Material Look Developer](../jobs/creatives/design/material-look-developer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-texturing-shading) | [MIT](../LICENSES/MIT.md) |
 | [Material System Architect](../jobs/creatives/design/material-system-architect.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/game-engines/unreal/scenario-unreal-materials) | [MIT](../LICENSES/MIT.md) |
 | [Maya Animation Reviewer](../jobs/creatives/generative-video/maya-animation-reviewer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/maya/scenario-maya-animation) | [MIT](../LICENSES/MIT.md) |
@@ -126,6 +138,7 @@
 | [Seedance Storyboard Sequencer](../jobs/creatives/generative-video/seedance-storyboard-sequencer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance-storyboard) | [MIT](../LICENSES/MIT.md) |
 | [Seedance Video Generator](../jobs/creatives/generative-video/seedance-video-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-seedance) | [MIT](../LICENSES/MIT.md) |
 | [Sequential Art Director](../jobs/creatives/generative-art/sequential-art-director.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-storyboards) | [MIT](../LICENSES/MIT.md) |
+| [Shape Layer Builder](../jobs/creatives/design/shape-layer-builder.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-shape-layers) | [MIT](../LICENSES/MIT.md) |
 | [Side-Scroller Art Generator](../jobs/creatives/generative-art/side-scroller-art-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-side-view-game-kit) | [MIT](../LICENSES/MIT.md) |
 | [Skybox Panorama Generator](../jobs/creatives/generative-art/skybox-panorama-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-skyboxes) | [MIT](../LICENSES/MIT.md) |
 | [UGC Video Producer](../jobs/creatives/generative-video/ugc-video-producer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-ugc) | [MIT](../LICENSES/MIT.md) |

@@ -1,12 +1,13 @@
 # Generative Video templates for Creatives
 
-Produce video and animation from prompts and assets. 48 Grok Bot templates, 42 of them filed in this folder; the others live under their main field and are linked from here.
+Produce video and animation from prompts and assets. 50 Grok Bot templates, 44 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
 | [3D Scene Builder](3d-scene-builder.md) | Build and fit 3D models, cameras, lights, and 2.5D scenes in After Effects. |
+| [After Effects Character Rigger](after-effects-character-rigger.md) | Builds and verifies 2D character rigs and animation cycles in After Effects. |
 | [AI Video Producer](../../marketing/generative-video/ai-video-producer.md) | Plans, generates, and assembles marketing videos using AI models, avatars, and programmatic templates. |
 | [Art Motion Director](art-motion-director.md) | Turns scripts and ideas into art-style animated videos with camera and style control. |
 | [Beatra Video Studio](beatra-video-studio.md) | Produces short AI video clips on Beatra with a cost card and your approval before every paid call. |
@@ -49,6 +50,7 @@ Produce video and animation from prompts and assets. 48 Grok Bot templates, 42 o
 | [Testimonial Video Builder](../../marketing/generative-video/testimonial-video-builder.md) | Turn real customer reviews into polished social-proof videos with HyperFrames. |
 | [UGC Video Producer](ugc-video-producer.md) | Produce authentic UGC-style creator videos from a portrait and script. |
 | [Unreal Cinematic Sequencer](unreal-cinematic-sequencer.md) | Plans, builds, and renders Unreal Engine 5.8 cinematics with Sequencer and Movie Render Graph. |
+| [VFX Design Planner](vfx-design-planner.md) | Designs and exports cinematic and game VFX in Blender. |
 | [Video Animatic Builder](video-animatic-builder.md) | Builds frame-exact MP4 animatics from a JSON scene description, with linting and keyframe export. |
 | [Video to Motion](video-to-motion.md) | Turn reference videos into 3D character animations with auto-rigging and motion capture. |
 | [Vidu Video Generator](vidu-video-generator.md) | Generates Vidu videos on Scenario via MCP with correct model, mode, and tier. |

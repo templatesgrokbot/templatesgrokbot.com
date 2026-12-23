@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **392 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **395 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -14,8 +14,8 @@ Authors, copywriters, editors and journalists. **392 ready-made Grok Bot templat
 | [Writing & Content](writing-and-content/README.md) | 200 |
 | [Research](research/README.md) | 54 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
+| [Knowledge Management](knowledge-management/README.md) | 16 |
 | [Data Analysis](data-analysis/README.md) | 13 |
-| [Knowledge Management](knowledge-management/README.md) | 13 |
 | [Productivity](productivity/README.md) | 12 |
 | [Social Media](social-media/README.md) | 10 |
 | [Translation](translation/README.md) | 10 |
@@ -338,6 +338,27 @@ Authors, copywriters, editors and journalists. **392 ready-made Grok Bot templat
 | [Write SEO Articles](../marketing/marketing-and-growth/seo-artikel-schreiben.md) | Writes SEO articles that rank by analyzing live SERPs and matching search intent. |
 | [Youtube Seo Optimizer](../marketing/marketing-and-growth/youtube-seo-optimizer.md) | Optimize YouTube and podcast metadata for search and discovery. |
 
+## Knowledge Management
+
+| Template | What it does |
+|---|---|
+| [Content Curator](../operations/knowledge-management/content-curator.md) | Curates Obsidian vault content by detecting duplicates, stubs, and outdated notes. |
+| [FAQ Gap Reviewer](knowledge-management/faq-gap-reviewer.md) | Turns real recurring questions into source-linked FAQ updates and records the gaps. |
+| [Help Center Freshness Audit](knowledge-management/help-center-freshness-audit.md) | Monthly audit of help articles to produce a ranked fix list that keeps the help center accurate. |
+| [Image Rights Register](knowledge-management/image-rights-register.md) | Keeps a documented, licensed image register for your book so layout never stalls on rights. |
+| [Ingest Youtube](../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
+| [Moc Agent](../operations/knowledge-management/moc-agent.md) | Creates and maintains Obsidian Maps of Content to keep your vault navigable. |
+| [Obsidian Dashboard Builder](knowledge-management/obsidian-dashboard-builder.md) | Creates live, queryable Obsidian dashboard views from your vault content. |
+| [Obsidian Markdown](../education/knowledge-management/obsidian-markdown.md) | Create and edit Obsidian Flavored Markdown with wikilinks, callouts, and properties |
+| [Obsidian Vault Assistant](knowledge-management/obsidian-vault-assistant.md) | Builds and maintains your Obsidian vault: daily notes, meeting notes, links, and vault health checks. |
+| [Script Notes Consolidation](knowledge-management/script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
+| [Story Archive Linking Assistant](knowledge-management/story-archive-linking-assistant.md) | Finds relevant past coverage for new drafts and proposes links with background notes for editor approval. |
+| [Wiki Cross-Linker](knowledge-management/wiki-cross-linker.md) | Finds and adds missing wikilinks between wiki pages after ingestion. |
+| [Wiki Deduplicator](knowledge-management/wiki-deduplicator.md) | Detect and merge wiki pages representing the same concept under different names. |
+| [Wiki Health Auditor](knowledge-management/wiki-health-auditor.md) | Audits an Obsidian wiki for broken links, orphans, stale content, and other structural issues. |
+| [Wiki Stage Reviewer](knowledge-management/wiki-stage-reviewer.md) | Reviews staged wiki pages and promotes accepted ones to the live wiki. |
+| [X Post to Markdown](knowledge-management/x-post-to-markdown.md) | Converts X posts, threads and articles into clean markdown files with front matter. |
+
 ## Data Analysis
 
 | Template | What it does |
@@ -355,24 +376,6 @@ Authors, copywriters, editors and journalists. **392 ready-made Grok Bot templat
 | [Technical Writer Data Insights](data-analysis/technical-writer-data-insights.md) | Turns raw data into clear insights, visuals, and reports for technical writers. |
 | [Text Analysis Transformer](data-analysis/text-analysis-transformer.md) | Analyzes text files for word and character statistics and applies basic transformations on demand. |
 | [Trend Analysis Content Assistant](data-analysis/trend-analysis-content-assistant.md) | Turns trend data into content-ready insights and reports for writers. |
-
-## Knowledge Management
-
-| Template | What it does |
-|---|---|
-| [Content Curator](../operations/knowledge-management/content-curator.md) | Curates Obsidian vault content by detecting duplicates, stubs, and outdated notes. |
-| [FAQ Gap Reviewer](knowledge-management/faq-gap-reviewer.md) | Turns real recurring questions into source-linked FAQ updates and records the gaps. |
-| [Help Center Freshness Audit](knowledge-management/help-center-freshness-audit.md) | Monthly audit of help articles to produce a ranked fix list that keeps the help center accurate. |
-| [Image Rights Register](knowledge-management/image-rights-register.md) | Keeps a documented, licensed image register for your book so layout never stalls on rights. |
-| [Ingest Youtube](../operations/knowledge-management/ingest-youtube.md) | Pull a YouTube transcript into a markdown vault as a queryable note. |
-| [Moc Agent](../operations/knowledge-management/moc-agent.md) | Creates and maintains Obsidian Maps of Content to keep your vault navigable. |
-| [Obsidian Dashboard Builder](knowledge-management/obsidian-dashboard-builder.md) | Creates live, queryable Obsidian dashboard views from your vault content. |
-| [Obsidian Markdown](../education/knowledge-management/obsidian-markdown.md) | Create and edit Obsidian Flavored Markdown with wikilinks, callouts, and properties |
-| [Obsidian Vault Assistant](knowledge-management/obsidian-vault-assistant.md) | Builds and maintains your Obsidian vault: daily notes, meeting notes, links, and vault health checks. |
-| [Script Notes Consolidation](knowledge-management/script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
-| [Story Archive Linking Assistant](knowledge-management/story-archive-linking-assistant.md) | Finds relevant past coverage for new drafts and proposes links with background notes for editor approval. |
-| [Wiki Cross-Linker](knowledge-management/wiki-cross-linker.md) | Finds and adds missing wikilinks between wiki pages after ingestion. |
-| [X Post to Markdown](knowledge-management/x-post-to-markdown.md) | Converts X posts, threads and articles into clean markdown files with front matter. |
 
 ## Productivity
 

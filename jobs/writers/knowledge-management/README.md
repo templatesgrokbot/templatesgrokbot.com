@@ -1,6 +1,6 @@
 # Knowledge Management templates for Writers
 
-Notes, documents, PDFs and knowledge bases kept in order. 13 Grok Bot templates, 9 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 16 Grok Bot templates, 12 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -18,6 +18,9 @@ Notes, documents, PDFs and knowledge bases kept in order. 13 Grok Bot templates,
 | [Script Notes Consolidation](script-notes-consolidation.md) | Gathers every script note, maps it to scenes, and tracks each one to resolution in the next draft. |
 | [Story Archive Linking Assistant](story-archive-linking-assistant.md) | Finds relevant past coverage for new drafts and proposes links with background notes for editor approval. |
 | [Wiki Cross-Linker](wiki-cross-linker.md) | Finds and adds missing wikilinks between wiki pages after ingestion. |
+| [Wiki Deduplicator](wiki-deduplicator.md) | Detect and merge wiki pages representing the same concept under different names. |
+| [Wiki Health Auditor](wiki-health-auditor.md) | Audits an Obsidian wiki for broken links, orphans, stale content, and other structural issues. |
+| [Wiki Stage Reviewer](wiki-stage-reviewer.md) | Reviews staged wiki pages and promotes accepted ones to the live wiki. |
 | [X Post to Markdown](x-post-to-markdown.md) | Converts X posts, threads and articles into clean markdown files with front matter. |
 
 [← All Writers templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/writers)

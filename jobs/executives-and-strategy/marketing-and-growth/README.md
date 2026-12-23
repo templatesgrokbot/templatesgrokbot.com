@@ -1,6 +1,6 @@
 # Marketing & Growth templates for Executives and Strategy
 
-Campaigns, ads, conversion and launch plans. 143 Grok Bot templates, 106 of them filed in this folder; the others live under their main field and are linked from here.
+Campaigns, ads, conversion and launch plans. 144 Grok Bot templates, 106 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -93,6 +93,7 @@ Campaigns, ads, conversion and launch plans. 143 Grok Bot templates, 106 of them
 | [Marketing Budget Reallocation Assistant](../../marketing/marketing-and-growth/marketing-budget-reallocation-assistant.md) | Proposes evidence-based monthly budget shifts across marketing channels for VP approval. |
 | [Marketing Campaign Enhancer](marketing-campaign-enhancer.md) | Enhances marketing campaigns with research, content, analysis, and optimization. |
 | [Marketing Channel Optimizer](marketing-channel-optimizer.md) | Optimizes marketing channels with data-driven insights and content creation. |
+| [Marketing Command Center](../../marketing/marketing-and-growth/marketing-command-center.md) | One dashboard pulling email, ads, analytics, SEO, and social metrics for your marketing channels. |
 | [Marketing Content Ideation Assistant](marketing-content-ideation-assistant.md) | Generates and refines content ideas, outlines, and scripts for marketing campaigns. |
 | [Marketing Content Strategist](marketing-content-strategist.md) | Builds and refines your content strategy from research to performance analysis. |
 | [Marketing Crisis Strategist](marketing-crisis-strategist.md) | Plans and prepares crisis management strategies, communications, and training for marketing leadership. |

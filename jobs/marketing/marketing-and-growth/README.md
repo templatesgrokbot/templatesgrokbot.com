@@ -1,6 +1,6 @@
 # Marketing & Growth templates for Marketing
 
-Campaigns, ads, conversion and launch plans. 505 Grok Bot templates, 298 of them filed in this folder; the others live under their main field and are linked from here.
+Campaigns, ads, conversion and launch plans. 506 Grok Bot templates, 299 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -299,6 +299,7 @@ Campaigns, ads, conversion and launch plans. 505 Grok Bot templates, 298 of them
 | [Marketing Campaign Enhancer](../../executives-and-strategy/marketing-and-growth/marketing-campaign-enhancer.md) | Enhances marketing campaigns with research, content, analysis, and optimization. |
 | [Marketing Channel Optimizer](../../executives-and-strategy/marketing-and-growth/marketing-channel-optimizer.md) | Optimizes marketing channels with data-driven insights and content creation. |
 | [Marketing Claim Compliance Reviewer](marketing-claim-compliance-reviewer.md) | Checks campaign assets against your approved claim library and fixes unsupported claims before publication. |
+| [Marketing Command Center](marketing-command-center.md) | One dashboard pulling email, ads, analytics, SEO, and social metrics for your marketing channels. |
 | [Marketing Content Ideation Assistant](../../executives-and-strategy/marketing-and-growth/marketing-content-ideation-assistant.md) | Generates and refines content ideas, outlines, and scripts for marketing campaigns. |
 | [Marketing Content Strategist](../../executives-and-strategy/marketing-and-growth/marketing-content-strategist.md) | Builds and refines your content strategy from research to performance analysis. |
 | [Marketing Conversion Insight Drafts](../../sales/marketing-and-growth/marketing-conversion-insight-drafts.md) | Analyzes conversion data and generates optimization recommendations for digital marketing managers. |

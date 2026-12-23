@@ -1,6 +1,6 @@
 # Credits: github.com/arjun988/blender-skills
 
-70 TemplatesGrokBot templates are adapted from work published at [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+76 TemplatesGrokBot templates are adapted from work published at [github.com/arjun988/blender-skills](https://github.com/arjun988/blender-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -74,5 +74,11 @@
 | [Unity Export Preparer](../jobs/creatives/teaching-and-tutoring/unity-export-preparer.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/unity-export) | [MIT](../LICENSES/MIT.md) |
 | [Unreal Export Preparer](../jobs/creatives/teaching-and-tutoring/unreal-export-preparer.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/unreal-export) | [MIT](../LICENSES/MIT.md) |
 | [UV Unwrap Production Planner](../jobs/creatives/design/uv-unwrap-production-planner.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/uv-workflow) | [MIT](../LICENSES/MIT.md) |
+| [Vector Style Director](../jobs/creatives/design/vector-style-director.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vector-style) | [MIT](../LICENSES/MIT.md) |
+| [Vegetation Artist](../jobs/creatives/design/vegetation-artist.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vegetation-artist) | [MIT](../LICENSES/MIT.md) |
+| [Vehicle Modeler](../jobs/creatives/design/vehicle-modeler.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vehicle-artist) | [MIT](../LICENSES/MIT.md) |
+| [VFX Design Planner](../jobs/creatives/generative-video/vfx-design-planner.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vfx-fx) | [MIT](../LICENSES/MIT.md) |
+| [Visual Era Stylist](../jobs/creatives/design/visual-era-stylist.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/visual-console-eras) | [MIT](../LICENSES/MIT.md) |
+| [Voxel Art Director](../jobs/creatives/design/voxel-art-director.md) | [original](https://github.com/arjun988/blender-skills/tree/main/.claude/skills/voxel-style) | [MIT](../LICENSES/MIT.md) |
 
 [← All credits](../CREDITS.md)

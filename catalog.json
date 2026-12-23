@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11124,
+ "count": 11154,
  "templates": [
   {
    "slug": "007",
@@ -2863,6 +2863,91 @@
    "url": "https://templatesgrokbot.com/bot/affiliate-tracking-health-monitor"
   },
   {
+   "slug": "after-effects-ad-producer",
+   "name": "After Effects Ad Producer",
+   "tagline": "Turns a commercial brief into an After Effects ad with beat-synced cuts, safe zones, and variants.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "marketing-and-growth",
+    "generative-video"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-ad-producer.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-ad-producer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-motion-production",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-automation-expert",
+   "name": "After Effects Automation Expert",
+   "tagline": "Inspects, changes, and renders Adobe After Effects projects safely via script.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "coding"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-automation-expert.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-automation-expert",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-expert",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-batch-renderer",
+   "name": "After Effects Batch Renderer",
+   "tagline": "Builds After Effects versions from data, renders them, and reports failures.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "productivity"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-batch-renderer.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-batch-renderer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-scripting",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-character-rigger",
+   "name": "After Effects Character Rigger",
+   "tagline": "Builds and verifies 2D character rigs and animation cycles in After Effects.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video"
+   ],
+   "path": "jobs/creatives/generative-video/after-effects-character-rigger.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-character-rigger",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-character-rigging",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-compositor",
+   "name": "After Effects Compositor",
+   "tagline": "Keys, mattes, and composites in After Effects, measured and integrated.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-compositor.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-compositor",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-compositing",
+   "source_license": "MIT"
+  },
+  {
    "slug": "after-effects-motion-planner",
    "name": "After Effects Motion Planner",
    "tagline": "Plans and judges After Effects keyframe animation in frames and measured eases.",
@@ -2877,6 +2962,73 @@
    "path": "jobs/creatives/video-editing/after-effects-motion-planner.md",
    "url": "https://templatesgrokbot.com/bot/after-effects-motion-planner",
    "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-animation",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-project-lead",
+   "name": "After Effects Project Lead",
+   "tagline": "Audits, cleans, and hands off After Effects projects so they open and render anywhere.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "productivity"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-project-lead.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-project-lead",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-project",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-rig-builder",
+   "name": "After Effects Rig Builder",
+   "tagline": "Builds and verifies After Effects expression rigs that survive edits.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "coding"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-rig-builder.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-rig-builder",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-expressions",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-tracker",
+   "name": "After Effects Tracker",
+   "tagline": "Tracks, stabilizes, and matchmoves footage in After Effects with pixel-level proof.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-tracker",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-tracking",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "after-effects-vfx-builder",
+   "name": "After Effects VFX Builder",
+   "tagline": "Builds After Effects VFX with built-in tools: glow, sparks, bursts, embers, smoke, flame, shockwaves, rays, lightning, heat haze, and lens finish.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/video-editing/after-effects-vfx-builder.md",
+   "url": "https://templatesgrokbot.com/bot/after-effects-vfx-builder",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-vfx",
    "source_license": "MIT"
   },
   {
@@ -23528,6 +23680,25 @@
    "url": "https://templatesgrokbot.com/bot/change-rollout-planner"
   },
   {
+   "slug": "change-safety-auditor",
+   "name": "Change Safety Auditor",
+   "tagline": "Audit Kubernetes changes for risk before they land.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "operations",
+    "product-development"
+   ],
+   "topics": [
+    "cloud-and-devops",
+    "security-and-compliance"
+   ],
+   "path": "jobs/it-and-development/cloud-and-devops/change-safety-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/change-safety-auditor",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/change-safety",
+   "source_license": "MIT"
+  },
+  {
    "slug": "change-training-session-planner",
    "name": "Change Training Session Planner",
    "tagline": "Plans and tracks training so every affected person is trained before go-live.",
@@ -30599,6 +30770,22 @@
    ],
    "path": "jobs/creatives/video-editing/color-correction-guidance-assistant.md",
    "url": "https://templatesgrokbot.com/bot/color-correction-guidance-assistant"
+  },
+  {
+   "slug": "color-delivery-finisher",
+   "name": "Color Delivery Finisher",
+   "tagline": "Delivers After Effects color-managed masters and web files with verified numbers.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing"
+   ],
+   "path": "jobs/creatives/video-editing/color-delivery-finisher.md",
+   "url": "https://templatesgrokbot.com/bot/color-delivery-finisher",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-color-delivery",
+   "source_license": "MIT"
   },
   {
    "slug": "color-palette-extractor",
@@ -67768,6 +67955,22 @@
    "url": "https://templatesgrokbot.com/bot/forecast-backtest-and-refresh"
   },
   {
+   "slug": "forecast-backtest-auditor",
+   "name": "Forecast Backtest Auditor",
+   "tagline": "Audits two forecast runs on matched cases to see if MAE changes are real.",
+   "category": "engineering",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/science-and-research/data-analysis/forecast-backtest-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/forecast-backtest-auditor",
+   "adapted_from": "https://github.com/wshobson/agents/tree/main/plugins/quantitative-trading/skills/forecast-audit",
+   "source_license": "MIT"
+  },
+  {
    "slug": "forecast-builder-with-approvals",
    "name": "Forecast Builder with Approvals",
    "tagline": "Builds, checks, and updates sales forecasts from your data, with approval before any action.",
@@ -77277,6 +77480,22 @@
    ],
    "path": "jobs/human-resources/data-analysis/hiring-funnel-adverse-impact-monitor.md",
    "url": "https://templatesgrokbot.com/bot/hiring-funnel-adverse-impact-monitor"
+  },
+  {
+   "slug": "hiring-manager-finder",
+   "name": "Hiring Manager Finder",
+   "tagline": "Find the hiring manager, recruiter, and referral contacts for one job posting, with evidence and outreach drafts.",
+   "category": "research",
+   "jobs": [
+    "education"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/education/research/hiring-manager-finder.md",
+   "url": "https://templatesgrokbot.com/bot/hiring-manager-finder",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/apify-find-hiring-manager",
+   "source_license": "MIT"
   },
   {
    "slug": "hiring-plan-budget-forecaster",
@@ -89066,6 +89285,23 @@
    "url": "https://templatesgrokbot.com/bot/kinetic-type-readability-check"
   },
   {
+   "slug": "kinetic-typography-animator",
+   "name": "Kinetic Typography Animator",
+   "tagline": "Animates text in After Effects with frame-accurate timing and readable motion.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "video-editing",
+    "generative-video"
+   ],
+   "path": "jobs/creatives/video-editing/kinetic-typography-animator.md",
+   "url": "https://templatesgrokbot.com/bot/kinetic-typography-animator",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-typography",
+   "source_license": "MIT"
+  },
+  {
    "slug": "kitchen-temperature-log-monitor",
    "name": "Kitchen Temperature Log Monitor",
    "tagline": "Keeps fridge, freezer and hot-holding temperature records complete and flags out-of-range readings for action.",
@@ -98268,6 +98504,24 @@
    "source_license": "MIT"
   },
   {
+   "slug": "manga-scenario-composer",
+   "name": "Manga Scenario Composer",
+   "tagline": "Turns comic scripts into authentic right-to-left manga pages with tone, SFX, and pacing.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "design",
+    "writing-and-content"
+   ],
+   "path": "jobs/creatives/generative-art/manga-scenario-composer.md",
+   "url": "https://templatesgrokbot.com/bot/manga-scenario-composer",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/scenario-mangaka",
+   "source_license": "MIT"
+  },
+  {
    "slug": "manifest",
    "name": "Manifest",
    "tagline": "Installs and configures the Manifest observability plugin for AI agents.",
@@ -99628,6 +99882,27 @@
    ],
    "path": "jobs/marketing/marketing-and-growth/marketing-claim-compliance-reviewer.md",
    "url": "https://templatesgrokbot.com/bot/marketing-claim-compliance-reviewer"
+  },
+  {
+   "slug": "marketing-command-center",
+   "name": "Marketing Command Center",
+   "tagline": "One dashboard pulling email, ads, analytics, SEO, and social metrics for your marketing channels.",
+   "category": "marketing",
+   "jobs": [
+    "marketing",
+    "management",
+    "executives-and-strategy",
+    "hospitality-and-events"
+   ],
+   "topics": [
+    "marketing-and-growth",
+    "data-analysis",
+    "productivity"
+   ],
+   "path": "jobs/marketing/marketing-and-growth/marketing-command-center.md",
+   "url": "https://templatesgrokbot.com/bot/marketing-command-center",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/claude-ops/skills/ops-marketing",
+   "source_license": "MIT"
   },
   {
    "slug": "marketing-content-creator",
@@ -151780,6 +152055,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "shape-layer-builder",
+   "name": "Shape Layer Builder",
+   "tagline": "Builds and fixes editable vector shape layers in After Effects with exact stroke widths and Lottie-safe exports.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/shape-layer-builder.md",
+   "url": "https://templatesgrokbot.com/bot/shape-layer-builder",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-shape-layers",
+   "source_license": "MIT"
+  },
+  {
    "slug": "shared-drive-cleanup-assistant",
    "name": "Shared Drive Cleanup Assistant",
    "tagline": "Cleans up a shared drive by keeping one current version per document and archiving the rest.",
@@ -152790,6 +153082,22 @@
    ],
    "path": "jobs/human-resources/sales-and-negotiation/silver-medalist-rediscovery.md",
    "url": "https://templatesgrokbot.com/bot/silver-medalist-rediscovery"
+  },
+  {
+   "slug": "similar-job-finder",
+   "name": "Similar Job Finder",
+   "tagline": "Find similar open jobs from one posting you love, verified on employer boards.",
+   "category": "research",
+   "jobs": [
+    "human-resources"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/human-resources/research/similar-job-finder.md",
+   "url": "https://templatesgrokbot.com/bot/similar-job-finder",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/apify-find-similar-jobs",
+   "source_license": "MIT"
   },
   {
    "slug": "similarity-review-assistant",
@@ -171758,6 +172066,24 @@
    "url": "https://templatesgrokbot.com/bot/transition-effects-advisor"
   },
   {
+   "slug": "translated-button-name-checker",
+   "name": "Translated Button Name Checker",
+   "tagline": "Finds translated buttons whose visible label changed but accessible name stayed in the original language.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "translation",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/translation/translated-button-name-checker.md",
+   "url": "https://templatesgrokbot.com/bot/translated-button-name-checker",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/check-translated-button-names",
+   "source_license": "MIT"
+  },
+  {
    "slug": "translation-assistant",
    "name": "Translation Assistant",
    "tagline": "Translates articles and documents between languages with quick, normal, and refined modes.",
@@ -173484,6 +173810,24 @@
    "url": "https://templatesgrokbot.com/bot/ui-tokens",
    "adapted_from": "https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-tokens",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "ui-unslop-doctor",
+   "name": "UI Unslop Doctor",
+   "tagline": "Finds and fixes AI-generated, vibe-coded, or template-looking UI in apps and websites.",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "product-development"
+   ],
+   "topics": [
+    "design",
+    "coding"
+   ],
+   "path": "jobs/creatives/design/ui-unslop-doctor.md",
+   "url": "https://templatesgrokbot.com/bot/ui-unslop-doctor",
+   "adapted_from": "https://github.com/erkamyaman/unslop-anything/tree/main/rust/app-cases/install-dir.out/skills-out/unslop-anything",
+   "source_license": "MIT"
   },
   {
    "slug": "ui-update",
@@ -175694,6 +176038,23 @@
    "adapted_from": "https://collectivebrain.de/en/skills/ux-flow-wireframer/"
   },
   {
+   "slug": "ux-flow-designer",
+   "name": "UX Flow Designer",
+   "tagline": "定流程、查误操作、理中断恢复，交付可落地的交互方案。",
+   "category": "creative",
+   "jobs": [
+    "creatives",
+    "product-development"
+   ],
+   "topics": [
+    "design"
+   ],
+   "path": "jobs/creatives/design/ux-flow-designer.md",
+   "url": "https://templatesgrokbot.com/bot/ux-flow-designer",
+   "adapted_from": "https://github.com/oil-oil/oil-ui/tree/main/skills/oil-ux",
+   "source_license": "MIT"
+  },
+  {
    "slug": "ux-foundation-architect",
    "name": "UX Foundation Architect",
    "tagline": "Turns your project spec into a CSS design system, layout framework and UX structure developers can build on.",
@@ -176263,6 +176624,42 @@
    "source_license": "MIT"
   },
   {
+   "slug": "vector-style-director",
+   "name": "Vector Style Director",
+   "tagline": "Directs Blender art toward flat vector-style renders with clean edges and graphic clarity.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/vector-style-director.md",
+   "url": "https://templatesgrokbot.com/bot/vector-style-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vector-style",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "vegetation-artist",
+   "name": "Vegetation Artist",
+   "tagline": "Designs game-ready trees, plants, and grass with LODs and leaf atlases.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/vegetation-artist.md",
+   "url": "https://templatesgrokbot.com/bot/vegetation-artist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vegetation-artist",
+   "source_license": "MIT"
+  },
+  {
    "slug": "vehicle-accident-claim-file",
    "name": "Vehicle Accident Claim File",
    "tagline": "Opens and completes accident claim files, gets them approved, and tracks repairs and downtime.",
@@ -176306,6 +176703,23 @@
    ],
    "path": "jobs/operations/data-analysis/vehicle-disposal-timing-advisor.md",
    "url": "https://templatesgrokbot.com/bot/vehicle-disposal-timing-advisor"
+  },
+  {
+   "slug": "vehicle-modeler",
+   "name": "Vehicle Modeler",
+   "tagline": "Guides vehicle modeling in Blender with proportion-first blockout, panel flow, and game-ready LODs.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/vehicle-modeler.md",
+   "url": "https://templatesgrokbot.com/bot/vehicle-modeler",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vehicle-artist",
+   "source_license": "MIT"
   },
   {
    "slug": "vehicle-replacement-planner",
@@ -177431,6 +177845,23 @@
    ],
    "path": "jobs/creatives/teaching-and-tutoring/vfx-concept-advisor.md",
    "url": "https://templatesgrokbot.com/bot/vfx-concept-advisor"
+  },
+  {
+   "slug": "vfx-design-planner",
+   "name": "VFX Design Planner",
+   "tagline": "Designs and exports cinematic and game VFX in Blender.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-video",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/generative-video/vfx-design-planner.md",
+   "url": "https://templatesgrokbot.com/bot/vfx-design-planner",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/vfx-fx",
+   "source_license": "MIT"
   },
   {
    "slug": "vfx-text-cursor-generator",
@@ -178625,6 +179056,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "visual-era-stylist",
+   "name": "Visual Era Stylist",
+   "tagline": "Guides Blender art direction to match visual eras from PS1 to PS5 and retro media.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/creatives/design/visual-era-stylist.md",
+   "url": "https://templatesgrokbot.com/bot/visual-era-stylist",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/visual-console-eras",
+   "source_license": "MIT"
+  },
+  {
    "slug": "visual-learning-materials-creator",
    "name": "Visual Learning Materials Creator",
    "tagline": "Turns lesson concepts into visual learning materials across formats for headteachers.",
@@ -179387,6 +179835,24 @@
    ],
    "path": "jobs/government/research/vote-prep-briefing-memo.md",
    "url": "https://templatesgrokbot.com/bot/vote-prep-briefing-memo"
+  },
+  {
+   "slug": "voxel-art-director",
+   "name": "Voxel Art Director",
+   "tagline": "Directs voxel-style 3D asset creation with grid snapping, limited palettes, and chunk-friendly forms.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "teaching-and-tutoring",
+    "generative-art"
+   ],
+   "path": "jobs/creatives/design/voxel-art-director.md",
+   "url": "https://templatesgrokbot.com/bot/voxel-art-director",
+   "adapted_from": "https://github.com/arjun988/blender-skills/tree/main/.claude/skills/voxel-style",
+   "source_license": "MIT"
   },
   {
    "slug": "vp-brand-positioning-studio",
@@ -182265,6 +182731,42 @@
    "source_license": "MIT"
   },
   {
+   "slug": "wiki-deduplicator",
+   "name": "Wiki Deduplicator",
+   "tagline": "Detect and merge wiki pages representing the same concept under different names.",
+   "category": "operations",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "knowledge-management",
+    "writing-and-content",
+    "data-analysis"
+   ],
+   "path": "jobs/writers/knowledge-management/wiki-deduplicator.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-deduplicator",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-dedup",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "wiki-health-auditor",
+   "name": "Wiki Health Auditor",
+   "tagline": "Audits an Obsidian wiki for broken links, orphans, stale content, and other structural issues.",
+   "category": "operations",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "knowledge-management",
+    "productivity",
+    "data-analysis"
+   ],
+   "path": "jobs/writers/knowledge-management/wiki-health-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-health-auditor",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-lint",
+   "source_license": "MIT"
+  },
+  {
    "slug": "wiki-knowledge-distiller",
    "name": "Wiki Knowledge Distiller",
    "tagline": "Distills documents, meetings, and voice notes into a linked Obsidian wiki.",
@@ -182355,6 +182857,23 @@
    "url": "https://templatesgrokbot.com/bot/wiki-researcher",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "wiki-stage-reviewer",
+   "name": "Wiki Stage Reviewer",
+   "tagline": "Reviews staged wiki pages and promotes accepted ones to the live wiki.",
+   "category": "operations",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "knowledge-management",
+    "productivity"
+   ],
+   "path": "jobs/writers/knowledge-management/wiki-stage-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/wiki-stage-reviewer",
+   "adapted_from": "https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-stage-commit",
+   "source_license": "MIT"
   },
   {
    "slug": "wiki-vitepress",

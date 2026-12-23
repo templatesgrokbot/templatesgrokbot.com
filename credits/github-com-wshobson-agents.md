@@ -1,6 +1,6 @@
 # Credits: github.com/wshobson/agents
 
-34 TemplatesGrokBot templates are adapted from work published at [github.com/wshobson/agents](https://github.com/wshobson/agents). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+35 TemplatesGrokBot templates are adapted from work published at [github.com/wshobson/agents](https://github.com/wshobson/agents). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -12,6 +12,7 @@
 | [Evaluation Harness Builder](../jobs/it-and-development/generative-ai-and-llm/evaluation-harness-builder.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/llm-finetuning/skills/eval-harness-first) | [MIT](../LICENSES/MIT.md) |
 | [File Format Converter](../jobs/it-and-development/office-tools/file-format-converter.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/file-conversion/skills/file-conversion) | [MIT](../LICENSES/MIT.md) |
 | [Fine-Tuning Method Router](../jobs/it-and-development/generative-ai-and-llm/fine-tuning-method-router.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/llm-finetuning/skills/finetuning-method-selection) | [MIT](../LICENSES/MIT.md) |
+| [Forecast Backtest Auditor](../jobs/science-and-research/data-analysis/forecast-backtest-auditor.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/quantitative-trading/skills/forecast-audit) | [MIT](../LICENSES/MIT.md) |
 | [Grounded Vault Keeper](../jobs/it-and-development/knowledge-management/grounded-vault-keeper.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/documentation-standards/skills/grounded-vault) | [MIT](../LICENSES/MIT.md) |
 | [HADS Document Assistant](../jobs/it-and-development/writing-and-content/hads-document-assistant.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/documentation-standards/skills/hads) | [MIT](../LICENSES/MIT.md) |
 | [Landing Page Designer](../jobs/creatives/design/landing-page-designer.md) | [original](https://github.com/wshobson/agents/tree/main/plugins/brand-landingpage/skills/brand-landingpage) | [MIT](../LICENSES/MIT.md) |

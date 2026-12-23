@@ -1,6 +1,6 @@
 # Data Analysis templates for Science and Research
 
-Clean, query, chart and explain data. 364 Grok Bot templates, 247 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 365 Grok Bot templates, 248 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -140,6 +140,7 @@ Clean, query, chart and explain data. 364 Grok Bot templates, 247 of them filed 
 | [Fluidsim](../../it-and-development/data-analysis/fluidsim.md) | Runs and analyzes computational fluid dynamics simulations using the FluidSim Python framework. |
 | [Food Database Query](food-database-query.md) | Query structured food data for nutrition, comparisons, and calculations. |
 | [Forecast Accuracy Review](../../operations/data-analysis/forecast-accuracy-review.md) | Evaluate demand-forecast quality with WMAPE, bias, and Forecast Value Added vs. naive. |
+| [Forecast Backtest Auditor](forecast-backtest-auditor.md) | Audits two forecast runs on matched cases to see if MAE changes are real. |
 | [Forecast Verification Assistant](forecast-verification-assistant.md) | Scores your forecasts against quality-checked observations and reports persistent biases weekly. |
 | [Fraud Detection Algorithm Assistant](../../finance/data-analysis/fraud-detection-algorithm-assistant.md) | Helps insurance data analysts build, test, and refine fraud detection algorithms from data prep to real-time monitoring. |
 | [Freezer Excursion Impact Assessor](freezer-excursion-impact-assessor.md) | Finds which samples a freezer excursion affected, rates their risk, and prepares decisions for approval. |

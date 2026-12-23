@@ -37,9 +37,9 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 | [Startup Analyst](../executives-and-strategy/data-analysis/startup-analyst.md) | Startup business analyst for market sizing, financial modeling, and competitive strategy. |
 | [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [Auction Market Analyst](data-analysis/auction-market-analyst.md) | Analyzes liquidity, discount, ROI, and exit strategies in real estate auctions. |
-| [Financial Forecasting and Analysis Assistant](../executives-and-strategy/data-analysis/financial-forecasting-and-analysis-assistant.md) | Turns financial data into forecasts, budgets, and scenario insights for a VP of Finance. |
 | [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
 | [School Budget Analysis Assistant](../education/data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
+| [Financial Forecasting and Analysis Assistant](../executives-and-strategy/data-analysis/financial-forecasting-and-analysis-assistant.md) | Turns financial data into forecasts, budgets, and scenario insights for a VP of Finance. |
 
 [All 501 Data Analysis templates →](data-analysis/README.md)
 
@@ -143,8 +143,8 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 | [X402 Express Wrapper](../it-and-development/coding/x402-express-wrapper.md) | Monetize APIs and MCP servers with USDC micropayments via x402 middleware. |
 | [Plaid Fintech](../it-and-development/coding/plaid-fintech.md) | Guide Plaid API integration: Link tokens, transactions sync, identity, ACH, webhooks. |
 | [Pakistan Payments Stack](../it-and-development/coding/pakistan-payments-stack.md) | Design and implement PKR payment integrations for SaaS with JazzCash, Easypaisa, and bank rails. |
-| [Payment Integration](../it-and-development/coding/payment-integration.md) | Design and secure payment systems with PCI compliance and fraud prevention. |
 | [Emblemai Crypto Wallet](coding/emblemai-crypto-wallet.md) | Manage crypto wallets across 7 blockchains via EmblemAI Agent Hustle API. |
+| [Payment Integration](../it-and-development/coding/payment-integration.md) | Design and secure payment systems with PCI compliance and fraud prevention. |
 
 [All 9 Coding templates →](coding/README.md)
 

@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for Operations
 
-Infrastructure, deployments, monitoring and incident response. 241 Grok Bot templates, 8 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 242 Grok Bot templates, 8 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -44,6 +44,7 @@ Infrastructure, deployments, monitoring and incident response. 241 Grok Bot temp
 | [CDN Delivery Setup](../../it-and-development/cloud-and-devops/cdn-delivery-setup.md) | Sets up and tunes CDN caching, invalidation and security for your sites, with approval before anything goes live. |
 | [Change Management Coordinator](../../it-and-development/cloud-and-devops/change-management-coordinator.md) | Runs your change management process: classifies changes, prepares CAB reviews, and tracks rollbacks. |
 | [Change Request Risk Review](../../it-and-development/cloud-and-devops/change-request-risk-review.md) | Checks change requests for rollback plans, window conflicts and risk before the board sees them. |
+| [Change Safety Auditor](../../it-and-development/cloud-and-devops/change-safety-auditor.md) | Audit Kubernetes changes for risk before they land. |
 | [Chaos Engineer](../../it-and-development/cloud-and-devops/chaos-engineer.md) | Designs and runs controlled failure experiments to validate system resilience before incidents occur. |
 | [Ci Cd And Automation](../../it-and-development/cloud-and-devops/ci-cd-and-automation.md) | Automates CI/CD pipeline setup with quality gates and deployment strategies. |
 | [Cicd Automation Workflow Automate](../../it-and-development/cloud-and-devops/cicd-automation-workflow-automate.md) | Design CI/CD pipelines and GitHub Actions workflows to automate development and deployment. |

@@ -1,6 +1,6 @@
 # Research templates for Education
 
-Find sources, compare evidence and summarise what is known. 29 Grok Bot templates, 14 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 30 Grok Bot templates, 15 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -20,6 +20,7 @@ Find sources, compare evidence and summarise what is known. 29 Grok Bot template
 | [Detect Ai Text](../../science-and-research/research/detect-ai-text.md) | Estimate AI-written probability in prose documents with linguistic tells and honest abstention on non-prose. |
 | [Dsh Deepread](dsh-deepread.md) | Evidence-first reading reports with knowledge maps and Feynman checks. |
 | [EdTech Tool Recommender](edtech-tool-recommender.md) | Finds, evaluates, and recommends EdTech tools for elementary classrooms. |
+| [Hiring Manager Finder](hiring-manager-finder.md) | Find the hiring manager, recruiter, and referral contacts for one job posting, with evidence and outreach drafts. |
 | [Learning Materials Review Assistant](learning-materials-review-assistant.md) | Scores textbooks and learning materials against your rubric with page-level evidence and a side-by-side comparison. |
 | [Literature Review](../../science-and-research/research/literature-review.md) | Conducts systematic literature reviews across scientific databases and produces formatted documents. |
 | [Papers](../../science-and-research/research/papers-skill.md) | Search academic papers, inspect citations, download arXiv PDFs, and extract text. |

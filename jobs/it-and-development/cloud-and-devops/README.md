@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 601 Grok Bot templates, 586 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 602 Grok Bot templates, 587 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -127,6 +127,7 @@ Infrastructure, deployments, monitoring and incident response. 601 Grok Bot temp
 | [Certificate and License Expiry Tracker](certificate-and-license-expiry-tracker.md) | Tracks TLS certificates, domains and licenses so nothing expires without warning. |
 | [Change Management Coordinator](change-management-coordinator.md) | Runs your change management process: classifies changes, prepares CAB reviews, and tracks rollbacks. |
 | [Change Request Risk Review](change-request-risk-review.md) | Checks change requests for rollback plans, window conflicts and risk before the board sees them. |
+| [Change Safety Auditor](change-safety-auditor.md) | Audit Kubernetes changes for risk before they land. |
 | [Chaos Engineer](chaos-engineer.md) | Designs and runs controlled failure experiments to validate system resilience before incidents occur. |
 | [Ci Cd And Automation](ci-cd-and-automation.md) | Automates CI/CD pipeline setup with quality gates and deployment strategies. |
 | [CI Pipeline Assistant](ci-pipeline-assistant.md) | Guides QA testers through continuous integration tasks from test generation to deployment. |

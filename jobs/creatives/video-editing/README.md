@@ -1,12 +1,20 @@
 # Video Editing templates for Creatives
 
-Cut, caption and polish video. 51 Grok Bot templates, 49 of them filed in this folder; the others live under their main field and are linked from here.
+Cut, caption and polish video. 61 Grok Bot templates, 59 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [After Effects Ad Producer](after-effects-ad-producer.md) | Turns a commercial brief into an After Effects ad with beat-synced cuts, safe zones, and variants. |
+| [After Effects Automation Expert](after-effects-automation-expert.md) | Inspects, changes, and renders Adobe After Effects projects safely via script. |
+| [After Effects Batch Renderer](after-effects-batch-renderer.md) | Builds After Effects versions from data, renders them, and reports failures. |
+| [After Effects Compositor](after-effects-compositor.md) | Keys, mattes, and composites in After Effects, measured and integrated. |
 | [After Effects Motion Planner](after-effects-motion-planner.md) | Plans and judges After Effects keyframe animation in frames and measured eases. |
+| [After Effects Project Lead](after-effects-project-lead.md) | Audits, cleans, and hands off After Effects projects so they open and render anywhere. |
+| [After Effects Rig Builder](after-effects-rig-builder.md) | Builds and verifies After Effects expression rigs that survive edits. |
+| [After Effects Tracker](after-effects-tracker.md) | Tracks, stabilizes, and matchmoves footage in After Effects with pixel-level proof. |
+| [After Effects VFX Builder](after-effects-vfx-builder.md) | Builds After Effects VFX with built-in tools: glow, sparks, bursts, embers, smoke, flame, shockwaves, rays, lightning, heat haze, and lens finish. |
 | [Analog Horror Shader](analog-horror-shader.md) | Adds analog VHS and found-footage horror aesthetics to Blender shots. |
 | [Animated Caption Builder](animated-caption-builder.md) | Turns video and audio into timed captions and renders them as animated on-screen text. |
 | [Animatic Runtime Drift Tracker](animatic-runtime-drift-tracker.md) | Compares published shots to the locked animatic and proposes trims that keep the cut on target. |
@@ -16,12 +24,14 @@ Cut, caption and polish video. 51 Grok Bot templates, 49 of them filed in this f
 | [Caption Accuracy Checker](caption-accuracy-checker.md) | Turns auto-generated captions into a checked, in-sync, delivery-ready caption file for your locked cut. |
 | [Caption Style Studio](caption-style-studio.md) | Turns video speech into styled on-screen captions for social, ads, and long-form. |
 | [Color Correction Guidance Assistant](color-correction-guidance-assistant.md) | Guides video editors through color correction with tailored advice, workflows, and resources. |
+| [Color Delivery Finisher](color-delivery-finisher.md) | Delivers After Effects color-managed masters and web files with verified numbers. |
 | [Compositing Beauty Stack Builder](compositing-beauty-stack-builder.md) | Builds pass-aware beauty composites with subtle grades and delivery-ready outputs. |
 | [Dialogue Enhancement Assistant](dialogue-enhancement-assistant.md) | Dialogue audio cleanup, sync, and creative rewriting for video editors. No hype, just fixes. |
 | [Edit Review Feedback Round](edit-review-feedback-round.md) | Turns client review comments into a checked task list and a change reply for each new cut. |
 | [Highlight Reel Scripter](highlight-reel-scripter.md) | Creates shot lists and platform-specific cuts for sports highlight videos. |
 | [Interactive Video Elements Planner](interactive-video-elements-planner.md) | Plans and scripts interactive video elements that boost viewer engagement. |
 | [Interview Release Checker](interview-release-checker.md) | Checks every interviewee has a valid release and every quote matches the transcript. |
+| [Kinetic Typography Animator](kinetic-typography-animator.md) | Animates text in After Effects with frame-accurate timing and readable motion. |
 | [Motion Production Executor](motion-production-executor.md) | Executes approved edits, replacements, previews, and exports in existing OpenMotion projects. |
 | [Motion Template Rebuilder](motion-template-rebuilder.md) | Rebuild a reference Motion video as an editable, reusable template with source, assets, preview, and instructions. |
 | [Podcast Clipper](podcast-clipper.md) | Finds the clippable moments in a long recording and writes the captions for each. |

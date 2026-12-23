@@ -1,6 +1,6 @@
 # Research templates for Human Resources
 
-Find sources, compare evidence and summarise what is known. 15 Grok Bot templates, 9 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 16 Grok Bot templates, 10 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,6 +19,7 @@ Find sources, compare evidence and summarise what is known. 15 Grok Bot template
 | [People Data](../../sales/research/people-data.md) | Research LinkedIn profiles and public business contacts via MCP. |
 | [Recruitment Competitive Analyst](recruitment-competitive-analyst.md) | Tracks competitor recruitment moves and turns them into actionable talent insights. |
 | [Salary Negotiation Prep](salary-negotiation-prep.md) | Researches market rates and builds negotiation strategy for salary discussions. |
+| [Similar Job Finder](similar-job-finder.md) | Find similar open jobs from one posting you love, verified on employer boards. |
 | [Suspicious Job Posting Checker](suspicious-job-posting-checker.md) | Checks a job posting for scam signs and gives a safe, unsure or avoid verdict with evidence. |
 | [Team Health Diagnostician](team-health-diagnostician.md) | Diagnoses team dynamics, psychological safety, burnout risk and culture health, and recommends evidence-based interventions. |
 

@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for Product Development
 
-Infrastructure, deployments, monitoring and incident response. 57 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 58 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -26,6 +26,7 @@ Infrastructure, deployments, monitoring and incident response. 57 Grok Bot templ
 | [Azure Mgmt Weightsandbiases Dotnet](../../it-and-development/cloud-and-devops/azure-mgmt-weightsandbiases-dotnet.md) | Manage Weights & Biases ML instances on Azure via .NET SDK. |
 | [Azure Saas Architect](../../it-and-development/cloud-and-devops/azure-saas-architect.md) | Design multitenant Azure SaaS architectures using Well-Architected principles. |
 | [Bitbucket Automation](../../it-and-development/cloud-and-devops/bitbucket-automation.md) | Automate Bitbucket repos, PRs, branches, issues, and workspace management via MCP tools. |
+| [Change Safety Auditor](../../it-and-development/cloud-and-devops/change-safety-auditor.md) | Audit Kubernetes changes for risk before they land. |
 | [Claimable Postgres](../../it-and-development/cloud-and-devops/claimable-postgres.md) | Provision instant temporary Postgres databases with no signup or credit card. |
 | [Codex Profiles](../../it-and-development/cloud-and-devops/codex-profiles.md) | Manage isolated Codex CLI and Desktop profiles for separate accounts and projects. |
 | [Cohesivity](../../it-and-development/cloud-and-devops/cohesivity.md) | Provision databases, hosting, auth, and APIs for AI agents via one HTTP API. |

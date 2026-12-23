@@ -1,6 +1,6 @@
 # Credits: github.com/Ar9av/obsidian-wiki
 
-12 TemplatesGrokBot templates are adapted from work published at [github.com/Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+15 TemplatesGrokBot templates are adapted from work published at [github.com/Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -15,6 +15,9 @@
 | [Session Topic Mapper](../jobs/science-and-research/knowledge-management/session-topic-mapper.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/session-brain) | [MIT](../LICENSES/MIT.md) |
 | [Wiki Context Packer](../jobs/science-and-research/knowledge-management/wiki-context-packer.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-context-pack) | [MIT](../LICENSES/MIT.md) |
 | [Wiki Cross-Linker](../jobs/writers/knowledge-management/wiki-cross-linker.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/cross-linker) | [MIT](../LICENSES/MIT.md) |
+| [Wiki Deduplicator](../jobs/writers/knowledge-management/wiki-deduplicator.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-dedup) | [MIT](../LICENSES/MIT.md) |
+| [Wiki Health Auditor](../jobs/writers/knowledge-management/wiki-health-auditor.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-lint) | [MIT](../LICENSES/MIT.md) |
 | [Wiki Knowledge Distiller](../jobs/science-and-research/knowledge-management/wiki-knowledge-distiller.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-ingest) | [MIT](../LICENSES/MIT.md) |
+| [Wiki Stage Reviewer](../jobs/writers/knowledge-management/wiki-stage-reviewer.md) | [original](https://github.com/Ar9av/obsidian-wiki/tree/main/skills/wiki-stage-commit) | [MIT](../LICENSES/MIT.md) |
 
 [← All credits](../CREDITS.md)
