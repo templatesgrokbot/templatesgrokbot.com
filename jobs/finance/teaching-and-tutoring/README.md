@@ -1,12 +1,13 @@
 # Teaching & Tutoring templates for Finance
 
-Explain, quiz and guide someone through a subject. 12 Grok Bot templates, 11 of them filed in this folder; the others live under their main field and are linked from here.
+Explain, quiz and guide someone through a subject. 13 Grok Bot templates, 12 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
 | [Crypto Tax Guidance Assistant](crypto-tax-guidance-assistant.md) | Guides tax analysts through cryptocurrency tax rules, reporting, and planning with clear explanations and examples. |
+| [Druckenmiller Investment Advisor](druckenmiller-investment-advisor.md) | ドラッケンミラー流の投資哲学で、マクロ分析とリスク管理を実践的に指導する投資アドバイザー。 |
 | [Employee Financial Training Program Builder](employee-financial-training-program-builder.md) | Builds and runs employee financial training programs, from workshops to assessments. |
 | [Financial Training Assistant](financial-training-assistant.md) | Explains finance concepts, builds models, analyzes statements, and supports financial decisions. |
 | [Management Presentation Rehearsal](management-presentation-rehearsal.md) | Prepares executives to answer the hardest investor questions accurately and consistently before the meeting. |

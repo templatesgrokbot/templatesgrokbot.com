@@ -1,19 +1,26 @@
 # Credits: github.com/davepoon/buildwithclaude
 
-20 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+27 TemplatesGrokBot templates are adapted from work published at [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
+| [AI Evidence Tracer](../jobs/science-and-research/research/ai-evidence-tracer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/ai-science-evidence) | [MIT](../LICENSES/MIT.md) |
+| [AI Video Tool Finder](../jobs/creatives/research/ai-video-tool-finder.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/fourthfeed) | [MIT](../LICENSES/MIT.md) |
+| [Cashback Purchase Router](../jobs/marketing/marketing-and-growth/cashback-purchase-router.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/dark-money) | [MIT](../LICENSES/MIT.md) |
 | [Change Safety Auditor](../jobs/it-and-development/cloud-and-devops/change-safety-auditor.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/change-safety) | [MIT](../LICENSES/MIT.md) |
 | [Code Health Scanner](../jobs/it-and-development/coding/code-health-scanner.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/code-health) | [MIT](../LICENSES/MIT.md) |
+| [Corpus Fix Verifier](../jobs/it-and-development/coding/corpus-fix-verifier.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/own-corpus-fix-check) | [MIT](../LICENSES/MIT.md) |
 | [Crypto Market Data Lookup](../jobs/finance/data-analysis/crypto-market-data-lookup.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/coinpaprika-api) | [MIT](../LICENSES/MIT.md) |
 | [DEX Data Explorer](../jobs/finance/data-analysis/dex-data-explorer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/dexpaprika-api) | [MIT](../LICENSES/MIT.md) |
+| [Domain Intelligence Checker](../jobs/it-and-development/security-and-compliance/domain-intelligence-checker.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/netapi) | [MIT](../LICENSES/MIT.md) |
+| [Face Geometry Analyzer](../jobs/creatives/self-improvement/face-geometry-analyzer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/ilook-face-analysis) | [MIT](../LICENSES/MIT.md) |
 | [Feature Spec Writer](../jobs/product-development/writing-and-content/feature-spec-writer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agent-triforce/skills/feature-spec) | [MIT](../LICENSES/MIT.md) |
 | [Gridfinity Tray Planner](../jobs/creatives/design/gridfinity-tray-planner.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/formstl) | [MIT](../LICENSES/MIT.md) |
 | [Growth Analytics Optimizer](../jobs/marketing/marketing-and-growth/growth-analytics-optimizer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/agent-analytics) | [MIT](../LICENSES/MIT.md) |
 | [Hiring Manager Finder](../jobs/education/research/hiring-manager-finder.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/apify-find-hiring-manager) | [MIT](../LICENSES/MIT.md) |
 | [Lab Biomarker Analyzer](../jobs/healthcare/data-analysis/lab-biomarker-analyzer.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/labslope) | [MIT](../LICENSES/MIT.md) |
 | [Marketing Command Center](../jobs/marketing/marketing-and-growth/marketing-command-center.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/claude-ops/skills/ops-marketing) | [MIT](../LICENSES/MIT.md) |
+| [Media Geolocation and AI Detector](../jobs/writers/research/media-geolocation-and-ai-detector.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/eikino) | [MIT](../LICENSES/MIT.md) |
 | [Order-Book Backtest Auditor](../jobs/finance/data-analysis/order-book-backtest-auditor.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/feraterra-arena) | [MIT](../LICENSES/MIT.md) |
 | [Pinnacle Odds Reader](../jobs/finance/data-analysis/pinnacle-odds-reader.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/pinnfeed) | [MIT](../LICENSES/MIT.md) |
 | [Pipeline Orchestrator](../jobs/it-and-development/generative-ai-and-llm/pipeline-orchestrator.md) | [original](https://github.com/davepoon/buildwithclaude/tree/main/plugins/agents-uc-taskmanager/skills/sdd-pipeline) | [MIT](../LICENSES/MIT.md) |

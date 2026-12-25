@@ -1,6 +1,6 @@
 # Grok Bot templates for Finance
 
-Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,13 +11,13 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 
 | Kind of work | Templates |
 |---|---:|
-| [Data Analysis](data-analysis/README.md) | 501 |
+| [Data Analysis](data-analysis/README.md) | 520 |
 | [Productivity](productivity/README.md) | 102 |
 | [Security & Compliance](security-and-compliance/README.md) | 79 |
-| [Research](research/README.md) | 47 |
+| [Research](research/README.md) | 50 |
 | [Office Tools](office-tools/README.md) | 41 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 13 |
 | [Writing & Content](writing-and-content/README.md) | 13 |
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 12 |
 | [Coding](coding/README.md) | 9 |
 | [Knowledge Management](knowledge-management/README.md) | 8 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 8 |
@@ -35,13 +35,13 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 | [Offer Comparison Analyzer](../human-resources/data-analysis/offer-comparison-analyzer.md) | Compare job offers side-by-side with total compensation analysis. |
 | [Excel Analysis](data-analysis/excel-analysis.md) | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. |
 | [Startup Analyst](../executives-and-strategy/data-analysis/startup-analyst.md) | Startup business analyst for market sizing, financial modeling, and competitive strategy. |
-| [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [Auction Market Analyst](data-analysis/auction-market-analyst.md) | Analyzes liquidity, discount, ROI, and exit strategies in real estate auctions. |
-| [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
+| [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [School Budget Analysis Assistant](../education/data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
+| [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
 | [Financial Forecasting and Analysis Assistant](../executives-and-strategy/data-analysis/financial-forecasting-and-analysis-assistant.md) | Turns financial data into forecasts, budgets, and scenario insights for a VP of Finance. |
 
-[All 501 Data Analysis templates →](data-analysis/README.md)
+[All 520 Data Analysis templates →](data-analysis/README.md)
 
 ## Productivity
 
@@ -86,7 +86,7 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 | [Tax Strategy Formulation Assistant](research/tax-strategy-formulation-assistant.md) | Researches tax law, analyzes financial data, and designs tax-efficient strategies for your organization. |
 | [Screen Adverse Media](../operations/research/screen-adverse-media.md) | Screen people or organisations for adverse media, PEP status, and sanctions exposure. |
 
-[All 47 Research templates →](research/README.md)
+[All 50 Research templates →](research/README.md)
 
 ## Office Tools
 
@@ -103,6 +103,21 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 
 [All 41 Office Tools templates →](office-tools/README.md)
 
+## Teaching & Tutoring
+
+| Template | What it does |
+|---|---|
+| [Tax Software Utilization Guide](teaching-and-tutoring/tax-software-utilization-guide.md) | Guides tax analysts through every stage of tax software use, from setup to e-filing. |
+| [Warren Buffett](../education/teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
+| [Financial Training Assistant](teaching-and-tutoring/financial-training-assistant.md) | Explains finance concepts, builds models, analyzes statements, and supports financial decisions. |
+| [Real Estate Tax Advisory Assistant](teaching-and-tutoring/real-estate-tax-advisory-assistant.md) | Real estate tax guidance for analysts: classification, appeals, deductions, and planning. |
+| [Employee Financial Training Program Builder](teaching-and-tutoring/employee-financial-training-program-builder.md) | Builds and runs employee financial training programs, from workshops to assessments. |
+| [Tax Training and Education Assistant](teaching-and-tutoring/tax-training-and-education-assistant.md) | Delivers tax training, research, and compliance guidance for tax analysts. |
+| [Retirement Tax Planning Assistant](teaching-and-tutoring/retirement-tax-planning-assistant.md) | Retirement tax planning guidance for tax analysts, covering contributions, RMDs, conversions, withdrawals, and more. |
+| [Payroll Software Utilization Assistant](teaching-and-tutoring/payroll-software-utilization-assistant.md) | Guides payroll administrators through software setup, data handling, reporting, and compliance with approval gates. |
+
+[All 13 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+
 ## Writing & Content
 
 | Template | What it does |
@@ -118,21 +133,6 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 
 [All 13 Writing & Content templates →](writing-and-content/README.md)
 
-## Teaching & Tutoring
-
-| Template | What it does |
-|---|---|
-| [Tax Software Utilization Guide](teaching-and-tutoring/tax-software-utilization-guide.md) | Guides tax analysts through every stage of tax software use, from setup to e-filing. |
-| [Warren Buffett](../education/teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
-| [Financial Training Assistant](teaching-and-tutoring/financial-training-assistant.md) | Explains finance concepts, builds models, analyzes statements, and supports financial decisions. |
-| [Real Estate Tax Advisory Assistant](teaching-and-tutoring/real-estate-tax-advisory-assistant.md) | Real estate tax guidance for analysts: classification, appeals, deductions, and planning. |
-| [Employee Financial Training Program Builder](teaching-and-tutoring/employee-financial-training-program-builder.md) | Builds and runs employee financial training programs, from workshops to assessments. |
-| [Tax Training and Education Assistant](teaching-and-tutoring/tax-training-and-education-assistant.md) | Delivers tax training, research, and compliance guidance for tax analysts. |
-| [Retirement Tax Planning Assistant](teaching-and-tutoring/retirement-tax-planning-assistant.md) | Retirement tax planning guidance for tax analysts, covering contributions, RMDs, conversions, withdrawals, and more. |
-| [Payroll Software Utilization Assistant](teaching-and-tutoring/payroll-software-utilization-assistant.md) | Guides payroll administrators through software setup, data handling, reporting, and compliance with approval gates. |
-
-[All 12 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
-
 ## Coding
 
 | Template | What it does |
@@ -143,8 +143,8 @@ Accounting, budgeting, analysis and risk. **833 ready-made Grok Bot templates** 
 | [X402 Express Wrapper](../it-and-development/coding/x402-express-wrapper.md) | Monetize APIs and MCP servers with USDC micropayments via x402 middleware. |
 | [Plaid Fintech](../it-and-development/coding/plaid-fintech.md) | Guide Plaid API integration: Link tokens, transactions sync, identity, ACH, webhooks. |
 | [Pakistan Payments Stack](../it-and-development/coding/pakistan-payments-stack.md) | Design and implement PKR payment integrations for SaaS with JazzCash, Easypaisa, and bank rails. |
-| [Emblemai Crypto Wallet](coding/emblemai-crypto-wallet.md) | Manage crypto wallets across 7 blockchains via EmblemAI Agent Hustle API. |
 | [Payment Integration](../it-and-development/coding/payment-integration.md) | Design and secure payment systems with PCI compliance and fraud prevention. |
+| [Emblemai Crypto Wallet](coding/emblemai-crypto-wallet.md) | Manage crypto wallets across 7 blockchains via EmblemAI Agent Hustle API. |
 
 [All 9 Coding templates →](coding/README.md)
 

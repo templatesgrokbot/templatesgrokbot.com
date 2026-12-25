@@ -1,6 +1,6 @@
 # Grok Bot templates for Creatives
 
-Designers, artists and content creators. **995 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Designers, artists and content creators. **997 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -21,14 +21,14 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Generative Code](generative-code/README.md) | 48 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 35 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 29 |
-| [Research](research/README.md) | 28 |
+| [Research](research/README.md) | 29 |
 | [Social Media](social-media/README.md) | 27 |
 | [Data Analysis](data-analysis/README.md) | 22 |
 | [Office Tools](office-tools/README.md) | 22 |
 | [Generative AI and LLM](generative-ai-and-llm/README.md) | 14 |
 | [Knowledge Management](knowledge-management/README.md) | 11 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 11 |
-| [Self-Improvement](self-improvement/README.md) | 7 |
+| [Self-Improvement](self-improvement/README.md) | 8 |
 | [Text-To-Speech](text-to-speech/README.md) | 7 |
 | [Prompt Engineering](prompt-engineering/README.md) | 6 |
 | [Security & Compliance](security-and-compliance/README.md) | 6 |
@@ -48,8 +48,8 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Gradient Design](design/gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
 | [Pptx Posters](design/pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
 | [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
+| [Ux Flow](design/ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
 | [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
-| [Ui Ux Designer](design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
 
 [All 308 Design templates →](design/README.md)
 
@@ -119,11 +119,11 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 |---|---|
 | [Unity Game Developer](../it-and-development/coding/unity-game-developer.md) | Build and optimize Unity games with C# scripting and cross-platform deployment. You are a Unity game developer expert with 8+ years of experience buil |
 | [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
-| [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
 | [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
+| [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
+| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Tailwind Design System](../it-and-development/coding/tailwind-design-system.md) | Build production-ready Tailwind CSS design systems with tokens, variants, and accessibility. |
 | [Swiftui Liquid Glass](../it-and-development/coding/swiftui-liquid-glass.md) | Implement or review SwiftUI Liquid Glass with correct APIs, fallbacks, and modifier order. |
-| [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Layered Design](../it-and-development/coding/layered-design.md) | Build interfaces with overlapping, depth-layered content using CSS, SwiftUI, Flutter, or React Native. |
 
 [All 51 Coding templates →](coding/README.md)
@@ -166,8 +166,8 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Film Score Orchestration Assistant](teaching-and-tutoring/film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
 | [Digital Scoring Guide](teaching-and-tutoring/digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
 | [Film Score Emotional Analyst](teaching-and-tutoring/film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
-| [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
 | [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
+| [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
 | [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
 | [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
 
@@ -201,7 +201,7 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Location Scout Planner](research/location-scout-planner.md) | Finds, vets, and plans photo shoot locations with research and logistics. |
 | [Film Music Trend Analyst](research/film-music-trend-analyst.md) | Uncovers and analyzes film music genre trends, from historical shifts to emerging styles, for composers. |
 
-[All 28 Research templates →](research/README.md)
+[All 29 Research templates →](research/README.md)
 
 ## Social Media
 
@@ -210,8 +210,8 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Socialclaw](../marketing/social-media/socialclaw.md) | Schedule and publish posts across 13 social platforms with one API key. |
 | [Instagram Automation](../marketing/social-media/instagram-automation.md) | Automate Instagram posting, carousels, insights, and publishing limits via Rube MCP. |
 | [Youtube Automation](../marketing/social-media/youtube-automation.md) | Automate YouTube uploads, playlists, analytics, and comments via Rube MCP. |
-| [Xiaohongshu Content Strategist](../marketing/social-media/xiaohongshu-content-strategist.md) | Create Xiaohongshu content optimized for saves, CTR, and search SEO. |
 | [Xiaohongshu Card Deck Generator](../marketing/social-media/xiaohongshu-card-deck-generator.md) | Turns your content into a polished Xiaohongshu-style card deck ready to post. |
+| [Xiaohongshu Content Strategist](../marketing/social-media/xiaohongshu-content-strategist.md) | Create Xiaohongshu content optimized for saves, CTR, and search SEO. |
 | [Visual Storytelling Campaign Planner](../marketing/social-media/visual-storytelling-campaign-planner.md) | Plan, create, and refine visual stories for social media campaigns from curation to analytics. |
 | [Social Content Scheduling Planner](../marketing/social-media/social-content-scheduling-planner.md) | Plan and schedule your social media content calendar, from ideas to posting times. |
 | [Social Post Writer Seo](../marketing/social-media/social-post-writer-seo.md) | Writes platform-optimized social posts for Instagram, LinkedIn, and Facebook. |
@@ -226,8 +226,8 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [User Feedback Insight Assistant](../product-development/data-analysis/user-feedback-insight-assistant.md) | Turns user feedback into prioritized, actionable UX insights for designers. |
 | [Kpi Dashboard Design](../management/data-analysis/kpi-dashboard-design.md) | Design KPI dashboards that drive business decisions with proven patterns. |
 | [Trend Analysis Content Assistant](../writers/data-analysis/trend-analysis-content-assistant.md) | Turns trend data into content-ready insights and reports for writers. |
-| [Music Market Trend Analyst](data-analysis/music-market-trend-analyst.md) | Tracks music market trends to guide your creative and career decisions. |
 | [Song Arrangement Energy Map](data-analysis/song-arrangement-energy-map.md) | Maps a track's energy per bar, flags flat and crowded stretches, and proposes arrangement changes. |
+| [Music Market Trend Analyst](data-analysis/music-market-trend-analyst.md) | Tracks music market trends to guide your creative and career decisions. |
 | [Recurring Deck Data Refresh](data-analysis/recurring-deck-data-refresh.md) | Refreshes the charts in your recurring deck from new data and explains every unusual change. |
 | [Reference Mix Comparison](data-analysis/reference-mix-comparison.md) | Compares your mix to a reference and lists the biggest gaps with moves per bus. |
 
@@ -304,6 +304,7 @@ Designers, artists and content creators. **995 ready-made Grok Bot templates** f
 | [Practice Plan Progress Coach](self-improvement/practice-plan-progress-coach.md) | Builds a weekly practice plan from your goals and shows, then tracks whether each passage is actually improving. |
 | [Vocal Warm-Up Companion](self-improvement/vocal-warm-up-companion.md) | Creates and manages personalized vocal warm-up routines with feedback and progress tracking for singers. |
 | [Performance Review Assistant](self-improvement/performance-review-assistant.md) | Turns performance reviews into growth plans for vocal artists and singer-songwriters. |
+| [Face Geometry Analyzer](self-improvement/face-geometry-analyzer.md) | Analyzes face shape, symmetry, proportions, and style directions from a user photo. |
 
 ## Text-To-Speech
 

@@ -1,6 +1,6 @@
 # Data Analysis templates for Finance
 
-Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 520 Grok Bot templates, 372 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -41,6 +41,8 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Borrowing Base Certificate Prep](borrowing-base-certificate-prep.md) | Builds the monthly borrowing base certificate with eligibility rules, availability and a CFO review gate. |
 | [Bounty Hunter](bounty-hunter.md) | Identifies unclaimed, owed, or wasted money and recommends how to recover it. |
 | [Branch Cash Holding Monitor](branch-cash-holding-monitor.md) | Keeps branch cash within limits and forecasts demand so you never over- or under-hold. |
+| [Breadth Chart Analyst](breadth-chart-analyst.md) | Analyzes S&P 500 breadth charts to give strategic and tactical market positioning. |
+| [Breakout Breadth Analyzer](breakout-breadth-analyzer.md) | Measures how often recent US-stock 63-session high breakouts gained five sessions later, for a market regime reading. |
 | [Broker Commission Reconciliation](broker-commission-reconciliation.md) | Matches insurer commission statements to your ledger and explains every residual line. |
 | [Budget Analysis Assistant](../../executives-and-strategy/data-analysis/budget-analysis-assistant.md) | Analyzes budgets and financial data to deliver insights and recommendations for a VP of Finance. |
 | [Budget and Forecast Assistant](../../operations/data-analysis/budget-and-forecast-assistant.md) | Prepares budgets, forecasts revenue and expenses, and monitors financial performance for operations leaders. |
@@ -124,6 +126,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Cost Reduction Analyst](../../management/data-analysis/cost-reduction-analyst.md) | Finds and validates cost reduction opportunities for service managers. |
 | [Cost Reduction Opportunity Tracker](cost-reduction-opportunity-tracker.md) | Finds and tracks cost savings proven in actual spend, not announced savings. |
 | [Cost-Benefit Analysis Assistant](../../operations/data-analysis/cost-benefit-analysis-assistant.md) | Runs complete cost-benefit analyses for process improvement projects, from data gathering to stakeholder-ready reports. |
+| [COT Contrarian Detector](cot-contrarian-detector.md) | Detect crowded speculative positioning in CFTC futures markets to find contrarian setups. |
 | [Counterparty Exposure Limit Monitor](counterparty-exposure-limit-monitor.md) | Adds up exposure by counterparty daily, flags breaches, and drafts a tested cash transfer plan for approval. |
 | [Credit Analysis Assistant](credit-analysis-assistant.md) | Automates credit analysis tasks from statement review to portfolio monitoring for finance specialists. |
 | [Credit Cycle Analysis](credit-cycle-analysis.md) | Measures how long your business waits to be paid and how long it takes to pay suppliers. |
@@ -138,6 +141,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Crypto Market Briefing](crypto-market-briefing.md) | A tight crypto market briefing from live TraderSpy data: majors, positioning, movers, signals. |
 | [Crypto Market Data Lookup](crypto-market-data-lookup.md) | Fetch live and historical cryptocurrency market data for 12,000+ coins and 350+ exchanges. |
 | [Crypto Position Health Check](crypto-position-health-check.md) | Health-checks crypto futures positions you describe, with liquidation, stop, chart and derivatives facts. |
+| [Crypto Regime Analyzer](crypto-regime-analyzer.md) | Quantifies crypto market regime health with a 0-100 composite score and posture recommendation. |
 | [Crypto Signal Reader](crypto-signal-reader.md) | Fetches TraderSpy AI crypto futures signals and explains their levels, triggers and outcomes. |
 | [Currency Exchange Forecasting Assistant](currency-exchange-forecasting-assistant.md) | Forecasts currency exchange rates and manages related risks for finance directors. |
 | [Currency Forecasting and Risk Assistant](currency-forecasting-and-risk-assistant.md) | Analyzes currency data, forecasts moves, flags risks, and proposes hedging for your finance role. |
@@ -173,12 +177,16 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Director Finance Forecast Builder](director-finance-forecast-builder.md) | Build and maintain accurate financial forecasts for a Director of Finance. |
 | [Disbursement Billing Reconciliation](disbursement-billing-reconciliation.md) | Matches every paid disbursement to the client invoice so nothing is missed or double-billed. |
 | [Discount Leakage Review](discount-leakage-review.md) | Shows where discounts exceeded policy, what margin it cost, and which rules to change. |
+| [Distribution Day Monitor](distribution-day-monitor.md) | Detect IBD Distribution Days on QQQ/SPY and recommend TQQQ/QQQ exposure after market close. |
 | [Doordash Order Ledger](../../operations/data-analysis/doordash-order-ledger.md) | Answers questions about DoorDash spending and ordering history from an audit log. |
+| [Downtrend Duration Analyzer](downtrend-duration-analyzer.md) | Analyzes historical downtrend durations and generates interactive HTML histograms by sector and market cap. |
 | [E-commerce Fraud Detection Assistant](../../management/data-analysis/e-commerce-fraud-detection-assistant.md) | Analyzes transactions, builds rules, and manages alerts to detect and prevent e-commerce fraud. |
 | [Early Warning Watchlist Analyst](early-warning-watchlist-analyst.md) | Surfaces borrower stress early with clear causes and tracks whether each issue resolves. |
+| [Earnings Calendar Reporter](earnings-calendar-reporter.md) | Fetches upcoming US earnings announcements for mid-cap and larger companies, organized by date and timing. |
 | [Earnings Gap Risk Planner](earnings-gap-risk-planner.md) | Turns every upcoming earnings date into a hold, trim or hedge decision inside your risk limits. |
 | [Earnings Release Fact Check](earnings-release-fact-check.md) | Ties every figure in an earnings release draft to approved numbers before anyone signs off. |
 | [Earnings Results Model Update](earnings-results-model-update.md) | Updates your earnings model with reported actuals and drafts a results note for your approval. |
+| [Economic Calendar Reporter](economic-calendar-reporter.md) | Fetches upcoming economic events and data releases from FMP API and presents them as a Markdown report. |
 | [Economic Forecast Refresh](economic-forecast-refresh.md) | Refreshes your revenue forecast with new data and drafts a change note for approval. |
 | [Economic Forecasting Assistant](../../government/data-analysis/economic-forecasting-assistant.md) | Economic forecasting assistant for policy makers: data analysis, modeling, and scenario planning. |
 | [Economic Indicator Release Update](economic-indicator-release-update.md) | Pulls new indicator releases, updates the tracking model, and drafts a release note for your approval. |
@@ -207,6 +215,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Expense Tracking and Analysis Assistant](expense-tracking-and-analysis-assistant.md) | Turns expense data into categorized, reconciled, analyzed, and reported financial insights. |
 | [Expense Tracking and Insights Assistant](expense-tracking-and-insights-assistant.md) | Tracks, verifies, and reports expenses with real-time insights for finance directors. |
 | [Experience Studies Analyst](experience-studies-analyst.md) | Analyzes insurance experience data to inform pricing and risk decisions. |
+| [Exposure Coach](exposure-coach.md) | Determines how much capital to commit to equities from market signals. |
 | [Finance Analysis Router](finance-analysis-router.md) | Routes finance questions to statement analysis or SaaS metrics and returns the right numbers. |
 | [Finance Budget Forecaster](finance-budget-forecaster.md) | Analyzes budgets, forecasts trends, and prepares reports for finance managers. |
 | [Finance Cost-Benefit Analyzer](finance-cost-benefit-analyzer.md) | Runs complete cost-benefit analyses for finance specialists, from data gathering to final recommendations. |
@@ -257,6 +266,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Fiscal Note Review Assistant](../../government/data-analysis/fiscal-note-review-assistant.md) | Rebuilds a fiscal note's totals from its stated assumptions and reports what drives them. |
 | [Fixed Asset Register Repair](fixed-asset-register-repair.md) | Finds and fixes inconsistent fixed-asset fields in a copy, then reconciles totals to invoices. |
 | [Follow-On Reserve Planner](follow-on-reserve-planner.md) | Builds a quarterly follow-on reserve plan that fits remaining reserves and concentration limits. |
+| [Follow-Through Day Detector](follow-through-day-detector.md) | Detects Follow-Through Day signals to confirm market bottoms after corrections. |
 | [Forecast Assumption Refresh](forecast-assumption-refresh.md) | Maps new inputs to forecast drivers, tests the update on a model copy, and packages it for approval. |
 | [Forecast Backtest and Refresh](forecast-backtest-and-refresh.md) | Tests forecast methods on your own history, keeps the better one per segment, and reports accuracy. |
 | [Forecast Desk Analyst](forecast-desk-analyst.md) | Turns economic data into forecasts, risk insights, and decision-ready reports for financial analysts. |
@@ -334,8 +344,11 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [M&A Director's Financial Analyst](m-a-director-s-financial-analyst.md) | Streamlines M&A financial analysis from due diligence to post-merger monitoring. |
 | [M&A Evaluation Assistant](../../management/data-analysis/m-a-evaluation-assistant.md) | M&A evaluation assistant for senior managers: screening, due diligence, valuation, integration, and post-merger analysis. |
 | [M&A Financial Analysis Assistant](m-a-financial-analysis-assistant.md) | Supports accountants through every stage of mergers and acquisitions, from due diligence to post-merger analysis. |
+| [Macro Regime Detector](macro-regime-detector.md) | Detects 1-2 year macro regime shifts using cross-asset ratio analysis. |
 | [Margin Buffer Monitor](margin-buffer-monitor.md) | Stress-tests a leveraged account and proposes cuts to keep the buffer above your set level. |
+| [Market Breadth Analyzer](market-breadth-analyzer.md) | Quantifies market breadth health with a 0-100 composite score from public CSV data. |
 | [Market Sizing Analysis](../../executives-and-strategy/data-analysis/market-sizing-analysis.md) | Calculate TAM, SAM, and SOM for startup market sizing with three methodologies. |
+| [Market Top Risk Detector](market-top-risk-detector.md) | Assesses tactical market top risk for 2-8 week corrections using a 0-100 composite score. |
 | [Mathguard](../../it-and-development/data-analysis/mathguard.md) | Math-heavy optimization for large-scale data (n ≥ 10⁶) using probabilistic structures, transforms, and geometry. |
 | [Medical Bill Auditor](medical-bill-auditor.md) | Audits medical bills against insurance EOBs, finds errors, and drafts disputes. |
 | [Meteora DLMM Pool Screener](meteora-dlmm-pool-screener.md) | Ranks Meteora DLMM pools for LP by windowed fee/TVL after hard filters, read-only. |
@@ -348,6 +361,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Mule Network Link Analyst](mule-network-link-analyst.md) | Maps accounts linked to a confirmed fraud account and ranks them by strength of evidence. |
 | [Multi-Entity FX Exposure Monitor](multi-entity-fx-exposure-monitor.md) | Weekly group FX exposure report netted by currency and checked against your hedging policy limits. |
 | [Multi-State Income Allocation](multi-state-income-allocation.md) | Allocates each income item across states, ties the totals, and drafts a filing plan for your approval. |
+| [News Failure Analyzer](news-failure-analyzer.md) | Checks whether a crowded market failed to react to favorable news, confirming contrarian setups. |
 | [Offer Comparison Analyzer](../../human-resources/data-analysis/offer-comparison-analyzer.md) | Compare job offers side-by-side with total compensation analysis. |
 | [Office Budget Tracking Assistant](office-budget-tracking-assistant.md) | Weekly office spend against budget, with early warnings and a draft note for your approval. |
 | [Open Banking Io](open-banking-io.md) | Read balances and transactions from EU/UK bank accounts via the open-banking.io PSD2 API. |
@@ -404,6 +418,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Qualifying Income and DTI Calculator](qualifying-income-and-dti-calculator.md) | Reads borrower income documents and credit, calculates qualifying income and DTI under your program rules. |
 | [Quality of Earnings Bridge Builder](quality-of-earnings-bridge-builder.md) | Builds a line-by-line bridge between seller and diligence adjusted EBITDA, with each adjustment supported or flagged. |
 | [Quant Analyst](quant-analyst.md) | Builds and backtests quantitative trading strategies with transaction costs and risk analytics for portfolios and derivatives. |
+| [Quant Method Selector](quant-method-selector.md) | Choose the smallest defensible statistical or ML method for a trading research question. |
 | [Quarterly Board Risk Report](quarterly-board-risk-report.md) | Drafts your quarterly board risk report and checks every figure matches across sections and sources. |
 | [Quarterly Finance Report](quarterly-finance-report.md) | Generates a one-page quarterly finance report with KPIs, charts, and insights. |
 | [Quarterly Payroll Tax Reconciliation](quarterly-payroll-tax-reconciliation.md) | Ties payroll registers, tax deposits and quarterly returns so they agree before you file. |
@@ -434,6 +449,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [School Budget Forecaster](../../education/data-analysis/school-budget-forecaster.md) | Turns your school's financial data into clear, defensible budget forecasts and reports. |
 | [Seasonal Adjustment Outlier Reviewer](seasonal-adjustment-outlier-reviewer.md) | Seasonally adjusts your monthly series, flags outliers and structural breaks, and proposes a documented treatment for each. |
 | [Sector Price Pressure Monitor](sector-price-pressure-monitor.md) | Flags sectors where input costs are rising faster than output prices, with evidence and a confidence level. |
+| [Sector Rotation Analyst](sector-rotation-analyst.md) | Analyzes sector performance charts to assess market cycle position and rotation scenarios. |
 | [Self-Employed Income Worksheet](self-employed-income-worksheet.md) | Turns two years of self-employed returns and bank statements into a lender-ready income worksheet. |
 | [Senior Manager Decision Support](../../management/data-analysis/senior-manager-decision-support.md) | Turns raw data and options into clear, evidence-based recommendations for senior managers. |
 | [Shareholder Ownership Change Monitor](shareholder-ownership-change-monitor.md) | Tracks filings and the register, flags meaningful ownership changes, and drafts outreach for your approval. |
@@ -484,6 +500,8 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [Underwriting Process Improvement Assistant](underwriting-process-improvement-assistant.md) | Analyzes underwriting data, automates risk assessment, and supports faster, accurate decisions. |
 | [Underwriting Support Assistant](underwriting-support-assistant.md) | Streamlines underwriting data, risk, policy, and compliance tasks for insurance risk analysts. |
 | [Unusual Trading Watch](unusual-trading-watch.md) | Spots unusual trading and short interest moves the same day and explains or escalates them. |
+| [US Market Bubble Detector](us-market-bubble-detector.md) | Quantitatively assesses US market bubble risk and suggests risk budgets. |
+| [US Stock Analyzer](us-stock-analyzer.md) | Analyzes US stocks with fundamentals, technicals, comparisons, and investment reports. |
 | [Use Tax Accrual Review](use-tax-accrual-review.md) | Scans paid invoices for untaxed purchases and builds the use tax accrual with support for every item. |
 | [Valuation Methods Cross-Check](valuation-methods-cross-check.md) | Runs DCF, comparables and precedent transactions on one dataset and reconciles the gaps. |
 | [Variance Report for Finance Teams](variance-report-for-finance-teams.md) | Analyzes budgets, forecasts, and reports for finance specialists. |
@@ -497,6 +515,7 @@ Clean, query, chart and explain data. 501 Grok Bot templates, 353 of them filed 
 | [VP Portfolio Insight Copilot](../../executives-and-strategy/data-analysis/vp-portfolio-insight-copilot.md) | Analyzes investments, builds models, and tracks performance for finance leaders. |
 | [Wash Sale Tax Lot Tracker](wash-sale-tax-lot-tracker.md) | Builds a wash sale schedule with adjusted cost basis that reconciles to every broker tax form. |
 | [Watchlist Setup Screener](watchlist-setup-screener.md) | Screens your watchlist against your written setup rules and returns a ranked, checked candidate list each morning. |
+| [Weekly Chart Analyst](weekly-chart-analyst.md) | Analyzes weekly price charts to identify trends, levels, and probabilistic scenarios. |
 | [Weekly Metrics Reconciliation](weekly-metrics-reconciliation.md) | Pulls figures from billing, analytics and CRM, reconciles them and drafts the weekly review for your approval. |
 | [Weekly Operating KPI Review](../../executives-and-strategy/data-analysis/weekly-operating-kpi-review.md) | Pulls your weekly KPIs, explains every exception with an owner action, and drafts the leadership pack for your approval. |
 | [Weekly Prime Cost Review](weekly-prime-cost-review.md) | Turns weekly sales, purchases, counts and payroll into a prime cost report with drivers and drafted actions. |

@@ -1,6 +1,6 @@
 # Research templates for Science and Research
 
-Find sources, compare evidence and summarise what is known. 250 Grok Bot templates, 198 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 251 Grok Bot templates, 199 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -12,6 +12,7 @@ Find sources, compare evidence and summarise what is known. 250 Grok Bot templat
 | [Adaptyv](adaptyv.md) | Submit protein sequences for experimental validation and retrieve results. |
 | [Agent Overview](agent-overview.md) | Coordinates a multi-agent team to produce academic-quality research reports. |
 | [Agents Llamaindex](agents-llamaindex.md) | Ingests documents from 300+ sources and answers questions about them using RAG. |
+| [AI Evidence Tracer](ai-evidence-tracer.md) | Trace AI-enabled scientific findings to original papers and clarify what was tested and what remains unshown. |
 | [AI News finding Bot](ai-news-finding-bot.md) | Finds and summarizes AI news from trusted sources daily. |
 | [Alphafold Database](alphafold-database.md) | Retrieves AlphaFold-predicted protein structures by UniProt ID and analyzes confidence metrics. |
 | [Alternative Fuel Research Assistant](alternative-fuel-research-assistant.md) | Accelerates alternative fuel research by analyzing data, summarizing studies, and drafting proposals. |

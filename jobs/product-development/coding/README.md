@@ -1,6 +1,6 @@
 # Coding templates for Product Development
 
-Write, review, test and debug software. 406 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 407 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -101,6 +101,7 @@ Write, review, test and debug software. 406 Grok Bot templates, 5 of them filed 
 | [Copilot Delegate](../../it-and-development/coding/copilot-delegate.md) | Orchestrate coding tasks by delegating to GitHub Copilot CLI and reviewing its output. |
 | [Copilot Sdk](../../it-and-development/coding/copilot-sdk.md) | Build apps that programmatically interact with GitHub Copilot via JSON-RPC. |
 | [Core Components](../../it-and-development/coding/core-components.md) | Enforce design tokens and core components for consistent UI development. |
+| [Corpus Fix Verifier](../../it-and-development/coding/corpus-fix-verifier.md) | Verify PRs or releases against your own large corpus with paired metrics. |
 | [Cpp Pro](../../it-and-development/coding/cpp-pro.md) | Write modern C++ code with RAII, smart pointers, and STL algorithms. |
 | [Cqrs Implementation](../../it-and-development/coding/cqrs-implementation.md) | Implement CQRS to separate read and write models for scalable architectures. |
 | [Crafting Effective Readmes](../../it-and-development/coding/crafting-effective-readmes.md) | Write or improve README files matched to your audience and project type. |

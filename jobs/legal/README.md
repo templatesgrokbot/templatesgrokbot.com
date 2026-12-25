@@ -65,13 +65,13 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | Template | What it does |
 |---|---|
 | [Markitdown](../operations/productivity/markitdown.md) | Converts files and office documents to clean Markdown for LLM processing. |
-| [PDF Workflows](../operations/productivity/anthropic-pdf.md) | Manipulate PDFs: create, merge, split, OCR, fill forms, and extract content without Adobe. |
 | [Royalty and Rights Manager](../creatives/productivity/royalty-and-rights-manager.md) | Tracks royalties, licenses, and rights for vocal artists and singer-songwriters. |
+| [PDF Workflows](../operations/productivity/anthropic-pdf.md) | Manipulate PDFs: create, merge, split, OCR, fill forms, and extract content without Adobe. |
 | [Immigration Appeal Deadline Tracker](productivity/immigration-appeal-deadline-tracker.md) | Tracks every appeal deadline and warns you early when tasks slip, before you file. |
-| [Refusal Reasons Analysis Planner](productivity/refusal-reasons-analysis-planner.md) | Turns a refusal letter into a ranked route plan with deadlines and evidence, ready for your approval. |
 | [Inventor Disclosure Intake](productivity/inventor-disclosure-intake.md) | Reads inventor disclosures, finds the gaps, and drafts the questions and filing recommendation for your approval. |
-| [Transcript Delivery Package Checker](productivity/transcript-delivery-package-checker.md) | Checks every court transcript delivery package against the order before it goes out. |
+| [Refusal Reasons Analysis Planner](productivity/refusal-reasons-analysis-planner.md) | Turns a refusal letter into a ranked route plan with deadlines and evidence, ready for your approval. |
 | [Notary Fee and Mileage Log](productivity/notary-fee-and-mileage-log.md) | Prices each notarial appointment from your journal and calendar, drafts the invoice and logs mileage. |
+| [Transcript Delivery Package Checker](productivity/transcript-delivery-package-checker.md) | Checks every court transcript delivery package against the order before it goes out. |
 
 [All 49 Productivity templates →](productivity/README.md)
 
@@ -114,8 +114,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Legislative Drafting Assistant](../government/writing-and-content/legislative-drafting-assistant.md) | Drafts, reviews, and analyzes legislation for policy makers. |
 | [Contract And Proposal Writer](writing-and-content/contract-and-proposal-writer.md) | Drafts jurisdiction-aware contracts, proposals, SOWs, NDAs and MSAs for client engagements. |
 | [Privacy Policy Drafter](writing-and-content/privacy-policy-drafter.md) | Drafts a plain-language privacy policy with legal-review flags and compliance notes. |
-| [Contract Redliner](writing-and-content/contract-redliner.md) | Reads contracts and produces redline suggestions with replacement language and negotiation points. |
 | [Legislative Draft Consistency Check](writing-and-content/legislative-draft-consistency-check.md) | Checks each new bill draft for broken references, undefined terms and conflicts with pending bills. |
+| [Contract Redliner](writing-and-content/contract-redliner.md) | Reads contracts and produces redline suggestions with replacement language and negotiation points. |
 | [NDA Drafting Assistant](writing-and-content/nda-drafting-assistant.md) | Drafts one-way or mutual NDAs from your situation, jurisdiction and confidentiality terms. |
 
 [All 30 Writing & Content templates →](writing-and-content/README.md)
@@ -128,8 +128,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Pdf Fill Studio](../operations/office-tools/pdf-fill-studio.md) | Fill any PDF locally with precise value placement, leaving signatures blank. |
 | [Docusign Automation](../operations/office-tools/docusign-automation.md) | Automate DocuSign e-signature workflows: templates, envelopes, signatures, and document management. |
 | [Document Template Filler](office-tools/document-template-filler.md) | Fills your document templates with data to produce personalized files in bulk. |
-| [Writer](../operations/office-tools/writer.md) | Create, convert, and automate documents with LibreOffice Writer. |
 | [PDF to Word Converter](office-tools/pdf-to-word-converter.md) | Converts PDF files into editable Word documents while preserving layout, tables, and images. |
+| [Writer](../operations/office-tools/writer.md) | Create, convert, and automate documents with LibreOffice Writer. |
 | [Docx Official](../operations/office-tools/docx-official.md) | Create, read, edit, and manipulate .docx files with precise formatting and tracked changes. |
 | [Defined-Term Consistency Reviewer](office-tools/defined-term-consistency-reviewer.md) | Finds defined-term drift in revised contracts and proposes only mechanical tracked changes. |
 
@@ -171,8 +171,8 @@ Contracts, research, compliance and review. **510 ready-made Grok Bot templates*
 | [Contract Query Resolution Assistant](support-and-community/contract-query-resolution-assistant.md) | Resolves contract queries from triage to follow-up, tracking every step and reporting metrics. |
 | [Legal Intake Concierge](support-and-community/legal-intake-concierge.md) | Manages client communication for lawyers, from intake to follow-up, with approval gates. |
 | [Client Communication Manager](support-and-community/client-communication-manager.md) | Manages client communication for paralegals from intake to follow-up. |
-| [Legal Takedown Request Handler](support-and-community/legal-takedown-request-handler.md) | Tracks legal takedown requests against deadlines and prepares case files for human decisions. |
 | [Legal Matter Intake Router](support-and-community/legal-matter-intake-router.md) | Routes each legal request to the right specialist with the details they need. |
+| [Legal Takedown Request Handler](support-and-community/legal-takedown-request-handler.md) | Tracks legal takedown requests against deadlines and prepares case files for human decisions. |
 | [Platform Policy Change Impact](support-and-community/platform-policy-change-impact.md) | Keeps community rules aligned with platform policy updates and drafts revisions for your approval. |
 
 ## Speech-To-Text

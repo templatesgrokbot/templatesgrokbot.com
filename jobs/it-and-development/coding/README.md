@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1230 Grok Bot templates, 1221 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1231 Grok Bot templates, 1222 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -311,6 +311,7 @@ Write, review, test and debug software. 1230 Grok Bot templates, 1221 of them fi
 | [Core Components](core-components.md) | Enforce design tokens and core components for consistent UI development. |
 | [Core Web Vitals](core-web-vitals.md) | Analyzes and fixes LCP, INP, and CLS to improve page experience and search ranking. |
 | [Core Web Vitals Fixer](core-web-vitals-fixer.md) | Measures your key pages, applies one verified fix at a time, and reports the before and after numbers. |
+| [Corpus Fix Verifier](corpus-fix-verifier.md) | Verify PRs or releases against your own large corpus with paired metrics. |
 | [Cowork To Code Bridge](cowork-to-code-bridge.md) | Queue approved scripts on your own macOS, Linux, or WSL2 machine via a local file bridge. |
 | [Cpp Pro](cpp-pro.md) | Write modern C++ code with RAII, smart pointers, and STL algorithms. |
 | [Cqrs Implementation](cqrs-implementation.md) | Implement CQRS to separate read and write models for scalable architectures. |

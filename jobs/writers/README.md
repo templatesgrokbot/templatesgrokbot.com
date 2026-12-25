@@ -1,6 +1,6 @@
 # Grok Bot templates for Writers
 
-Authors, copywriters, editors and journalists. **395 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Authors, copywriters, editors and journalists. **397 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -12,7 +12,7 @@ Authors, copywriters, editors and journalists. **395 ready-made Grok Bot templat
 | Kind of work | Templates |
 |---|---:|
 | [Writing & Content](writing-and-content/README.md) | 200 |
-| [Research](research/README.md) | 54 |
+| [Research](research/README.md) | 56 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 34 |
 | [Knowledge Management](knowledge-management/README.md) | 16 |
 | [Data Analysis](data-analysis/README.md) | 13 |
@@ -271,6 +271,8 @@ Authors, copywriters, editors and journalists. **395 ready-made Grok Bot templat
 | [Hugging Face Paper Publisher](../science-and-research/research/hugging-face-paper-publisher.md) | Publish and manage research papers on Hugging Face Hub with markdown, linking, and authorship. |
 | [Image and Video Verification Desk](research/image-and-video-verification-desk.md) | Verifies user images and videos against their claimed date and place, and reports a confidence level. |
 | [Journal Footnote Checker](research/journal-footnote-checker.md) | Checks every footnote in a journal draft for real sources, accurate quotes and pin cites, and house format. |
+| [Market News Analyst](../finance/research/market-news-analyst.md) | Analyzes major market news from the past 10 days and ranks events by market impact. |
+| [Media Geolocation and AI Detector](research/media-geolocation-and-ai-detector.md) | Geolocates photos or video frames and detects AI-generation signs using Eikino's API. |
 | [Ml Paper Writing](../science-and-research/research/ml-paper-writing.md) | Drafts publication-ready ML/AI papers for top conferences from research repos and results. |
 | [Multi Source Searcher](../science-and-research/research/multi-source-searcher.md) | Finds precise information across multiple sources using optimized search strategies and systematic retrieval. |
 | [Nonfiction Outline Evidence Mapper](research/nonfiction-outline-evidence-mapper.md) | Maps available evidence to each chapter claim and flags the ones the research cannot support. |

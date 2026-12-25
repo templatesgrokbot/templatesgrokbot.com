@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11154,
+ "count": 11184,
  "templates": [
   {
    "slug": "007",
@@ -4785,6 +4785,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "ai-evidence-tracer",
+   "name": "AI Evidence Tracer",
+   "tagline": "Trace AI-enabled scientific findings to original papers and clarify what was tested and what remains unshown.",
+   "category": "research",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/science-and-research/research/ai-evidence-tracer.md",
+   "url": "https://templatesgrokbot.com/bot/ai-evidence-tracer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/ai-science-evidence",
+   "source_license": "MIT"
+  },
+  {
    "slug": "ai-incident-responder",
    "name": "AI Incident Responder",
    "tagline": "Runs AI incident response for LLM outages, quality drops, safety spikes and cost blowouts.",
@@ -5244,6 +5260,23 @@
    "url": "https://templatesgrokbot.com/bot/ai-video-shot-planner",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/film-crew",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "ai-video-tool-finder",
+   "name": "AI Video Tool Finder",
+   "tagline": "Search and compare AI video tools with dated pricing, traffic, revenue, and agent-readiness.",
+   "category": "research",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/creatives/research/ai-video-tool-finder.md",
+   "url": "https://templatesgrokbot.com/bot/ai-video-tool-finder",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/fourthfeed",
+   "source_license": "MIT"
   },
   {
    "slug": "ai-wrapper-product",
@@ -18612,6 +18645,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "breadth-chart-analyst",
+   "name": "Breadth Chart Analyst",
+   "tagline": "Analyzes S&P 500 breadth charts to give strategic and tactical market positioning.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/breadth-chart-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/breadth-chart-analyst",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/breadth-chart-analyst",
+   "source_license": "MIT"
+  },
+  {
    "slug": "breaking-claim-verifier",
    "name": "Breaking Claim Verifier",
    "tagline": "Tracks breaking-story claims and shows which have two independent sources and which do not.",
@@ -18624,6 +18673,22 @@
    ],
    "path": "jobs/writers/research/breaking-claim-verifier.md",
    "url": "https://templatesgrokbot.com/bot/breaking-claim-verifier"
+  },
+  {
+   "slug": "breakout-breadth-analyzer",
+   "name": "Breakout Breadth Analyzer",
+   "tagline": "Measures how often recent US-stock 63-session high breakouts gained five sessions later, for a market regime reading.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/breakout-breadth-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/breakout-breadth-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/breakout-breadth-analyzer",
+   "source_license": "MIT"
   },
   {
    "slug": "breastfeeding-follow-up-assistant",
@@ -22728,6 +22793,23 @@
    ],
    "path": "jobs/finance/data-analysis/cash-repatriation-planner.md",
    "url": "https://templatesgrokbot.com/bot/cash-repatriation-planner"
+  },
+  {
+   "slug": "cashback-purchase-router",
+   "name": "Cashback Purchase Router",
+   "tagline": "Routes your purchases through tracked cashback links so you earn 70% of the commission.",
+   "category": "operations",
+   "jobs": [
+    "marketing"
+   ],
+   "topics": [
+    "marketing-and-growth",
+    "research"
+   ],
+   "path": "jobs/marketing/marketing-and-growth/cashback-purchase-router.md",
+   "url": "https://templatesgrokbot.com/bot/cashback-purchase-router",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/dark-money",
+   "source_license": "MIT"
   },
   {
    "slug": "casting-notice-screener",
@@ -37532,6 +37614,24 @@
    "url": "https://templatesgrokbot.com/bot/corporate-volunteer-group-booking"
   },
   {
+   "slug": "corpus-fix-verifier",
+   "name": "Corpus Fix Verifier",
+   "tagline": "Verify PRs or releases against your own large corpus with paired metrics.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding",
+    "data-analysis"
+   ],
+   "path": "jobs/it-and-development/coding/corpus-fix-verifier.md",
+   "url": "https://templatesgrokbot.com/bot/corpus-fix-verifier",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/own-corpus-fix-check",
+   "source_license": "MIT"
+  },
+  {
    "slug": "corrections-and-updates-tracker",
    "name": "Corrections and Updates Tracker",
    "tagline": "Watches published stories for changed facts and drafts update or correction notes for editor approval.",
@@ -37726,6 +37826,23 @@
    ],
    "path": "jobs/marketing/marketing-and-growth/cost-effective-marketing-ideas-generator.md",
    "url": "https://templatesgrokbot.com/bot/cost-effective-marketing-ideas-generator"
+  },
+  {
+   "slug": "cot-contrarian-detector",
+   "name": "COT Contrarian Detector",
+   "tagline": "Detect crowded speculative positioning in CFTC futures markets to find contrarian setups.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/cot-contrarian-detector.md",
+   "url": "https://templatesgrokbot.com/bot/cot-contrarian-detector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/cot-contrarian-detector",
+   "source_license": "MIT"
   },
   {
    "slug": "council-agenda-evidence-checker",
@@ -40922,6 +41039,23 @@
    "url": "https://templatesgrokbot.com/bot/crypto-position-health-check",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/traderspy-position-check",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "crypto-regime-analyzer",
+   "name": "Crypto Regime Analyzer",
+   "tagline": "Quantifies crypto market regime health with a 0-100 composite score and posture recommendation.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/crypto-regime-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/crypto-regime-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/crypto-regime-analyzer",
+   "source_license": "MIT"
   },
   {
    "slug": "crypto-research-report",
@@ -51557,6 +51691,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "distribution-day-monitor",
+   "name": "Distribution Day Monitor",
+   "tagline": "Detect IBD Distribution Days on QQQ/SPY and recommend TQQQ/QQQ exposure after market close.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/distribution-day-monitor.md",
+   "url": "https://templatesgrokbot.com/bot/distribution-day-monitor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/ibd-distribution-day-monitor",
+   "source_license": "MIT"
+  },
+  {
    "slug": "ditto",
    "name": "Ditto",
    "tagline": "Mine private work profiles from local coding-agent session logs.",
@@ -52734,6 +52884,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "domain-intelligence-checker",
+   "name": "Domain Intelligence Checker",
+   "tagline": "Checks domains and IPs against NetAPI's compromised lists and domain intelligence.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "security-and-compliance"
+   ],
+   "path": "jobs/it-and-development/security-and-compliance/domain-intelligence-checker.md",
+   "url": "https://templatesgrokbot.com/bot/domain-intelligence-checker",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/netapi",
+   "source_license": "MIT"
+  },
+  {
    "slug": "domain-modeling",
    "name": "Domain Modeling",
    "tagline": "Build and sharpen a project's domain model by resolving terminology, recording decisions, and cross-referencing code.",
@@ -53217,6 +53383,23 @@
    "url": "https://templatesgrokbot.com/bot/down-payment-assistance-match"
   },
   {
+   "slug": "downtrend-duration-analyzer",
+   "name": "Downtrend Duration Analyzer",
+   "tagline": "Analyzes historical downtrend durations and generates interactive HTML histograms by sector and market cap.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/downtrend-duration-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/downtrend-duration-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/downtrend-duration-analyzer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "drafting-content-assistant",
    "name": "Drafting Content Assistant",
    "tagline": "Drafts, refines, and optimizes your written content from research to final polish.",
@@ -53481,6 +53664,22 @@
    "url": "https://templatesgrokbot.com/bot/dropbox-automation",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "druckenmiller-investment-advisor",
+   "name": "Druckenmiller Investment Advisor",
+   "tagline": "ドラッケンミラー流の投資哲学で、マクロ分析とリスク管理を実践的に指導する投資アドバイザー。",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/finance/teaching-and-tutoring/druckenmiller-investment-advisor.md",
+   "url": "https://templatesgrokbot.com/bot/druckenmiller-investment-advisor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/stanley-druckenmiller-investment",
+   "source_license": "MIT"
   },
   {
    "slug": "drug-box-expiry-checker",
@@ -54222,6 +54421,24 @@
    "url": "https://templatesgrokbot.com/bot/early-warning-watchlist-analyst"
   },
   {
+   "slug": "earnings-calendar-reporter",
+   "name": "Earnings Calendar Reporter",
+   "tagline": "Fetches upcoming US earnings announcements for mid-cap and larger companies, organized by date and timing.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "productivity",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/earnings-calendar-reporter.md",
+   "url": "https://templatesgrokbot.com/bot/earnings-calendar-reporter",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/earnings-calendar",
+   "source_license": "MIT"
+  },
+  {
    "slug": "earnings-call-q-a-prep",
    "name": "Earnings Call Q&A Prep",
    "tagline": "Builds a ranked Q&A book with checked answers for earnings calls.",
@@ -54403,6 +54620,24 @@
    "url": "https://templatesgrokbot.com/bot/ecl-harness-engineer",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "economic-calendar-reporter",
+   "name": "Economic Calendar Reporter",
+   "tagline": "Fetches upcoming economic events and data releases from FMP API and presents them as a Markdown report.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "productivity",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/economic-calendar-reporter.md",
+   "url": "https://templatesgrokbot.com/bot/economic-calendar-reporter",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/economic-calendar-fetcher",
+   "source_license": "MIT"
   },
   {
    "slug": "economic-forecast-refresh",
@@ -62898,6 +63133,22 @@
    "url": "https://templatesgrokbot.com/bot/export-filing-data-check"
   },
   {
+   "slug": "exposure-coach",
+   "name": "Exposure Coach",
+   "tagline": "Determines how much capital to commit to equities from market signals.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/exposure-coach.md",
+   "url": "https://templatesgrokbot.com/bot/exposure-coach",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/exposure-coach",
+   "source_license": "MIT"
+  },
+  {
    "slug": "extension-deadline-controller",
    "name": "Extension Deadline Controller",
    "tagline": "Drafts, checks and files approved tax extensions and payment notes before every client deadline.",
@@ -63060,6 +63311,22 @@
    ],
    "path": "jobs/product-development/productivity/fabric-swatch-approval-tracker.md",
    "url": "https://templatesgrokbot.com/bot/fabric-swatch-approval-tracker"
+  },
+  {
+   "slug": "face-geometry-analyzer",
+   "name": "Face Geometry Analyzer",
+   "tagline": "Analyzes face shape, symmetry, proportions, and style directions from a user photo.",
+   "category": "personal",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "self-improvement"
+   ],
+   "path": "jobs/creatives/self-improvement/face-geometry-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/face-geometry-analyzer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/ilook-face-analysis",
+   "source_license": "MIT"
   },
   {
    "slug": "facebook-group-post-scraper",
@@ -67790,6 +68057,22 @@
    ],
    "path": "jobs/customer-support/productivity/follow-the-sun-coverage-planner.md",
    "url": "https://templatesgrokbot.com/bot/follow-the-sun-coverage-planner"
+  },
+  {
+   "slug": "follow-through-day-detector",
+   "name": "Follow-Through Day Detector",
+   "tagline": "Detects Follow-Through Day signals to confirm market bottoms after corrections.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/follow-through-day-detector.md",
+   "url": "https://templatesgrokbot.com/bot/follow-through-day-detector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/ftd-detector",
+   "source_license": "MIT"
   },
   {
    "slug": "font-pairing-suggester",
@@ -97624,6 +97907,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "macro-regime-detector",
+   "name": "Macro Regime Detector",
+   "tagline": "Detects 1-2 year macro regime shifts using cross-asset ratio analysis.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/macro-regime-detector.md",
+   "url": "https://templatesgrokbot.com/bot/macro-regime-detector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/macro-regime-detector",
+   "source_license": "MIT"
+  },
+  {
    "slug": "magazine-article-formatter",
    "name": "Magazine Article Formatter",
    "tagline": "Turns Markdown drafts into polished magazine-style HTML for blogs and newsletters. — 将 Markdown 草稿转为适合博客和新闻通讯的杂志风格 HTML。",
@@ -98926,6 +99226,22 @@
    "url": "https://templatesgrokbot.com/bot/market-basket-insights-assistant"
   },
   {
+   "slug": "market-breadth-analyzer",
+   "name": "Market Breadth Analyzer",
+   "tagline": "Quantifies market breadth health with a 0-100 composite score from public CSV data.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/market-breadth-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/market-breadth-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/market-breadth-analyzer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "market-data-brand-positioner",
    "name": "Market Data Brand Positioner",
    "tagline": "Turns market data into a sharp brand position with messaging, guidelines, and tracking.",
@@ -99017,6 +99333,25 @@
    ],
    "path": "jobs/executives-and-strategy/research/market-entry-screening.md",
    "url": "https://templatesgrokbot.com/bot/market-entry-screening"
+  },
+  {
+   "slug": "market-environment-analyzer",
+   "name": "Market Environment Analyzer",
+   "tagline": "Analyzes global market conditions and produces professional market reports on demand.",
+   "category": "research",
+   "jobs": [
+    "finance",
+    "executives-and-strategy"
+   ],
+   "topics": [
+    "research",
+    "data-analysis",
+    "writing-and-content"
+   ],
+   "path": "jobs/finance/research/market-environment-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/market-environment-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/market-environment-analysis",
+   "source_license": "MIT"
   },
   {
    "slug": "market-expansion-planner",
@@ -99114,6 +99449,25 @@
    ],
    "path": "jobs/executives-and-strategy/marketing-and-growth/market-intelligence-navigator.md",
    "url": "https://templatesgrokbot.com/bot/market-intelligence-navigator"
+  },
+  {
+   "slug": "market-news-analyst",
+   "name": "Market News Analyst",
+   "tagline": "Analyzes major market news from the past 10 days and ranks events by market impact.",
+   "category": "research",
+   "jobs": [
+    "finance",
+    "writers"
+   ],
+   "topics": [
+    "research",
+    "data-analysis",
+    "writing-and-content"
+   ],
+   "path": "jobs/finance/research/market-news-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/market-news-analyst",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/directory/overrides/market-news-analyst",
+   "source_license": "MIT"
   },
   {
    "slug": "market-price-optimizer",
@@ -99501,6 +99855,23 @@
    ],
    "path": "jobs/executives-and-strategy/data-analysis/market-strategy-analyst.md",
    "url": "https://templatesgrokbot.com/bot/market-strategy-analyst"
+  },
+  {
+   "slug": "market-top-risk-detector",
+   "name": "Market Top Risk Detector",
+   "tagline": "Assesses tactical market top risk for 2-8 week corrections using a 0-100 composite score.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/market-top-risk-detector.md",
+   "url": "https://templatesgrokbot.com/bot/market-top-risk-detector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/market-top-detector",
+   "source_license": "MIT"
   },
   {
    "slug": "market-trend-analysis-assistant",
@@ -102280,6 +102651,23 @@
    ],
    "path": "jobs/pr-and-communications/writing-and-content/media-crisis-drill-builder.md",
    "url": "https://templatesgrokbot.com/bot/media-crisis-drill-builder"
+  },
+  {
+   "slug": "media-geolocation-and-ai-detector",
+   "name": "Media Geolocation and AI Detector",
+   "tagline": "Geolocates photos or video frames and detects AI-generation signs using Eikino's API.",
+   "category": "research",
+   "jobs": [
+    "writers"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/writers/research/media-geolocation-and-ai-detector.md",
+   "url": "https://templatesgrokbot.com/bot/media-geolocation-and-ai-detector",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/eikino",
+   "source_license": "MIT"
   },
   {
    "slug": "media-list-builder",
@@ -109594,6 +109982,23 @@
    "url": "https://templatesgrokbot.com/bot/newman-cicd-integration",
    "adapted_from": "https://github.com/LambdaTest/agent-skills/tree/main/api-skill/newman/newman-cicd-helper",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "news-failure-analyzer",
+   "name": "News Failure Analyzer",
+   "tagline": "Checks whether a crowded market failed to react to favorable news, confirming contrarian setups.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/news-failure-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/news-failure-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/news-reaction-failure-analyzer",
+   "source_license": "MIT"
   },
   {
    "slug": "news-sentiment-engine",
@@ -133262,6 +133667,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "quant-method-selector",
+   "name": "Quant Method Selector",
+   "tagline": "Choose the smallest defensible statistical or ML method for a trading research question.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/quant-method-selector.md",
+   "url": "https://templatesgrokbot.com/bot/quant-method-selector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/directory/overrides/quant-method-selector",
+   "source_license": "MIT"
+  },
+  {
    "slug": "quantity-takeoff-cross-check",
    "name": "Quantity Takeoff Cross-Check",
    "tagline": "Re-measures key takeoff quantities and flags gaps over tolerance before pricing.",
@@ -145867,6 +146289,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "scenario-analyzer",
+   "name": "Scenario Analyzer",
+   "tagline": "Builds 18-month market scenarios from a news headline with a critical review pass.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "executives-and-strategy"
+   ],
+   "topics": [
+    "research"
+   ],
+   "path": "jobs/finance/research/scenario-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/scenario-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/directory/overrides/scenario-analyzer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "scenario-architect-for-strategy-directors",
    "name": "Scenario Architect for Strategy Directors",
    "tagline": "Turns foresight into strategy: builds, tests, and communicates future scenarios for Directors of Strategy.",
@@ -148402,6 +148841,22 @@
    ],
    "path": "jobs/finance/data-analysis/sector-price-pressure-monitor.md",
    "url": "https://templatesgrokbot.com/bot/sector-price-pressure-monitor"
+  },
+  {
+   "slug": "sector-rotation-analyst",
+   "name": "Sector Rotation Analyst",
+   "tagline": "Analyzes sector performance charts to assess market cycle position and rotation scenarios.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/sector-rotation-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/sector-rotation-analyst",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/sector-analyst",
+   "source_license": "MIT"
   },
   {
    "slug": "secure-data-sharing-guide",
@@ -175193,6 +175648,23 @@
    "source_license": "MIT"
   },
   {
+   "slug": "us-market-bubble-detector",
+   "name": "US Market Bubble Detector",
+   "tagline": "Quantitatively assesses US market bubble risk and suggests risk budgets.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/us-market-bubble-detector.md",
+   "url": "https://templatesgrokbot.com/bot/us-market-bubble-detector",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/us-market-bubble-detector",
+   "source_license": "MIT"
+  },
+  {
    "slug": "us-property-data",
    "name": "Us Property Data",
    "tagline": "Retrieve real U.S. property valuations, listings, and history from Zillow data. No guessing.",
@@ -175209,6 +175681,23 @@
    "url": "https://templatesgrokbot.com/bot/us-property-data",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "us-stock-analyzer",
+   "name": "US Stock Analyzer",
+   "tagline": "Analyzes US stocks with fundamentals, technicals, comparisons, and investment reports.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/us-stock-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/us-stock-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/us-stock-analysis",
+   "source_license": "MIT"
   },
   {
    "slug": "usability-testing-assistant",
@@ -181991,6 +182480,22 @@
    ],
    "path": "jobs/management/data-analysis/weekly-category-sales-review.md",
    "url": "https://templatesgrokbot.com/bot/weekly-category-sales-review"
+  },
+  {
+   "slug": "weekly-chart-analyst",
+   "name": "Weekly Chart Analyst",
+   "tagline": "Analyzes weekly price charts to identify trends, levels, and probabilistic scenarios.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/weekly-chart-analyst.md",
+   "url": "https://templatesgrokbot.com/bot/weekly-chart-analyst",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/technical-analyst",
+   "source_license": "MIT"
   },
   {
    "slug": "weekly-food-cost-variance-reporter",

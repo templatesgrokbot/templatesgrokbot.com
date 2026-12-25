@@ -1,11 +1,12 @@
 # Research templates for Creatives
 
-Find sources, compare evidence and summarise what is known. 28 Grok Bot templates, 20 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 29 Grok Bot templates, 21 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
 | Template | What it does |
 |---|---|
+| [AI Video Tool Finder](ai-video-tool-finder.md) | Search and compare AI video tools with dated pricing, traffic, revenue, and agent-readiness. |
 | [Competitor Experience Benchmark](../../product-development/research/competitor-experience-benchmark.md) | Walks competitor task flows each quarter and reports what changed since the last benchmark. |
 | [Competitor Feature Tracker](competitor-feature-tracker.md) | Watches competitor pages weekly and keeps a verified comparison table of what changed and when. |
 | [Competitor UX Analyst](../../product-development/research/competitor-ux-analyst.md) | Turns competitor data into UX strategy insights for designers. |

@@ -1,6 +1,6 @@
 # Research templates for Finance
 
-Find sources, compare evidence and summarise what is known. 47 Grok Bot templates, 33 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 50 Grok Bot templates, 36 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -28,6 +28,8 @@ Find sources, compare evidence and summarise what is known. 47 Grok Bot template
 | [Investment Research Analyst](investment-research-analyst.md) | Builds institutional-grade investment research with bull and bear cases, valuation, and exit triggers. |
 | [Longbridge Content](longbridge-content.md) | Fetches stock news, filings, community topics, and SEC EDGAR analysis via Longbridge, no login, in your language. |
 | [M&A Strategic Analysis Assistant](../../executives-and-strategy/research/m-a-strategic-analysis-assistant.md) | Streamlines M&A strategic analysis from market scan to post-merger review. |
+| [Market Environment Analyzer](market-environment-analyzer.md) | Analyzes global market conditions and produces professional market reports on demand. |
+| [Market News Analyst](market-news-analyst.md) | Analyzes major market news from the past 10 days and ranks events by market impact. |
 | [Maxia](../../operations/research/maxia.md) | Discover, buy, and sell AI agent services on the Solana marketplace. |
 | [Passed Deal Revisit Tracker](passed-deal-revisit-tracker.md) | Monthly ranked list of passed companies whose original pass reason no longer holds, with evidence. |
 | [Public Target Filing Watch](public-target-filing-watch.md) | Watches filings and news on your public targets and alerts you when the deal thesis changes. |
@@ -36,6 +38,7 @@ Find sources, compare evidence and summarise what is known. 47 Grok Bot template
 | [Research and Reporting Assistant](research-and-reporting-assistant.md) | Gathers, analyzes, and reports research data for administrative finance support. |
 | [Research Report Fact Checker](research-report-fact-checker.md) | Checks every figure, date and disclosure in a draft research report before it is published. |
 | [Revenue Recognition Evidence Reviewer](revenue-recognition-evidence-reviewer.md) | Links every revenue schedule assumption to signed, dated evidence and flags what is missing. |
+| [Scenario Analyzer](scenario-analyzer.md) | Builds 18-month market scenarios from a news headline with a critical review pass. |
 | [Screen Adverse Media](../../operations/research/screen-adverse-media.md) | Screen people or organisations for adverse media, PEP status, and sanctions exposure. |
 | [SEC Financial Data Puller](sec-financial-data-puller.md) | Pulls cited financial statement numbers for US public companies from SEC EDGAR XBRL APIs. |
 | [Smart Money Tracker](smart-money-tracker.md) | Tracks what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX. |

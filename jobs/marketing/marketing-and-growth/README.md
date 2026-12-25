@@ -1,6 +1,6 @@
 # Marketing & Growth templates for Marketing
 
-Campaigns, ads, conversion and launch plans. 506 Grok Bot templates, 299 of them filed in this folder; the others live under their main field and are linked from here.
+Campaigns, ads, conversion and launch plans. 507 Grok Bot templates, 300 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -81,6 +81,7 @@ Campaigns, ads, conversion and launch plans. 506 Grok Bot templates, 299 of them
 | [Campaign ROI Calculator](campaign-roi-calculator.md) | Models creator campaign ROI, ROAS and CAC from your inputs and shows whether the budget holds up. |
 | [Campaign ROI Orchestrator](../../executives-and-strategy/marketing-and-growth/campaign-roi-orchestrator.md) | Plans, runs, and optimizes influencer partnerships from discovery to ROI. |
 | [Campaign UTM Integrity Checker](campaign-utm-integrity-checker.md) | Checks every campaign link's tracking parameters and follows each redirect to the final page before publishing. |
+| [Cashback Purchase Router](cashback-purchase-router.md) | Routes your purchases through tracked cashback links so you earn 70% of the commission. |
 | [CDO Marketing Strategy Builder](../../executives-and-strategy/marketing-and-growth/cdo-marketing-strategy-builder.md) | Builds and runs a complete digital marketing strategy from research to reporting. |
 | [Channel Mix Budget Allocator](../../executives-and-strategy/marketing-and-growth/channel-mix-budget-allocator.md) | Optimizes marketing budget allocation across channels, campaigns, and segments using data analysis. |
 | [ChatGPT Ads Experiment Planner](chatgpt-ads-experiment-planner.md) | Plans and reviews ChatGPT Ads experiments without assuming platform access. |

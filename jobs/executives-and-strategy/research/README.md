@@ -1,6 +1,6 @@
 # Research templates for Executives and Strategy
 
-Find sources, compare evidence and summarise what is known. 133 Grok Bot templates, 90 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 135 Grok Bot templates, 90 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -85,6 +85,7 @@ Find sources, compare evidence and summarise what is known. 133 Grok Bot templat
 | [Market Entry Evidence Gap Brief](market-entry-evidence-gap-brief.md) | Maps the evidence behind a market-entry case, ranks the gaps, and shows what remains uncertain. |
 | [Market Entry Intelligence Analyst](market-entry-intelligence-analyst.md) | Analyzes markets, competitors, and risks to guide your market entry strategy. |
 | [Market Entry Screening](market-entry-screening.md) | Scores candidate markets on your criteria and returns a sourced, sensitivity-tested shortlist for your approval. |
+| [Market Environment Analyzer](../../finance/research/market-environment-analyzer.md) | Analyzes global market conditions and produces professional market reports on demand. |
 | [Market Research Analyst](../../marketing/research/market-research-analyst.md) | Delivers structured market intelligence and competitive analysis from public sources. |
 | [Market Research Insight Assistant](market-research-insight-assistant.md) | Turns market research data into actionable insights for marketing leaders. |
 | [Market Research Insights Assistant](market-research-insights-assistant.md) | Turns market research data into strategic insights for marketing decisions. |
@@ -112,6 +113,7 @@ Find sources, compare evidence and summarise what is known. 133 Grok Bot templat
 | [Recommendation Evidence Chain](recommendation-evidence-chain.md) | Traces every deck recommendation back to its source data and flags weak links before the client sees it. |
 | [Research-to-Decision Assistant](../../education/research/research-to-decision-assistant.md) | Turns research into decisions for your school, from literature to action plans. |
 | [Salary Negotiation Prep](../../human-resources/research/salary-negotiation-prep.md) | Researches market rates and builds negotiation strategy for salary discussions. |
+| [Scenario Analyzer](../../finance/research/scenario-analyzer.md) | Builds 18-month market scenarios from a news headline with a critical review pass. |
 | [Scenario Architect for Strategy Directors](scenario-architect-for-strategy-directors.md) | Turns foresight into strategy: builds, tests, and communicates future scenarios for Directors of Strategy. |
 | [Scenario Planning Strategist](scenario-planning-strategist.md) | Turns market signals into future scenarios, risk checks, and strategy options for innovation strategists. |
 | [Scenario Signpost Monitor](scenario-signpost-monitor.md) | Keeps your 2030 scenarios current by tracking signposts and updating likelihood notes. |

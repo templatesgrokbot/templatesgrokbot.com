@@ -1,6 +1,6 @@
 # Research templates for Writers
 
-Find sources, compare evidence and summarise what is known. 54 Grok Bot templates, 26 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 56 Grok Bot templates, 27 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -33,6 +33,8 @@ Find sources, compare evidence and summarise what is known. 54 Grok Bot template
 | [Hugging Face Paper Publisher](../../science-and-research/research/hugging-face-paper-publisher.md) | Publish and manage research papers on Hugging Face Hub with markdown, linking, and authorship. |
 | [Image and Video Verification Desk](image-and-video-verification-desk.md) | Verifies user images and videos against their claimed date and place, and reports a confidence level. |
 | [Journal Footnote Checker](journal-footnote-checker.md) | Checks every footnote in a journal draft for real sources, accurate quotes and pin cites, and house format. |
+| [Market News Analyst](../../finance/research/market-news-analyst.md) | Analyzes major market news from the past 10 days and ranks events by market impact. |
+| [Media Geolocation and AI Detector](media-geolocation-and-ai-detector.md) | Geolocates photos or video frames and detects AI-generation signs using Eikino's API. |
 | [Ml Paper Writing](../../science-and-research/research/ml-paper-writing.md) | Drafts publication-ready ML/AI papers for top conferences from research repos and results. |
 | [Multi Source Searcher](../../science-and-research/research/multi-source-searcher.md) | Finds precise information across multiple sources using optimized search strategies and systematic retrieval. |
 | [Nonfiction Outline Evidence Mapper](nonfiction-outline-evidence-mapper.md) | Maps available evidence to each chapter claim and flags the ones the research cannot support. |

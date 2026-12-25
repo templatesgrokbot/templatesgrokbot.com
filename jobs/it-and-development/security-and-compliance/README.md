@@ -1,6 +1,6 @@
 # Security & Compliance templates for IT and Development
 
-Authorised security testing, audits and regulatory work. 475 Grok Bot templates, 460 of them filed in this folder; the others live under their main field and are linked from here.
+Authorised security testing, audits and regulatory work. 476 Grok Bot templates, 461 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -150,6 +150,7 @@ Authorised security testing, audits and regulatory work. 475 Grok Bot templates,
 | [Django Access Review](django-access-review.md) | Investigate Django access control and IDOR vulnerabilities through code tracing. |
 | [Docs Generator](docs-generator.md) | Generate structured security reports from completed analysis with evidence-backed templates. |
 | [DOM Vulnerability Hunter](dom-vulnerability-hunter.md) | Hunt client-side DOM vulnerabilities in web applications. |
+| [Domain Intelligence Checker](domain-intelligence-checker.md) | Checks domains and IPs against NetAPI's compromised lists and domain intelligence. |
 | [Dynamic Application Security Testing](dynamic-application-security-testing.md) | Runs authorized dynamic security scans on your web apps and reports verified findings. |
 | [Edr Bypass Re](edr-bypass-re.md) | Reverse-engineer EDR internals and study bypass techniques in authorized labs only. |
 | [Email Security](email-security.md) | Authorized email security review: phishing, SPF/DKIM/DMARC, BEC, and token abuse. |

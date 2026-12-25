@@ -1,6 +1,6 @@
 # Data Analysis templates for Science and Research
 
-Clean, query, chart and explain data. 365 Grok Bot templates, 248 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -270,6 +270,7 @@ Clean, query, chart and explain data. 365 Grok Bot templates, 248 of them filed 
 | [Qualitative Coding Consistency](qualitative-coding-consistency.md) | Reaches a stable codebook with agreement high enough to trust the themes. |
 | [Qualitative Data Analysis Assistant](qualitative-data-analysis-assistant.md) | Analyzes qualitative data to surface themes, sentiments, and insights for research associates. |
 | [Quant Analyst](../../finance/data-analysis/quant-analyst.md) | Builds and backtests quantitative trading strategies with transaction costs and risk analytics for portfolios and derivatives. |
+| [Quant Method Selector](../../finance/data-analysis/quant-method-selector.md) | Choose the smallest defensible statistical or ML method for a trading research question. |
 | [Qutip](qutip.md) | Simulate and analyze quantum systems using QuTiP in Python. |
 | [R&D Cost-Benefit Analyst](../../product-development/data-analysis/r-d-cost-benefit-analyst.md) | Runs cost-benefit analysis for R&D projects from data collection to decision support. |
 | [R&D Data Analysis Assistant](../../product-development/data-analysis/r-d-data-analysis-assistant.md) | Collects, cleans, analyzes, and visualizes data for R&D engineers, from scraping to dashboards. |
