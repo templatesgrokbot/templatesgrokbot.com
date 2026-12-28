@@ -1,6 +1,6 @@
 # Research templates for Finance
 
-Find sources, compare evidence and summarise what is known. 50 Grok Bot templates, 36 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 52 Grok Bot templates, 38 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -19,6 +19,8 @@ Find sources, compare evidence and summarise what is known. 50 Grok Bot template
 | [Crypto Research Report](crypto-research-report.md) | Turns the project details you supply into a structured crypto research report with tokenomics, on-chain and risk sections. |
 | [Deal Screening Assistant](deal-screening-assistant.md) | Screens inbound deals against your fund's mandate and returns a scored summary with a clear next step. |
 | [Deal Sourcing Analyst](../../executives-and-strategy/research/deal-sourcing-analyst.md) | M&A analysis assistant for due diligence, market research, and deal sourcing. |
+| [Edge Candidate Exporter](edge-candidate-exporter.md) | Turns daily market observations into prioritized research tickets and validates exportable strategy specs for pipeline handoff. |
+| [Edge Pipeline Orchestrator](edge-pipeline-orchestrator.md) | Orchestrates end-to-end edge research from candidate detection to exported strategies. |
 | [Emerging Risk Watch List](../../insurance/research/emerging-risk-watch-list.md) | Scans weekly for emerging risks, checks real exposure, and returns a ranked watch list for your approval. |
 | [Equity Research Desk](equity-research-desk.md) | Pulls Longbridge analyst, ownership and market data into structured research briefs for your review. |
 | [Founder Reference Diligence](founder-reference-diligence.md) | Builds and runs a founder reference check, then writes a themed evidence summary for the deal partner. |

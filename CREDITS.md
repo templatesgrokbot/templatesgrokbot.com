@@ -1,6 +1,6 @@
 # Credits
 
-4,665 of the 11,184 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
+4,695 of the 11,214 templates in this repository are adapted from work that other people published. The TemplatesGrokBot team rewrote each of them as a Grok Bot template: new structure, capabilities, boundaries and approval rules. The credit for the original work stays with its authors, and the original license still applies to it.
 
 Every adapted template also names its original (`adapted_from`) and its license (`source_license`) in its front matter, and links back here at the end of the file.
 
@@ -20,17 +20,17 @@ Every adapted template also names its original (`adapted_from`) and its license 
 | [github.com/claude-office-skills/skills](https://github.com/claude-office-skills/skills) | 52 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-claude-office-skills-skills.md) |
 | [github.com/nexu-io/html-anything](https://github.com/nexu-io/html-anything) | 49 | [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/github-com-nexu-io-html-anything.md) |
 | [github.com/nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) | 46 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-nanocoai-nanoclaw.md) |
+| [github.com/tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 45 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-tradermonty-claude-trading-skills.md) |
 | [github.com/zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 43 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-zhaoxuya520-reverse-skill.md) |
 | [github.com/SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 40 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-snailsploit-claude-red.md) |
 | [github.com/michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | 36 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-michael-denyer-pstack-claude.md) |
+| [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) | 35 | [MIT](LICENSES/MIT.md), [Apache-2.0](LICENSES/Apache-2.0.md) | [list](credits/github-com-davepoon-buildwithclaude.md) |
 | [github.com/wshobson/agents](https://github.com/wshobson/agents) | 35 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-wshobson-agents.md) |
-| [github.com/davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) | 27 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-davepoon-buildwithclaude.md) |
 | [github.com/whyashthakker/agent-skills-marketing](https://github.com/whyashthakker/agent-skills-marketing) | 25 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-whyashthakker-agent-skills-marketing.md) |
 | [github.com/jonathimer/devmarketing-skills](https://github.com/jonathimer/devmarketing-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-jonathimer-devmarketing-skills.md) |
 | [github.com/LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) | 24 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-lambdatest-agent-skills.md) |
 | [github.com/nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 24 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-nowork-studio-notfair-plugin.md) |
 | [github.com/coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 23 | [CC BY 4.0](LICENSES/CC-BY-4.0.md), [MIT](LICENSES/MIT.md) | [list](credits/github-com-coreyhaines31-marketingskills.md) |
-| [github.com/tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 23 | [MIT](LICENSES/MIT.md) | [list](credits/github-com-tradermonty-claude-trading-skills.md) |
 | [github.com/huggingface/skills](https://github.com/huggingface/skills) | 22 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-huggingface-skills.md) |
 | [github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 20 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-addyosmani-agent-skills.md) |
 | [github.com/amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) | 18 | [CC BY 4.0](LICENSES/CC-BY-4.0.md) | [list](credits/github-com-amelnagdy-delegate-skills.md) |

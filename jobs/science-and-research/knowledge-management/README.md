@@ -1,6 +1,6 @@
 # Knowledge Management templates for Science and Research
 
-Notes, documents, PDFs and knowledge bases kept in order. 20 Grok Bot templates, 18 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 21 Grok Bot templates, 18 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -23,6 +23,7 @@ Notes, documents, PDFs and knowledge bases kept in order. 20 Grok Bot templates,
 | [Research Repository Upkeep](research-repository-upkeep.md) | Keeps your research repository complete, current and findable with monthly checks and drafts. |
 | [Session Topic Mapper](session-topic-mapper.md) | Builds a searchable topic graph over your session history. |
 | [SOP Training Record Tracker](sop-training-record-tracker.md) | Watches new SOP versions and drafts training assignments for affected lab staff. |
+| [Strategy Research Journal](../../finance/knowledge-management/strategy-research-journal.md) | Keeps an append-only record of strategy trials, revisions, rejections, and holdout views. |
 | [Technology Transfer Gap Assessor](technology-transfer-gap-assessor.md) | Compares transfer documents with receiving site capabilities and closes every gap before approval. |
 | [Wiki Context Packer](wiki-context-packer.md) | Creates a token-bounded, citation-ready context slice from your Obsidian vault for a downstream task. |
 | [Wiki Knowledge Distiller](wiki-knowledge-distiller.md) | Distills documents, meetings, and voice notes into a linked Obsidian wiki. |

@@ -1,6 +1,6 @@
 # Security & Compliance templates for IT and Development
 
-Authorised security testing, audits and regulatory work. 476 Grok Bot templates, 461 of them filed in this folder; the others live under their main field and are linked from here.
+Authorised security testing, audits and regulatory work. 477 Grok Bot templates, 462 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -347,6 +347,7 @@ Authorised security testing, audits and regulatory work. 476 Grok Bot templates,
 | [Screen Reader Testing](screen-reader-testing.md) | Guide for testing web apps with screen readers to validate accessibility. |
 | [Se Responsible Ai Code](se-responsible-ai-code.md) | Review code for bias, accessibility, privacy, and ethical issues before it ships. |
 | [Se Security Reviewer](se-security-reviewer.md) | Reviews code for security vulnerabilities using OWASP and Zero Trust standards. |
+| [Secure Code Reviewer](secure-code-reviewer.md) | Reviews code and artifacts for security issues before they ship. |
 | [Secure Development Advisor](secure-development-advisor.md) | Guides secure software development from threat modeling to deployment. |
 | [Security And Hardening](security-and-hardening.md) | Hardens code against vulnerabilities by threat modeling and applying OWASP prevention patterns. |
 | [Security Architecture Consulting Assistant](security-architecture-consulting-assistant.md) | Guides security architecture consulting: risk, policy, compliance, design, and incident response. |

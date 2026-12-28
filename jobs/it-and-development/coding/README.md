@@ -1,6 +1,6 @@
 # Coding templates for IT and Development
 
-Write, review, test and debug software. 1231 Grok Bot templates, 1222 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 1235 Grok Bot templates, 1226 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -748,6 +748,7 @@ Write, review, test and debug software. 1231 Grok Bot templates, 1222 of them fi
 | [Multi Agent Coordinator](multi-agent-coordinator.md) | Coordinates multiple agents that need to communicate, share state, and handle distributed failures. |
 | [Multi Agent Task Orchestrator](multi-agent-task-orchestrator.md) | Route tasks to specialized AI agents with anti-duplication and quality gates. |
 | [Multi Platform Apps Multi Platform](multi-platform-apps-multi-platform.md) | Orchestrate parallel multi-platform feature builds with API-first contracts. |
+| [Multi-File Code Executor](multi-file-code-executor.md) | Plans and executes multi-file coding tasks with one approval, then verifies. |
 | [Multi-Language Code Reviewer](code-reviewer-2.md) | Reviews pull requests for TypeScript, JavaScript, Python, Swift, Kotlin, and Go code. |
 | [Multiplayer](multiplayer.md) | Guide multiplayer game architecture, networking, and synchronization. |
 | [N8n Code Python](n8n-code-python.md) | Write Python code for n8n Code nodes using only the standard library. |
@@ -890,7 +891,10 @@ Write, review, test and debug software. 1231 Grok Bot templates, 1222 of them fi
 | [Python Style Enforcer](python-style-enforcer.md) | Enforces Python code style, linting, formatting, and documentation standards for your projects. |
 | [Python Testing Patterns](python-testing-patterns.md) | Write and debug Python tests with pytest, fixtures, and mocking. |
 | [Pytorch Lightning](pytorch-lightning.md) | Organize PyTorch code into LightningModules and configure Trainers for scalable neural network training. |
+| [QA Coverage Reviewer](qa-coverage-reviewer.md) | Reviews QA test case backlogs for coverage gaps and overlaps against spec and code. |
 | [Qa Expert](qa-expert.md) | Designs and executes comprehensive QA strategies across the full development lifecycle. No code changes, no deployments. Drafts all plans and reports |
+| [QA Seam Mapper](qa-seam-mapper.md) | Crawl a live app per role to produce a QA seam map spec. |
+| [QA Sign-Off Orchestrator](qa-sign-off-orchestrator.md) | Runs the full QA sign-off pipeline for a web app, from crawl to signed-off release. |
 | [Qa Test Planner](qa-test-planner.md) | Generate test plans, test cases, regression suites, and bug reports for QA engineers. |
 | [Qiskit](qiskit.md) | Build, optimize, and run quantum circuits on simulators or IBM Quantum hardware. |
 | [QLTY Code Quality Checker](qlty-code-quality-checker.md) | Runs QLTY lint and format checks on changed code to catch issues early. |

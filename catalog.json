@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11184,
+ "count": 11214,
  "templates": [
   {
    "slug": "007",
@@ -14195,6 +14195,39 @@
    ],
    "path": "jobs/product-development/productivity/backlog-readiness-refinement.md",
    "url": "https://templatesgrokbot.com/bot/backlog-readiness-refinement"
+  },
+  {
+   "slug": "backtest-metric-runner",
+   "name": "Backtest Metric Runner",
+   "tagline": "Runs a strategy spec over OHLCV bars and returns the eight metrics a backtest evaluator needs.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/backtest-metric-runner.md",
+   "url": "https://templatesgrokbot.com/bot/backtest-metric-runner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/manifoldbt-backtester",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "backtest-robustness-advisor",
+   "name": "Backtest Robustness Advisor",
+   "tagline": "Systematic backtesting advisor that stress-tests trading strategies for robustness.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/finance/data-analysis/backtest-robustness-advisor.md",
+   "url": "https://templatesgrokbot.com/bot/backtest-robustness-advisor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/backtest-expert",
+   "source_license": "MIT"
   },
   {
    "slug": "backtesting-frameworks",
@@ -37015,6 +37048,22 @@
    "url": "https://templatesgrokbot.com/bot/contractor-spend-review-assistant"
   },
   {
+   "slug": "contrarian-setup-gate",
+   "name": "Contrarian Setup Gate",
+   "tagline": "Combines three contrarian signals into one actionable setup status.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/contrarian-setup-gate.md",
+   "url": "https://templatesgrokbot.com/bot/contrarian-setup-gate",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/contrarian-setup-gate",
+   "source_license": "MIT"
+  },
+  {
    "slug": "control-plan-review-assistant",
    "name": "Control Plan Review Assistant",
    "tagline": "Keeps your control plan matched to real process changes and defect data.",
@@ -40568,6 +40617,24 @@
    ],
    "path": "jobs/it-and-development/coding/cross-platform-development-assistant.md",
    "url": "https://templatesgrokbot.com/bot/cross-platform-development-assistant"
+  },
+  {
+   "slug": "cross-sectional-edge-miner",
+   "name": "Cross-Sectional Edge Miner",
+   "tagline": "Compare historical US equity signals with simple momentum on identical month-end universes.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/cross-sectional-edge-miner.md",
+   "url": "https://templatesgrokbot.com/bot/cross-sectional-edge-miner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/cross-sectional-edge-miner",
+   "source_license": "MIT"
   },
   {
    "slug": "cross-sell-opportunity-review",
@@ -45106,6 +45173,23 @@
    ],
    "path": "jobs/it-and-development/data-analysis/data-quality-assessment-assistant.md",
    "url": "https://templatesgrokbot.com/bot/data-quality-assessment-assistant"
+  },
+  {
+   "slug": "data-quality-checker",
+   "name": "Data Quality Checker",
+   "tagline": "Validates data quality in market analysis documents and equity research panels before publication or edge mining.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "office-tools"
+   ],
+   "path": "jobs/finance/data-analysis/data-quality-checker.md",
+   "url": "https://templatesgrokbot.com/bot/data-quality-checker",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/data-quality-checker",
+   "source_license": "MIT"
   },
   {
    "slug": "data-quality-control-assistant",
@@ -53470,6 +53554,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "drawdown-circuit-breaker",
+   "name": "Drawdown Circuit Breaker",
+   "tagline": "Checks account drawdown and losing streaks before new trade risk.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/drawdown-circuit-breaker.md",
+   "url": "https://templatesgrokbot.com/bot/drawdown-circuit-breaker",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/drawdown-circuit-breaker",
+   "source_license": "MIT"
+  },
+  {
    "slug": "drawing-bom-revision-checker",
    "name": "Drawing BOM Revision Checker",
    "tagline": "Checks drawings, BOMs and models for revision, part number and quantity mismatches before release.",
@@ -54767,6 +54867,121 @@
    ],
    "path": "jobs/healthcare/security-and-compliance/edc-access-and-training-check.md",
    "url": "https://templatesgrokbot.com/bot/edc-access-and-training-check"
+  },
+  {
+   "slug": "edge-candidate-exporter",
+   "name": "Edge Candidate Exporter",
+   "tagline": "Turns daily market observations into prioritized research tickets and validates exportable strategy specs for pipeline handoff.",
+   "category": "operations",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "research",
+    "productivity"
+   ],
+   "path": "jobs/finance/research/edge-candidate-exporter.md",
+   "url": "https://templatesgrokbot.com/bot/edge-candidate-exporter",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-candidate-agent",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-concept-synthesizer",
+   "name": "Edge Concept Synthesizer",
+   "tagline": "Turn raw detection tickets into reusable edge concepts with thesis and invalidation signals.",
+   "category": "research",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "knowledge-management",
+    "data-analysis"
+   ],
+   "path": "jobs/it-and-development/knowledge-management/edge-concept-synthesizer.md",
+   "url": "https://templatesgrokbot.com/bot/edge-concept-synthesizer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-concept-synthesizer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-hint-extractor",
+   "name": "Edge Hint Extractor",
+   "tagline": "Turns daily market observations and news reactions into structured edge hints for downstream strategy work.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/edge-hint-extractor.md",
+   "url": "https://templatesgrokbot.com/bot/edge-hint-extractor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-hint-extractor",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-pipeline-orchestrator",
+   "name": "Edge Pipeline Orchestrator",
+   "tagline": "Orchestrates end-to-end edge research from candidate detection to exported strategies.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "research",
+    "productivity"
+   ],
+   "path": "jobs/finance/research/edge-pipeline-orchestrator.md",
+   "url": "https://templatesgrokbot.com/bot/edge-pipeline-orchestrator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-pipeline-orchestrator",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-signal-aggregator",
+   "name": "Edge Signal Aggregator",
+   "tagline": "Aggregates and ranks edge-finding signals into a prioritized conviction dashboard with weighted scoring and contradiction flags.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/edge-signal-aggregator.md",
+   "url": "https://templatesgrokbot.com/bot/edge-signal-aggregator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-signal-aggregator",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-strategy-designer",
+   "name": "Edge Strategy Designer",
+   "tagline": "Turns edge concepts into strategy draft variants and optional exportable ticket YAMLs.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "writing-and-content"
+   ],
+   "path": "jobs/finance/writing-and-content/edge-strategy-designer.md",
+   "url": "https://templatesgrokbot.com/bot/edge-strategy-designer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-strategy-designer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "edge-strategy-reviewer",
+   "name": "Edge Strategy Reviewer",
+   "tagline": "Reviews strategy drafts for edge plausibility, overfitting risk, and execution realism before export.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/edge-strategy-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/edge-strategy-reviewer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/edge-strategy-reviewer",
+   "source_license": "MIT"
   },
   {
    "slug": "edit-review-feedback-round",
@@ -60290,6 +60505,24 @@
    "url": "https://templatesgrokbot.com/bot/event-dietary-requirement-reconciliation"
   },
   {
+   "slug": "event-edge-miner",
+   "name": "Event Edge Miner",
+   "tagline": "Measure post-earnings drift against same-industry peers from historical release data.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/event-edge-miner.md",
+   "url": "https://templatesgrokbot.com/bot/event-edge-miner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/event-edge-miner",
+   "source_license": "MIT"
+  },
+  {
    "slug": "event-equipment-load-list-reconciliation",
    "name": "Event Equipment Load List Reconciliation",
    "tagline": "Builds the event load list, flags shortages, checks the truck, and reconciles what returns.",
@@ -62234,6 +62467,22 @@
    ],
    "path": "jobs/finance/data-analysis/exit-readiness-review.md",
    "url": "https://templatesgrokbot.com/bot/exit-readiness-review"
+  },
+  {
+   "slug": "exit-rule-evaluator",
+   "name": "Exit Rule Evaluator",
+   "tagline": "Evaluates open long positions against exit rules and gives sell/hold decisions.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/exit-rule-evaluator.md",
+   "url": "https://templatesgrokbot.com/bot/exit-rule-evaluator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/exit-manager",
+   "source_license": "MIT"
   },
   {
    "slug": "exit-strategy-comparison",
@@ -99242,6 +99491,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "market-conviction-synthesizer",
+   "name": "Market Conviction Synthesizer",
+   "tagline": "Synthesizes market signals into a conviction score and allocation advice.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/market-conviction-synthesizer.md",
+   "url": "https://templatesgrokbot.com/bot/market-conviction-synthesizer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/analysis/skills/stanley-druckenmiller-investment",
+   "source_license": "MIT"
+  },
+  {
    "slug": "market-data-brand-positioner",
    "name": "Market Data Brand Positioner",
    "tagline": "Turns market data into a sharp brand position with messaging, guidelines, and tracking.",
@@ -100881,6 +101146,23 @@
    "path": "jobs/marketing/marketing-and-growth/marketing-strategy-pmm.md",
    "url": "https://templatesgrokbot.com/bot/marketing-strategy-pmm",
    "adapted_from": "https://www.aitmpl.com/component/skills/business-marketing/marketing-strategy-pmm",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "marketing-tool-finder",
+   "name": "Marketing Tool Finder",
+   "tagline": "Find and compare AI marketing, SEO, and growth tools with verified pricing and traffic data.",
+   "category": "research",
+   "jobs": [
+    "marketing"
+   ],
+   "topics": [
+    "research",
+    "marketing-and-growth"
+   ],
+   "path": "jobs/marketing/research/marketing-tool-finder.md",
+   "url": "https://templatesgrokbot.com/bot/marketing-tool-finder",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/seventhfeed",
    "source_license": "MIT"
   },
   {
@@ -106966,6 +107248,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "mt5-robot-screener",
+   "name": "MT5 Robot Screener",
+   "tagline": "Batch-tests MetaTrader 5 Expert Advisors and picks the best by profit, drawdown, and consistency.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/mt5-robot-screener.md",
+   "url": "https://templatesgrokbot.com/bot/mt5-robot-screener",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/mt5-robot-tester",
+   "source_license": "MIT"
+  },
+  {
    "slug": "mtls-configuration",
    "name": "Mtls Configuration",
    "tagline": "Configure mutual TLS for zero-trust service-to-service communication.",
@@ -107381,6 +107679,24 @@
    ],
    "path": "jobs/finance/data-analysis/multi-entity-fx-exposure-monitor.md",
    "url": "https://templatesgrokbot.com/bot/multi-entity-fx-exposure-monitor"
+  },
+  {
+   "slug": "multi-file-code-executor",
+   "name": "Multi-File Code Executor",
+   "tagline": "Plans and executes multi-file coding tasks with one approval, then verifies.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding",
+    "generative-code"
+   ],
+   "path": "jobs/it-and-development/coding/multi-file-code-executor.md",
+   "url": "https://templatesgrokbot.com/bot/multi-file-code-executor",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/shipyard-task-planner",
+   "source_license": "MIT"
   },
   {
    "slug": "code-reviewer-2",
@@ -133032,6 +133348,23 @@
    "url": "https://templatesgrokbot.com/bot/qa-collaboration-workflow-assistant"
   },
   {
+   "slug": "qa-coverage-reviewer",
+   "name": "QA Coverage Reviewer",
+   "tagline": "Reviews QA test case backlogs for coverage gaps and overlaps against spec and code.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/qa-coverage-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/qa-coverage-reviewer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/qa-review-test-cases",
+   "source_license": "Apache-2.0"
+  },
+  {
    "slug": "qa-expert",
    "name": "Qa Expert",
    "tagline": "Designs and executes comprehensive QA strategies across the full development lifecycle. No code changes, no deployments. Drafts all plans and reports ",
@@ -133098,6 +133431,41 @@
    ],
    "path": "jobs/it-and-development/data-analysis/qa-risk-management-assistant.md",
    "url": "https://templatesgrokbot.com/bot/qa-risk-management-assistant"
+  },
+  {
+   "slug": "qa-seam-mapper",
+   "name": "QA Seam Mapper",
+   "tagline": "Crawl a live app per role to produce a QA seam map spec.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding",
+    "writing-and-content"
+   ],
+   "path": "jobs/it-and-development/coding/qa-seam-mapper.md",
+   "url": "https://templatesgrokbot.com/bot/qa-seam-mapper",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/qa-write-spec",
+   "source_license": "Apache-2.0"
+  },
+  {
+   "slug": "qa-sign-off-orchestrator",
+   "name": "QA Sign-Off Orchestrator",
+   "tagline": "Runs the full QA sign-off pipeline for a web app, from crawl to signed-off release.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding"
+   ],
+   "path": "jobs/it-and-development/coding/qa-sign-off-orchestrator.md",
+   "url": "https://templatesgrokbot.com/bot/qa-sign-off-orchestrator",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/qa-signoff",
+   "source_license": "Apache-2.0"
   },
   {
    "slug": "qa-test-case-generator",
@@ -134929,6 +135297,23 @@
    "url": "https://templatesgrokbot.com/bot/rds-database-operator",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/aws-rds",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "rds-postgresql-surcharge-auditor",
+   "name": "RDS PostgreSQL Surcharge Auditor",
+   "tagline": "Estimates AWS RDS PostgreSQL 11-14 Extended Support surcharges from IaC or live instance data.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "cloud-and-devops",
+    "data-analysis"
+   ],
+   "path": "jobs/it-and-development/cloud-and-devops/rds-postgresql-surcharge-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/rds-postgresql-surcharge-auditor",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/rds-pg14-audit",
+   "source_license": "MIT"
   },
   {
    "slug": "re-create",
@@ -140376,6 +140761,23 @@
    "url": "https://templatesgrokbot.com/bot/residual-commission-reconciliation"
   },
   {
+   "slug": "residual-edge-analyzer",
+   "name": "Residual Edge Analyzer",
+   "tagline": "Separates strategy returns into baseline exposure and residual edge with OLS attribution and robustness checks.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/residual-edge-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/residual-edge-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/residual-edge-analyzer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "residue-calculator",
    "name": "Residue Calculator",
    "tagline": "Computes residues and contour integrals for complex analysis problems.",
@@ -141867,6 +142269,23 @@
    "url": "https://templatesgrokbot.com/bot/rich-elicitation",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "riemann-proof-tracker",
+   "name": "Riemann Proof Tracker",
+   "tagline": "Tracks the 2026 Riemann Hypothesis Lean 4 proof status and verification.",
+   "category": "research",
+   "jobs": [
+    "science-and-research"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/science-and-research/research/riemann-proof-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/riemann-proof-tracker",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/riemannwiki",
+   "source_license": "MIT"
   },
   {
    "slug": "riffkit",
@@ -148856,6 +149275,24 @@
    "path": "jobs/finance/data-analysis/sector-rotation-analyst.md",
    "url": "https://templatesgrokbot.com/bot/sector-rotation-analyst",
    "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/examples/weekly-trade-strategy/.claude/skills/sector-analyst",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "secure-code-reviewer",
+   "name": "Secure Code Reviewer",
+   "tagline": "Reviews code and artifacts for security issues before they ship.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "security-and-compliance",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/security-and-compliance/secure-code-reviewer.md",
+   "url": "https://templatesgrokbot.com/bot/secure-code-reviewer",
+   "adapted_from": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/all-skills/skills/secure-code-review-skill",
    "source_license": "MIT"
   },
   {
@@ -160246,6 +160683,38 @@
    "url": "https://templatesgrokbot.com/bot/strategy-lifecycle-content-copilot"
   },
   {
+   "slug": "strategy-pivot-designer",
+   "name": "Strategy Pivot Designer",
+   "tagline": "Detect stalled backtest iterations and propose structurally different strategy pivots.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/strategy-pivot-designer.md",
+   "url": "https://templatesgrokbot.com/bot/strategy-pivot-designer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-pivot-designer",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "strategy-portfolio-analyzer",
+   "name": "Strategy Portfolio Analyzer",
+   "tagline": "Compare funded strategy allocations and report redundancy, risk, and cash alternatives.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/strategy-portfolio-analyzer.md",
+   "url": "https://templatesgrokbot.com/bot/strategy-portfolio-analyzer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-portfolio-analyzer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "strategy-portfolio-overlap-review",
    "name": "Strategy Portfolio Overlap Review",
    "tagline": "Finds initiatives that fund the same deliverable for the same beneficiary and drafts coordination options.",
@@ -160275,6 +160744,24 @@
    "path": "jobs/executives-and-strategy/productivity/strategy-red-team.md",
    "url": "https://templatesgrokbot.com/bot/strategy-red-team",
    "adapted_from": "https://github.com/bestagentkits/agency-skills/tree/main/skills/pm-skills/strategy-red-team",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "strategy-research-journal",
+   "name": "Strategy Research Journal",
+   "tagline": "Keeps an append-only record of strategy trials, revisions, rejections, and holdout views.",
+   "category": "research",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "knowledge-management",
+    "data-analysis"
+   ],
+   "path": "jobs/finance/knowledge-management/strategy-research-journal.md",
+   "url": "https://templatesgrokbot.com/bot/strategy-research-journal",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/strategy-research-journal",
    "source_license": "MIT"
   },
   {
@@ -171494,6 +171981,24 @@
    "path": "jobs/finance/data-analysis/trading-risk-manager.md",
    "url": "https://templatesgrokbot.com/bot/trading-risk-manager",
    "adapted_from": "https://www.aitmpl.com/component/agents/business-marketing/trading-risk-manager",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "trading-strategy-auditor",
+   "name": "Trading Strategy Auditor",
+   "tagline": "Independently audits a completed backtest and issues a research disposition.",
+   "category": "finance",
+   "jobs": [
+    "finance",
+    "science-and-research"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/trading-strategy-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/trading-strategy-auditor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/trading-strategy-auditor",
    "source_license": "MIT"
   },
   {

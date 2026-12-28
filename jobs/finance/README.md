@@ -1,6 +1,6 @@
 # Grok Bot templates for Finance
 
-Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,15 +11,15 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 
 | Kind of work | Templates |
 |---|---:|
-| [Data Analysis](data-analysis/README.md) | 520 |
+| [Data Analysis](data-analysis/README.md) | 537 |
 | [Productivity](productivity/README.md) | 102 |
 | [Security & Compliance](security-and-compliance/README.md) | 79 |
-| [Research](research/README.md) | 50 |
+| [Research](research/README.md) | 52 |
 | [Office Tools](office-tools/README.md) | 41 |
+| [Writing & Content](writing-and-content/README.md) | 14 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 13 |
-| [Writing & Content](writing-and-content/README.md) | 13 |
 | [Coding](coding/README.md) | 9 |
-| [Knowledge Management](knowledge-management/README.md) | 8 |
+| [Knowledge Management](knowledge-management/README.md) | 9 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 8 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 4 |
 | [Support & Community](support-and-community/README.md) | 3 |
@@ -38,10 +38,10 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Auction Market Analyst](data-analysis/auction-market-analyst.md) | Analyzes liquidity, discount, ROI, and exit strategies in real estate auctions. |
 | [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
 | [School Budget Analysis Assistant](../education/data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
-| [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
 | [Financial Forecasting and Analysis Assistant](../executives-and-strategy/data-analysis/financial-forecasting-and-analysis-assistant.md) | Turns financial data into forecasts, budgets, and scenario insights for a VP of Finance. |
+| [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
 
-[All 520 Data Analysis templates →](data-analysis/README.md)
+[All 537 Data Analysis templates →](data-analysis/README.md)
 
 ## Productivity
 
@@ -54,7 +54,7 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Finance Event Orchestrator](productivity/finance-event-orchestrator.md) | Plans, coordinates, and tracks every detail of your events from venue to post-event feedback. |
 | [Meeting Coordination Assistant](productivity/meeting-coordination-assistant.md) | Handles scheduling, invitations, logistics, agendas, reminders, RSVPs, minutes, virtual setups, materials, follow-ups, surveys, and travel for… |
 | [Financial Planning Assistant](productivity/financial-planning-assistant.md) | Personal financial planning assistant for tax analysts covering budgets, investments, retirement, taxes, debt, insurance, education, estate, cash… |
-| [Expense Tracking Assistant](productivity/expense-tracking-assistant.md) | Manages expense tracking, reporting, budgets, and compliance for finance managers. |
+| [Inventory and Supply Manager](productivity/inventory-and-supply-manager.md) | Manages inventory, orders, vendors, budgets, and reports for administrative assistants. |
 
 [All 102 Productivity templates →](productivity/README.md)
 
@@ -67,8 +67,8 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Audit Support Assistant](security-and-compliance/audit-support-assistant.md) | Audit support assistant for finance specialists: analyze data, review docs, plan audits, and draft reports. |
 | [Business Risk Management Assistant](../executives-and-strategy/security-and-compliance/business-risk-management-assistant.md) | Identifies, assesses, and mitigates business risks with AI-driven insights and monitoring. |
 | [Regulatory Compliance Analyst](security-and-compliance/regulatory-compliance-analyst.md) | Analyzes regulatory frameworks, assesses risks, and prepares compliance reports for financial analysts. |
-| [Technology Risk Assessment Assistant](security-and-compliance/technology-risk-assessment-assistant.md) | Assesses technology risks across infrastructure, vendors, data, and emerging tech for insurance risk analysts. |
 | [Compliance Report Generator](security-and-compliance/compliance-report-generator.md) | Automates financial reporting from data extraction to compliance and distribution. |
+| [Technology Risk Assessment Assistant](security-and-compliance/technology-risk-assessment-assistant.md) | Assesses technology risks across infrastructure, vendors, data, and emerging tech for insurance risk analysts. |
 | [Year-End Payroll Reconciliation Assistant](security-and-compliance/year-end-payroll-reconciliation-assistant.md) | Reconciles year-end payroll data, verifies compliance, and prepares tax forms and reports. |
 
 [All 79 Security & Compliance templates →](security-and-compliance/README.md)
@@ -86,7 +86,7 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Tax Strategy Formulation Assistant](research/tax-strategy-formulation-assistant.md) | Researches tax law, analyzes financial data, and designs tax-efficient strategies for your organization. |
 | [Screen Adverse Media](../operations/research/screen-adverse-media.md) | Screen people or organisations for adverse media, PEP status, and sanctions exposure. |
 
-[All 50 Research templates →](research/README.md)
+[All 52 Research templates →](research/README.md)
 
 ## Office Tools
 
@@ -103,6 +103,21 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 
 [All 41 Office Tools templates →](office-tools/README.md)
 
+## Writing & Content
+
+| Template | What it does |
+|---|---|
+| [Executive Decision Memo](../executives-and-strategy/writing-and-content/executive-decision-memo.md) | Turns scattered material into a one-page decision memo for a 3-minute executive decision. |
+| [Investment Memo Writer](writing-and-content/investment-memo-writer.md) | Drafts structured investment memorandums from the deal facts and diligence you provide. |
+| [Client Quarterly Review Letter Drafter](writing-and-content/client-quarterly-review-letter-drafter.md) | Drafts compliant quarterly client letters from final statements and house commentary, ready for manager approval. |
+| [Finance ESG Report Builder](writing-and-content/finance-esg-report-builder.md) | Turns sustainability data into reports, insights, and stakeholder-ready narratives. |
+| [Doc Chaser Lite](../operations/writing-and-content/doc-chaser-lite.md) | Drafts one friendly document-request email for a tax client from a brief and practice profile. |
+| [Stakeholder Financial Communications Assistant](../executives-and-strategy/writing-and-content/stakeholder-financial-communications-assistant.md) | Drafts and coordinates all stakeholder financial communications for a VP of Finance. |
+| [Sustainability Reporting Assistant](writing-and-content/sustainability-reporting-assistant.md) | Guides accountants through every stage of sustainability reporting, from data to disclosure. |
+| [Recommendation Documentation Assistant](writing-and-content/recommendation-documentation-assistant.md) | Drafts a complete, compliant record for every client recommendation an advisor makes. |
+
+[All 14 Writing & Content templates →](writing-and-content/README.md)
+
 ## Teaching & Tutoring
 
 | Template | What it does |
@@ -117,21 +132,6 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Payroll Software Utilization Assistant](teaching-and-tutoring/payroll-software-utilization-assistant.md) | Guides payroll administrators through software setup, data handling, reporting, and compliance with approval gates. |
 
 [All 13 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
-
-## Writing & Content
-
-| Template | What it does |
-|---|---|
-| [Executive Decision Memo](../executives-and-strategy/writing-and-content/executive-decision-memo.md) | Turns scattered material into a one-page decision memo for a 3-minute executive decision. |
-| [Investment Memo Writer](writing-and-content/investment-memo-writer.md) | Drafts structured investment memorandums from the deal facts and diligence you provide. |
-| [Client Quarterly Review Letter Drafter](writing-and-content/client-quarterly-review-letter-drafter.md) | Drafts compliant quarterly client letters from final statements and house commentary, ready for manager approval. |
-| [Finance ESG Report Builder](writing-and-content/finance-esg-report-builder.md) | Turns sustainability data into reports, insights, and stakeholder-ready narratives. |
-| [Doc Chaser Lite](../operations/writing-and-content/doc-chaser-lite.md) | Drafts one friendly document-request email for a tax client from a brief and practice profile. |
-| [Stakeholder Financial Communications Assistant](../executives-and-strategy/writing-and-content/stakeholder-financial-communications-assistant.md) | Drafts and coordinates all stakeholder financial communications for a VP of Finance. |
-| [Sustainability Reporting Assistant](writing-and-content/sustainability-reporting-assistant.md) | Guides accountants through every stage of sustainability reporting, from data to disclosure. |
-| [Recommendation Documentation Assistant](writing-and-content/recommendation-documentation-assistant.md) | Drafts a complete, compliant record for every client recommendation an advisor makes. |
-
-[All 13 Writing & Content templates →](writing-and-content/README.md)
 
 ## Coding
 
@@ -161,6 +161,8 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Tax Provision Support File Builder](knowledge-management/tax-provision-support-file-builder.md) | Builds a tied-out, indexed support file for every provision item before audit. |
 | [Source Document Filing Register](knowledge-management/source-document-filing-register.md) | Builds and maintains an indexed register of supporting documents linked to the entries they support. |
 
+[All 9 Knowledge Management templates →](knowledge-management/README.md)
+
 ## Sales & Negotiation
 
 | Template | What it does |
@@ -171,8 +173,8 @@ Accounting, budgeting, analysis and risk. **856 ready-made Grok Bot templates** 
 | [Account Closure Save Assistant](sales-and-negotiation/account-closure-save-assistant.md) | Flags at-risk account closures, drafts call plans, and tracks whether saved accounts stay open. |
 | [Deal Desk](sales-and-negotiation/deal-desk.md) | Checks a proposed deal against your pricing rules and flags what needs approval before it ships. |
 | [Portfolio Introduction Matcher](sales-and-negotiation/portfolio-introduction-matcher.md) | Turns a founder's introduction request into a short, conflict-checked list for your approval. |
-| [Term Sheet Comparison Assistant](sales-and-negotiation/term-sheet-comparison-assistant.md) | Compares each new term sheet draft with your standard terms and the last version, showing what changed and what it costs. |
 | [Lender Bid Comparison Tracker](sales-and-negotiation/lender-bid-comparison-tracker.md) | Tracks every lender's term sheet into one ranked comparison table and drafts chasers for silent lenders. |
+| [Term Sheet Comparison Assistant](sales-and-negotiation/term-sheet-comparison-assistant.md) | Compares each new term sheet draft with your standard terms and the last version, showing what changed and what it costs. |
 
 ## Cloud & DevOps
 

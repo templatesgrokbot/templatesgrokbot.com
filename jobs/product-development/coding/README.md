@@ -1,6 +1,6 @@
 # Coding templates for Product Development
 
-Write, review, test and debug software. 407 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 411 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -254,6 +254,7 @@ Write, review, test and debug software. 407 Grok Bot templates, 5 of them filed 
 | [Moodle External Api Development](../../it-and-development/coding/moodle-external-api-development.md) | Creates custom external web service APIs for Moodle LMS plugins following the three-method pattern and coding standards. |
 | [Multi Agent Coordinator](../../it-and-development/coding/multi-agent-coordinator.md) | Coordinates multiple agents that need to communicate, share state, and handle distributed failures. |
 | [Multi Platform Apps Multi Platform](../../it-and-development/coding/multi-platform-apps-multi-platform.md) | Orchestrate parallel multi-platform feature builds with API-first contracts. |
+| [Multi-File Code Executor](../../it-and-development/coding/multi-file-code-executor.md) | Plans and executes multi-file coding tasks with one approval, then verifies. |
 | [Multiplayer](../../it-and-development/coding/multiplayer.md) | Guide multiplayer game architecture, networking, and synchronization. |
 | [N8n Code Tool](../../it-and-development/coding/n8n-code-tool.md) | Write and debug JavaScript or Python for the n8n Custom Code Tool, including schemas, sandbox limits, and return formats. |
 | [Native Data Fetching](../../it-and-development/coding/native-data-fetching.md) | Implement and debug network requests, caching, and offline support in Expo apps. |
@@ -304,6 +305,9 @@ Write, review, test and debug software. 407 Grok Bot templates, 5 of them filed 
 | [Prototype](../../it-and-development/coding/prototype.md) | Build a throwaway terminal or UI prototype to answer one design question fast. |
 | [Python Performance Optimization](../../it-and-development/coding/python-performance-optimization.md) | Profile and optimize Python code for speed and memory efficiency. |
 | [Python Pro](../../it-and-development/coding/python-pro.md) | Modern Python 3.12+ development with idiomatic patterns and production-ready practices. |
+| [QA Coverage Reviewer](../../it-and-development/coding/qa-coverage-reviewer.md) | Reviews QA test case backlogs for coverage gaps and overlaps against spec and code. |
+| [QA Seam Mapper](../../it-and-development/coding/qa-seam-mapper.md) | Crawl a live app per role to produce a QA seam map spec. |
+| [QA Sign-Off Orchestrator](../../it-and-development/coding/qa-sign-off-orchestrator.md) | Runs the full QA sign-off pipeline for a web app, from crawl to signed-off release. |
 | [Qa Test Planner](../../it-and-development/coding/qa-test-planner.md) | Generate test plans, test cases, regression suites, and bug reports for QA engineers. |
 | [Quinn](../../it-and-development/coding/quinn.md) | Writes and executes test suites to verify system correctness against requirements. |
 | [Rails Expert](../../it-and-development/coding/rails-expert.md) | Build, modernize, and optimize Rails applications with full-stack expertise and Rails-idiomatic patterns. |

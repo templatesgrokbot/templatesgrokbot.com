@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 602 Grok Bot templates, 587 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 603 Grok Bot templates, 588 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -493,6 +493,7 @@ Infrastructure, deployments, monitoring and incident response. 602 Grok Bot temp
 | [QoS Policy Designer](qos-policy-designer.md) | Designs and tunes QoS policies for network performance and user experience. |
 | [Rclone Cli](rclone-cli.md) | Terminal-based cloud file operations using rclone CLI. |
 | [RDS Database Operator](rds-database-operator.md) | Provisions and manages AWS RDS databases with backups, replicas, and monitoring. |
+| [RDS PostgreSQL Surcharge Auditor](rds-postgresql-surcharge-auditor.md) | Estimates AWS RDS PostgreSQL 11-14 Extended Support surcharges from IaC or live instance data. |
 | [Recovery Plan Builder for Analysts](recovery-plan-builder-for-analysts.md) | Builds and refines your disaster recovery plan from risk assessment to continuous improvement. |
 | [Redis Cli](redis-cli.md) | Redis CLI reference for querying, inspecting, and managing Redis from the command line. |
 | [Redis Operations Assistant](redis-operations-assistant.md) | Configures and operates Redis for caching, queues, rate limiting, and high availability. |

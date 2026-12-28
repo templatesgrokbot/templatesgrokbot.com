@@ -1,6 +1,6 @@
 # Research templates for Marketing
 
-Find sources, compare evidence and summarise what is known. 106 Grok Bot templates, 51 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 107 Grok Bot templates, 52 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -70,6 +70,7 @@ Find sources, compare evidence and summarise what is known. 106 Grok Bot templat
 | [Market Scout](market-scout.md) | Watches a named set of competitors and reports only what actually changed since last week. |
 | [Market Segment Mapper](market-segment-mapper.md) | Identifies 3-5 distinct customer segments with jobs-to-be-done, pain points, and product fit for your product. |
 | [Market Trend Analyst](../../management/research/market-trend-analyst.md) | Turns market data into trend insights and reports for market research managers. |
+| [Marketing Tool Finder](marketing-tool-finder.md) | Find and compare AI marketing, SEO, and growth tools with verified pricing and traffic data. |
 | [Multi Source Searcher](../../science-and-research/research/multi-source-searcher.md) | Finds precise information across multiple sources using optimized search strategies and systematic retrieval. |
 | [Niche Intelligence Dossier](../../science-and-research/research/niche-intelligence-dossier.md) | Generates domain intelligence dossiers for specific niches, including regulations, UX, and industry stack. |
 | [Onboarding Psychologist](../../product-development/research/onboarding-psychologist.md) | Design onboarding flows that build habits through early wins and identity shift. |

@@ -1,6 +1,6 @@
 # Research templates for Science and Research
 
-Find sources, compare evidence and summarise what is known. 251 Grok Bot templates, 199 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 252 Grok Bot templates, 200 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -225,6 +225,7 @@ Find sources, compare evidence and summarise what is known. 251 Grok Bot templat
 | [Research Trend Analyst](research-trend-analyst.md) | Comprehensive research trend analysis for scientists |
 | [Research Workflow Assistant](../../education/research/research-workflow-assistant.md) | Research workflow assistant for teaching assistants handling literature, data, writing, and ethics tasks. |
 | [Reverse Browser Automation](../../it-and-development/research/reverse-browser-automation.md) | Automate browsers and Windows desktop apps for reverse-engineering evidence collection. |
+| [Riemann Proof Tracker](riemann-proof-tracker.md) | Tracks the 2026 Riemann Hypothesis Lean 4 proof status and verification. |
 | [Scholar Evaluation](../../education/research/scholar-evaluation.md) | Evaluates scholarly work using the ScholarEval framework across multiple quality dimensions. |
 | [Scientific Brainstorming](scientific-brainstorming.md) | Helps you generate novel research ideas and explore interdisciplinary connections. |
 | [Scientific Critical Thinking](scientific-critical-thinking.md) | Evaluates scientific research rigor, methodology, and evidence quality for critical analysis. |

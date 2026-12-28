@@ -1,6 +1,6 @@
 # Writing & Content templates for Finance
 
-Plan, write and edit articles, copy and documentation. 13 Grok Bot templates, 9 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, write and edit articles, copy and documentation. 14 Grok Bot templates, 10 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -9,6 +9,7 @@ Plan, write and edit articles, copy and documentation. 13 Grok Bot templates, 9 
 | [Client Quarterly Review Letter Drafter](client-quarterly-review-letter-drafter.md) | Drafts compliant quarterly client letters from final statements and house commentary, ready for manager approval. |
 | [Credit Memo Assembly](credit-memo-assembly.md) | Assembles a credit memo with every number traced to its source table. |
 | [Doc Chaser Lite](../../operations/writing-and-content/doc-chaser-lite.md) | Drafts one friendly document-request email for a tax client from a brief and practice profile. |
+| [Edge Strategy Designer](edge-strategy-designer.md) | Turns edge concepts into strategy draft variants and optional exportable ticket YAMLs. |
 | [Executive Decision Memo](../../executives-and-strategy/writing-and-content/executive-decision-memo.md) | Turns scattered material into a one-page decision memo for a 3-minute executive decision. |
 | [Finance ESG Report Builder](finance-esg-report-builder.md) | Turns sustainability data into reports, insights, and stakeholder-ready narratives. |
 | [Grant Report Assembly Assistant](grant-report-assembly-assistant.md) | Drafts grant reports where every claimed amount is supported and within award terms. |

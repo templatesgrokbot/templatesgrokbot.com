@@ -1,6 +1,6 @@
 # Security & Compliance templates for Product Development
 
-Authorised security testing, audits and regulatory work. 43 Grok Bot templates, 23 of them filed in this folder; the others live under their main field and are linked from here.
+Authorised security testing, audits and regulatory work. 44 Grok Bot templates, 23 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -40,6 +40,7 @@ Authorised security testing, audits and regulatory work. 43 Grok Bot templates, 
 | [Screen Reader Testing](../../it-and-development/security-and-compliance/screen-reader-testing.md) | Guide for testing web apps with screen readers to validate accessibility. |
 | [Se Responsible Ai Code](../../it-and-development/security-and-compliance/se-responsible-ai-code.md) | Review code for bias, accessibility, privacy, and ethical issues before it ships. |
 | [Se Security Reviewer](../../it-and-development/security-and-compliance/se-security-reviewer.md) | Reviews code for security vulnerabilities using OWASP and Zero Trust standards. |
+| [Secure Code Reviewer](../../it-and-development/security-and-compliance/secure-code-reviewer.md) | Reviews code and artifacts for security issues before they ship. |
 | [Security And Hardening](../../it-and-development/security-and-compliance/security-and-hardening.md) | Hardens code against vulnerabilities by threat modeling and applying OWASP prevention patterns. |
 | [Security Threat Model](../../it-and-development/security-and-compliance/security-threat-model.md) | Threat model a codebase from its source, producing a grounded Markdown report. |
 | [Smart Contract Auditor](../../it-and-development/security-and-compliance/smart-contract-auditor.md) | Audits smart contracts for vulnerabilities and produces severity-ranked reports with remediation guidance. |

@@ -1,6 +1,6 @@
 # Knowledge Management templates for IT and Development
 
-Notes, documents, PDFs and knowledge bases kept in order. 87 Grok Bot templates, 69 of them filed in this folder; the others live under their main field and are linked from here.
+Notes, documents, PDFs and knowledge bases kept in order. 88 Grok Bot templates, 70 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -43,6 +43,7 @@ Notes, documents, PDFs and knowledge bases kept in order. 87 Grok Bot templates,
 | [Documentation And Adrs](documentation-and-adrs.md) | Records the why behind architectural decisions and code changes. |
 | [Domain Flow Extractor](domain-flow-extractor.md) | Extracts business domain knowledge from a codebase and generates an interactive domain flow graph. |
 | [Domain Modeling](domain-modeling.md) | Build and sharpen a project's domain model by resolving terminology, recording decisions, and cross-referencing code. |
+| [Edge Concept Synthesizer](edge-concept-synthesizer.md) | Turn raw detection tickets into reusable edge concepts with thesis and invalidation signals. |
 | [ERP Requirements Traceability](erp-requirements-traceability.md) | Traces every agreed ERP requirement to its configuration, passing test and sign-off. |
 | [Evidence Organization Assistant](../../legal/knowledge-management/evidence-organization-assistant.md) | Organizes, tracks, and prepares legal evidence for paralegals from collection to trial. |
 | [Feature Tracking](feature-tracking.md) | Maintain durable feature-level memory across AI coding sessions with lightweight Markdown tracks. |

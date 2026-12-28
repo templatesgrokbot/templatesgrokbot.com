@@ -1,6 +1,6 @@
 # Data Analysis templates for Science and Research
 
-Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 370 Grok Bot templates, 248 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -71,6 +71,7 @@ Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed 
 | [Confounder Sensitivity Analysis](confounder-sensitivity-analysis.md) | Reruns your models under alternate adjustment sets and bounds unmeasured confounding. |
 | [Core Log Entry Check](core-log-entry-check.md) | Checks submitted core logs for invalid codes, depth gaps and overlaps, and out-of-range values before they reach the database. |
 | [Crop Nutrient Deficiency Diagnosis](crop-nutrient-deficiency-diagnosis.md) | Ranks likely causes of a crop symptom and names the cheapest test that confirms it. |
+| [Cross-Sectional Edge Miner](../../finance/data-analysis/cross-sectional-edge-miner.md) | Compare historical US equity signals with simple momentum on identical month-end universes. |
 | [Dask](../../it-and-development/data-analysis/dask.md) | Scales pandas and NumPy operations to datasets larger than RAM using parallel and distributed computing. |
 | [Data Analysis and Reporting Assistant](../../it-and-development/data-analysis/data-analysis-and-reporting-assistant.md) | Turns raw project data into clean, analyzed, visualized, and reported insights for IT project managers. |
 | [Data Analysis Assistant](../../operations/data-analysis/data-analysis-assistant.md) | Cleans, analyzes, visualizes, and reports on your data for confident decisions. |
@@ -120,6 +121,7 @@ Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed 
 | [Environmental Risk Assessment Assistant](environmental-risk-assessment-assistant.md) | Assists environmental engineers with risk assessment, analysis, reporting, and compliance. |
 | [Enzyme Kinetics Modeling Assistant](enzyme-kinetics-modeling-assistant.md) | Analyzes enzyme kinetics data, fits models, and drafts reports for biochemists. |
 | [ESG Analysis Assistant](esg-analysis-assistant.md) | Turns ESG data into clear reports, risk checks, and improvement plans for sustainability analysts. |
+| [Event Edge Miner](../../finance/data-analysis/event-edge-miner.md) | Measure post-earnings drift against same-industry peers from historical release data. |
 | [Excel Analysis](../../finance/data-analysis/excel-analysis.md) | Analyze Excel spreadsheets, create pivot tables, generate charts, and perform data analysis. |
 | [Experiment Readout](../../product-development/data-analysis/experiment-readout.md) | Turns A/B or product experiment data into a clear ship, stop, or iterate decision. |
 | [Experiment Sample Integrity Review](../../product-development/data-analysis/experiment-sample-integrity-review.md) | Validates experiment samples before analysis so conclusions rest on clean data. |
@@ -290,6 +292,7 @@ Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed 
 | [Research Data Analyst](research-data-analyst.md) | Collects, cleans, organizes, analyzes, visualizes, and reports data for research associates. |
 | [Research Data Intake Validator](research-data-intake-validator.md) | Validates incoming research datasets and produces a checked working copy without altering raw files. |
 | [Research Data Visualization Assistant](research-data-visualization-assistant.md) | Turns your research data into clear, interactive visual stories. |
+| [Residual Edge Analyzer](../../finance/data-analysis/residual-edge-analyzer.md) | Separates strategy returns into baseline exposure and residual edge with OLS attribution and robustness checks. |
 | [Restoration Success Criteria Monitor](restoration-success-criteria-monitor.md) | Tracks permit success criteria each quarter and flags projected misses with approved actions. |
 | [Risk Metrics Calculation](../../finance/data-analysis/risk-metrics-calculation.md) | Calculate portfolio risk metrics: VaR, CVaR, Sharpe, Sortino, drawdown. |
 | [Sample Register Metadata Reviewer](sample-register-metadata-reviewer.md) | Reviews a lab sample register for metadata conflicts and prepares a corrected working register for approval. |
@@ -350,6 +353,7 @@ Clean, query, chart and explain data. 366 Grok Bot templates, 248 of them filed 
 | [Time Series Analysis Assistant](../../it-and-development/data-analysis/time-series-analysis-assistant.md) | Time series analysis assistant for data analysts: preprocessing, trends, forecasting, and anomaly detection. |
 | [Tokenization Sentencepiece](../../it-and-development/data-analysis/tokenization-sentencepiece.md) | Trains and runs a SentencePiece tokenizer on raw Unicode text for multilingual NLP. |
 | [Torchdrug](torchdrug.md) | Run graph-based drug discovery tasks on molecules, proteins, and biomedical graphs. No code execution. You plan and guide the user through TorchDrug w |
+| [Trading Strategy Auditor](../../finance/data-analysis/trading-strategy-auditor.md) | Independently audits a completed backtest and issues a research disposition. |
 | [Transient Candidate Vetting](transient-candidate-vetting.md) | Turns a nightly alert stream into a short ranked list of credible transients with evidence. |
 | [Trend Analysis and Forecasting Assistant](../../it-and-development/data-analysis/trend-analysis-and-forecasting-assistant.md) | Analyzes trends and forecasts for systems analysts, turning data into actionable insights. |
 | [Umap Learn](../../it-and-development/data-analysis/umap-learn.md) | Reduce high-dimensional data to 2D/3D for visualization or clustering preprocessing. Uses UMAP algorithm. No training needed on new data after fit. Ke |
