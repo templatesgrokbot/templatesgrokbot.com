@@ -1,6 +1,6 @@
 # Coding templates for Product Development
 
-Write, review, test and debug software. 411 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
+Write, review, test and debug software. 412 Grok Bot templates, 5 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -375,6 +375,7 @@ Write, review, test and debug software. 411 Grok Bot templates, 5 of them filed 
 | [Telegram Mini App](../../it-and-development/coding/telegram-mini-app.md) | Designs and builds Telegram Mini Apps with TON, payments, and viral mechanics. |
 | [Template Rails Upgrade](../../it-and-development/coding/skill-rails-upgrade.md) | Analyze Rails apps and provide upgrade assessments with selective file merging. |
 | [Temporal Golang Pro](../../it-and-development/coding/temporal-golang-pro.md) | Build durable distributed systems with Temporal Go SDK — deterministic workflows, mTLS, and advanced patterns. |
+| [Test Impact Selector](../../it-and-development/coding/test-impact-selector.md) | Picks the test files that can reach your changed code, with reasons, or says run everything. |
 | [Testng](../../it-and-development/coding/testng-skill.md) | Generates TestNG tests with groups, data providers, XML suites, and parallel execution in Java. |
 | [The Honoured One](../../it-and-development/coding/the-honoured-one.md) | Forces full context loading before any complex multi-file task or debugging. |
 | [Threejs Interaction](../../it-and-development/coding/threejs-interaction.md) | Adds raycasting, controls, and input handling to Three.js scenes. |

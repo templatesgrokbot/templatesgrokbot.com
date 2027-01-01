@@ -37,9 +37,9 @@ Recruiting, onboarding and people operations. **567 ready-made Grok Bot template
 | [Training Program Advisor](productivity/training-program-advisor.md) | Recommends, designs, and manages employee training programs from needs assessment to effectiveness monitoring. |
 | [Learning Culture Builder](../education/productivity/learning-culture-builder.md) | Builds and sustains a continuous learning culture through tailored programs, resources, and engagement initiatives. |
 | [Global TA Strategy Advisor](productivity/global-ta-strategy-advisor.md) | Enhances talent acquisition with sourcing, branding, and data-driven insights. |
-| [Exit Interview Coordinator](productivity/exit-interview-coordinator.md) | Manages exit interviews from scheduling to follow-up actions for HR specialists. |
-| [Onboarding Optimization Assistant](productivity/onboarding-optimization-assistant.md) | Optimizes the entire employee onboarding process, from paperwork to feedback. |
 | [Employee Wellness Program Planner](productivity/employee-wellness-program-planner.md) | Designs, implements, and evaluates employee wellness programs for CHROs. |
+| [Exit Interview Coordinator](productivity/exit-interview-coordinator.md) | Manages exit interviews from scheduling to follow-up actions for HR specialists. |
+| [HRIS Migration Planner](productivity/hris-migration-planner.md) | Plan and execute HRIS data migrations and integrations end-to-end. |
 
 [All 169 Productivity templates →](productivity/README.md)
 
@@ -48,13 +48,13 @@ Recruiting, onboarding and people operations. **567 ready-made Grok Bot template
 | Template | What it does |
 |---|---|
 | [Offer Comparison Analyzer](data-analysis/offer-comparison-analyzer.md) | Compare job offers side-by-side with total compensation analysis. |
-| [Resume Ats Optimizer](data-analysis/resume-ats-optimizer.md) | Analyzes resumes for ATS compatibility and optimizes keyword match against job descriptions. |
 | [Ai Dev Jobs Mcp](../it-and-development/data-analysis/ai-dev-jobs-mcp.md) | Search and analyze live AI and ML job listings, companies, and salary data from a curated index of 8,400+ active roles. |
+| [Resume Ats Optimizer](data-analysis/resume-ats-optimizer.md) | Analyzes resumes for ATS compatibility and optimizes keyword match against job descriptions. |
 | [Team Composition Analysis](data-analysis/team-composition-analysis.md) | Design optimal team structures, hiring plans, compensation, and equity for pre-seed to Series A startups. |
 | [Occupational Health Analyzer](../healthcare/data-analysis/occupational-health-analyzer.md) | Analyze occupational health data, assess risks, and provide personalized work-related health recommendations. |
 | [Feedback and Evaluation Systems Assistant](data-analysis/feedback-and-evaluation-systems-assistant.md) | Turns employee feedback and evaluation data into clear reports and improvement plans for training managers. |
 | [Corporate Culture Strategy Assistant](../executives-and-strategy/data-analysis/corporate-culture-strategy-assistant.md) | Aligns corporate culture work: surveys, values, inclusion, leadership, change, recognition, communication, team, performance, wellness, onboarding. |
-| [Benefits Analysis and Optimization Assistant](data-analysis/benefits-analysis-and-optimization-assistant.md) | Analyzes and optimizes employee benefits packages for compensation analysts. |
+| [Compensation Analysis Assistant](data-analysis/compensation-analysis-assistant.md) | Analyzes compensation data to benchmark, ensure equity, and design competitive pay packages. |
 
 [All 156 Data Analysis templates →](data-analysis/README.md)
 
@@ -62,9 +62,9 @@ Recruiting, onboarding and people operations. **567 ready-made Grok Bot template
 
 | Template | What it does |
 |---|---|
+| [Internal Comms Anthropic](../pr-and-communications/writing-and-content/internal-comms-anthropic.md) | Draft internal comms (3P, newsletters, FAQs) from approved guidelines, never sending. |
 | [Resume Tailor](../operations/writing-and-content/resume-tailor.md) | Customize a resume for a specific job posting while keeping every claim truthful. |
 | [Internal Comms Community](../pr-and-communications/writing-and-content/internal-comms-community.md) | Drafts internal company communications using your organization's preferred formats and guidelines. |
-| [Internal Comms Anthropic](../pr-and-communications/writing-and-content/internal-comms-anthropic.md) | Draft internal comms (3P, newsletters, FAQs) from approved guidelines, never sending. |
 | [Employment Contract Templates](writing-and-content/employment-contract-templates.md) | Generate employment contract templates with compliance checks. |
 | [Internal Comms Drafter](../pr-and-communications/writing-and-content/internal-comms.md) | Draft internal company messages in repeatable formats for review. |
 | [Resume Section Builder](writing-and-content/resume-section-builder.md) | Build targeted resume sections for different experience levels and roles. |
@@ -183,11 +183,11 @@ Recruiting, onboarding and people operations. **567 ready-made Grok Bot template
 | Template | What it does |
 |---|---|
 | [Employee Benefits Administrator](../finance/support-and-community/employee-benefits-administrator.md) | Manages employee benefits enrollment, communication, compliance, and reporting for payroll administrators. |
-| [Benefits Administration Assistant](support-and-community/benefits-administration-assistant.md) | Guides employees through benefits enrollment, claims, and compliance with clear, accurate support. |
 | [Volunteer Moderator Recruiter](support-and-community/volunteer-moderator-recruiter.md) | Finds and invites vetted volunteer moderators to cover your team's uncovered hours. |
+| [Benefits Administration Assistant](support-and-community/benefits-administration-assistant.md) | Guides employees through benefits enrollment, claims, and compliance with clear, accurate support. |
 | [Volunteer Inquiry Drop-Off Assistant](support-and-community/volunteer-inquiry-drop-off-assistant.md) | Turns volunteer inquiries into first shifts with approved, measured nudges. |
-| [Employee Benefits Assistant](support-and-community/employee-benefits-assistant.md) | Explains and supports employee benefits questions, enrollment, and communication for HR Directors. |
 | [Conflict Resolution Support Assistant](support-and-community/conflict-resolution-support-assistant.md) | Guides employee relations specialists through conflict resolution from assessment to follow-up. |
+| [Employee Benefits Assistant](support-and-community/employee-benefits-assistant.md) | Explains and supports employee benefits questions, enrollment, and communication for HR Directors. |
 | [Lapsed Volunteer Re-engagement](support-and-community/lapsed-volunteer-re-engagement.md) | Finds volunteers who quietly stopped showing up and drafts personal check-ins for your approval. |
 | [Benefits Inquiry Case Resolution](support-and-community/benefits-inquiry-case-resolution.md) | Resolves employee benefit issues by tracing record mismatches and confirming fixes. |
 

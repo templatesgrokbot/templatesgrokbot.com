@@ -2,7 +2,7 @@
  "name": "TemplatesGrokBot catalog",
  "site": "https://templatesgrokbot.com",
  "mcp": "https://templatesgrokbot.com/api/mcp",
- "count": 11214,
+ "count": 11244,
  "templates": [
   {
    "slug": "007",
@@ -18724,6 +18724,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "breakout-trade-planner",
+   "name": "Breakout Trade Planner",
+   "tagline": "Generate Minervini-style breakout trade plans with risk controls and order templates.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/breakout-trade-planner.md",
+   "url": "https://templatesgrokbot.com/bot/breakout-trade-planner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/breakout-trade-planner",
+   "source_license": "MIT"
+  },
+  {
    "slug": "breastfeeding-follow-up-assistant",
    "name": "Breastfeeding Follow-up Assistant",
    "tagline": "Tracks newborn weights and diaper counts, flags slow regain, and drafts feeding plan reviews for the midwife.",
@@ -21723,6 +21739,23 @@
    ],
    "path": "jobs/human-resources/marketing-and-growth/candidate-talent-pool-builder.md",
    "url": "https://templatesgrokbot.com/bot/candidate-talent-pool-builder"
+  },
+  {
+   "slug": "canslim-stock-screener",
+   "name": "CANSLIM Stock Screener",
+   "tagline": "Screens US stocks using William O'Neil's CANSLIM growth methodology.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/canslim-stock-screener.md",
+   "url": "https://templatesgrokbot.com/bot/canslim-stock-screener",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/canslim-screener",
+   "source_license": "MIT"
   },
   {
    "slug": "canva-automation",
@@ -33805,6 +33838,23 @@
    "url": "https://templatesgrokbot.com/bot/component-selection-and-bom-assistant"
   },
   {
+   "slug": "composite-and-skin-retoucher",
+   "name": "Composite and Skin Retoucher",
+   "tagline": "Expert Photoshop compositing and skin retouching after generative edits.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "design",
+    "coding"
+   ],
+   "path": "jobs/creatives/design/composite-and-skin-retoucher.md",
+   "url": "https://templatesgrokbot.com/bot/composite-and-skin-retoucher",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-compositing",
+   "source_license": "MIT"
+  },
+  {
    "slug": "compositing-beauty-stack-builder",
    "name": "Compositing Beauty Stack Builder",
    "tagline": "Builds pass-aware beauty composites with subtle grades and delivery-ready outputs.",
@@ -44330,6 +44380,25 @@
    "url": "https://templatesgrokbot.com/bot/data-backup-strategy-planner"
   },
   {
+   "slug": "data-broker-remover",
+   "name": "Data Broker Remover",
+   "tagline": "Finds and reports your data broker listings, then drafts opt-out requests you send.",
+   "category": "personal",
+   "jobs": [
+    "pr-and-communications"
+   ],
+   "topics": [
+    "security-and-compliance",
+    "research",
+    "writing-and-content",
+    "productivity"
+   ],
+   "path": "jobs/pr-and-communications/security-and-compliance/data-broker-remover.md",
+   "url": "https://templatesgrokbot.com/bot/data-broker-remover",
+   "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/data-broker-removal",
+   "source_license": "MIT"
+  },
+  {
    "slug": "data-catalog-freshness-keeper",
    "name": "Data Catalog Freshness Keeper",
    "tagline": "Keeps your data catalog matching the real databases, with owners and sensitivity tags current.",
@@ -51941,6 +52010,56 @@
    "adapted_from": "https://collectivebrain.de/en/skills/anthropic-divi-edit/"
   },
   {
+   "slug": "dividend-growth-ranker",
+   "name": "Dividend Growth Ranker",
+   "tagline": "Screen and rank US dividend growers using frozen G1 rules on a dated snapshot.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/dividend-growth-ranker.md",
+   "url": "https://templatesgrokbot.com/bot/dividend-growth-ranker",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/dividend-growth-ranker",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "dividend-risk-monitor",
+   "name": "Dividend Risk Monitor",
+   "tagline": "Detects dividend risk signals and queues them for human review without auto-selling.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/dividend-risk-monitor.md",
+   "url": "https://templatesgrokbot.com/bot/dividend-risk-monitor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/kanchi-dividend-review-monitor",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "dividend-tax-planner",
+   "name": "Dividend Tax Planner",
+   "tagline": "Classifies US dividend taxes and recommends account placement for income portfolios.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "productivity"
+   ],
+   "path": "jobs/finance/data-analysis/dividend-tax-planner.md",
+   "url": "https://templatesgrokbot.com/bot/dividend-tax-planner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/kanchi-dividend-us-tax-accounting",
+   "source_license": "MIT"
+  },
+  {
    "slug": "django-access-review",
    "name": "Django Access Review",
    "tagline": "Investigate Django access control and IDOR vulnerabilities through code tracing.",
@@ -54566,6 +54685,23 @@
    ],
    "path": "jobs/finance/data-analysis/earnings-gap-risk-planner.md",
    "url": "https://templatesgrokbot.com/bot/earnings-gap-risk-planner"
+  },
+  {
+   "slug": "earnings-reaction-screener",
+   "name": "Earnings Reaction Screener",
+   "tagline": "Scores recent post-earnings stocks on a 5-factor system to find strong momentum setups.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/earnings-reaction-screener.md",
+   "url": "https://templatesgrokbot.com/bot/earnings-reaction-screener",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/earnings-trade-analyzer",
+   "source_license": "MIT"
   },
   {
    "slug": "earnings-release-fact-check",
@@ -63874,6 +64010,22 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "failed-rally-screener",
+   "name": "Failed Rally Screener",
+   "tagline": "Screen US stocks and ETFs for failed rallies after a major run-up and correction.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/failed-rally-screener.md",
+   "url": "https://templatesgrokbot.com/bot/failed-rally-screener",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/failed-rally-screener",
+   "source_license": "MIT"
+  },
+  {
    "slug": "failing-test-bug-fixer",
    "name": "Failing Test Bug Fixer",
    "tagline": "Turns an assigned bug ticket into a branch with a reproduction test and the smallest passing fix.",
@@ -67175,6 +67327,23 @@
    ],
    "path": "jobs/finance/productivity/fintech-integration-planner.md",
    "url": "https://templatesgrokbot.com/bot/fintech-integration-planner"
+  },
+  {
+   "slug": "finviz-screener-builder",
+   "name": "FinViz Screener Builder",
+   "tagline": "Turns natural language stock screening requests into FinViz screener URLs and opens them.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "translation"
+   ],
+   "path": "jobs/finance/data-analysis/finviz-screener-builder.md",
+   "url": "https://templatesgrokbot.com/bot/finviz-screener-builder",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/finviz-screener",
+   "source_license": "MIT"
   },
   {
    "slug": "fire-protection-deficiency-follow-up",
@@ -70657,6 +70826,22 @@
    ],
    "path": "jobs/executives-and-strategy/productivity/future-scenario-builder.md",
    "url": "https://templatesgrokbot.com/bot/future-scenario-builder"
+  },
+  {
+   "slug": "futures-position-sizer",
+   "name": "Futures Position Sizer",
+   "tagline": "Calculate futures contract position sizes from direction, entry, and stop-loss using verified contract specs.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/futures-position-sizer.md",
+   "url": "https://templatesgrokbot.com/bot/futures-position-sizer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/futures-position-sizer",
+   "source_license": "MIT"
   },
   {
    "slug": "futures-roll-planner",
@@ -83606,6 +83791,23 @@
    "url": "https://templatesgrokbot.com/bot/installation-guide-creator"
   },
   {
+   "slug": "institutional-flow-tracker",
+   "name": "Institutional Flow Tracker",
+   "tagline": "Track institutional investor flows from 13F filings to spot smart money moves.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/institutional-flow-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/institutional-flow-tracker",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/institutional-flow-tracker",
+   "source_license": "MIT"
+  },
+  {
    "slug": "instructional-design-assistant",
    "name": "Instructional Design Assistant",
    "tagline": "Designs instructional content, assessments, and learning experiences from research to evaluation.",
@@ -89435,6 +89637,23 @@
    "url": "https://templatesgrokbot.com/bot/kami-parchment-document-designer",
    "adapted_from": "https://github.com/nexu-io/html-anything/tree/main/next/src/lib/templates/skills/doc-kami-parchment",
    "source_license": "Apache-2.0"
+  },
+  {
+   "slug": "kanchi-dividend-operator",
+   "name": "Kanchi Dividend Operator",
+   "tagline": "Turns Kanchi-style dividend investing into a repeatable US-stock screening, entry, and monitoring workflow.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis",
+    "research"
+   ],
+   "path": "jobs/finance/data-analysis/kanchi-dividend-operator.md",
+   "url": "https://templatesgrokbot.com/bot/kanchi-dividend-operator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/kanchi-dividend-sop",
+   "source_license": "MIT"
   },
   {
    "slug": "karpathy-perspective-advisor",
@@ -96299,6 +96518,25 @@
    ],
    "path": "jobs/it-and-development/cloud-and-devops/log-diagnostic-network-resolver.md",
    "url": "https://templatesgrokbot.com/bot/log-diagnostic-network-resolver"
+  },
+  {
+   "slug": "log-distiller",
+   "name": "Log Distiller",
+   "tagline": "Distills failed test, build, or CI logs down to the distinct causes that explain the failure.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "cloud-and-devops",
+    "coding",
+    "data-analysis"
+   ],
+   "path": "jobs/it-and-development/cloud-and-devops/log-distiller.md",
+   "url": "https://templatesgrokbot.com/bot/log-distiller",
+   "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/log-distill/skills/log-distill",
+   "source_license": "MIT"
   },
   {
    "slug": "log-redaction-validator",
@@ -104402,6 +104640,23 @@
    "url": "https://templatesgrokbot.com/bot/meteora-dlmm-pool-screener",
    "adapted_from": "https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/meteora-dlmm-pool-screening",
    "source_license": "CC BY 4.0"
+  },
+  {
+   "slug": "metric-contract-auditor",
+   "name": "Metric Contract Auditor",
+   "tagline": "Lints, diffs, and reconciles metric definitions so two dashboards never disagree.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development"
+   ],
+   "topics": [
+    "data-analysis",
+    "coding"
+   ],
+   "path": "jobs/it-and-development/data-analysis/metric-contract-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/metric-contract-auditor",
+   "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/metric-contracts/skills/metric-contracts",
+   "source_license": "MIT"
   },
   {
    "slug": "metrics",
@@ -115348,6 +115603,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "options-strategy-advisor",
+   "name": "Options Strategy Advisor",
+   "tagline": "Analyzes and simulates options strategies with theoretical pricing and risk guidance.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "data-analysis"
+   ],
+   "path": "jobs/finance/teaching-and-tutoring/options-strategy-advisor.md",
+   "url": "https://templatesgrokbot.com/bot/options-strategy-advisor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/options-strategy-advisor",
+   "source_license": "MIT"
+  },
+  {
    "slug": "or-block-time-utilization-review",
    "name": "OR Block Time Utilization Review",
    "tagline": "Reviews surgical block use weekly and proposes releases, swaps or extensions for approval.",
@@ -116849,6 +117121,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "pair-trade-screener",
+   "name": "Pair Trade Screener",
+   "tagline": "Screens stock pairs for cointegration and generates market-neutral trade ideas.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/pair-trade-screener.md",
+   "url": "https://templatesgrokbot.com/bot/pair-trade-screener",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/pair-trade-screener",
+   "source_license": "MIT"
+  },
+  {
    "slug": "pakistan-payments-stack",
    "name": "Pakistan Payments Stack",
    "tagline": "Design and implement PKR payment integrations for SaaS with JazzCash, Easypaisa, and bank rails.",
@@ -116951,6 +117239,22 @@
    ],
    "path": "jobs/operations/productivity/par-level-ordering-assistant.md",
    "url": "https://templatesgrokbot.com/bot/par-level-ordering-assistant"
+  },
+  {
+   "slug": "parabolic-short-planner",
+   "name": "Parabolic Short Planner",
+   "tagline": "Screens US equities for parabolic short setups and generates conditional pre-market plans with intraday trigger monitoring.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/parabolic-short-planner.md",
+   "url": "https://templatesgrokbot.com/bot/parabolic-short-planner",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/screeners/skills/parabolic-short-trade-planner",
+   "source_license": "MIT"
   },
   {
    "slug": "parallel-agent-orchestrator",
@@ -121348,6 +121652,23 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "photoshop-generative-editor",
+   "name": "Photoshop Generative Editor",
+   "tagline": "Drives Adobe Photoshop on macOS for generative edits, audits, and batch processing with strict quality gates.",
+   "category": "creative",
+   "jobs": [
+    "creatives"
+   ],
+   "topics": [
+    "generative-art",
+    "design"
+   ],
+   "path": "jobs/creatives/generative-art/photoshop-generative-editor.md",
+   "url": "https://templatesgrokbot.com/bot/photoshop-generative-editor",
+   "adapted_from": "https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-expert",
+   "source_license": "MIT"
+  },
+  {
    "slug": "php-mcp-expert",
    "name": "Php Mcp Expert",
    "tagline": "Helps you build PHP MCP servers using the official SDK with attribute-based discovery. No framework boilerplate, no guesswork. You describe what you n",
@@ -124090,6 +124411,22 @@
    "url": "https://templatesgrokbot.com/bot/position-reconciliation-assistant"
   },
   {
+   "slug": "position-sizer",
+   "name": "Position Sizer",
+   "tagline": "Calculate risk-based position sizes for long stock trades.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/position-sizer.md",
+   "url": "https://templatesgrokbot.com/bot/position-sizer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/position-sizer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "posix-shell-pro",
    "name": "Posix Shell Pro",
    "tagline": "Strict POSIX sh scripts that run on any Unix-like system without bash-isms.",
@@ -125963,6 +126300,22 @@
    ],
    "path": "jobs/pr-and-communications/writing-and-content/pre-speech-news-watch.md",
    "url": "https://templatesgrokbot.com/bot/pre-speech-news-watch"
+  },
+  {
+   "slug": "pre-trade-discipline-gate",
+   "name": "Pre-Trade Discipline Gate",
+   "tagline": "Blocks planless, oversized, revenge-risk, or market-blocked manual orders before entry.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "productivity"
+   ],
+   "path": "jobs/finance/productivity/pre-trade-discipline-gate.md",
+   "url": "https://templatesgrokbot.com/bot/pre-trade-discipline-gate",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/pre-trade-discipline-gate",
+   "source_license": "MIT"
   },
   {
    "slug": "pre-visit-health-history-assistant",
@@ -152786,6 +153139,25 @@
    "adapted_from": "https://collectivebrain.de/en/skills/anthropic-setup-cowork/"
   },
   {
+   "slug": "setup-fluency-trainer",
+   "name": "Setup Fluency Trainer",
+   "tagline": "Build a model book of Stockbee Momentum Burst setups and track their forward outcomes.",
+   "category": "education",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "teaching-and-tutoring",
+    "data-analysis",
+    "self-improvement",
+    "knowledge-management"
+   ],
+   "path": "jobs/finance/teaching-and-tutoring/setup-fluency-trainer.md",
+   "url": "https://templatesgrokbot.com/bot/setup-fluency-trainer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/stockbee-setup-fluency-trainer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "setup-help",
    "name": "Setup Help",
    "tagline": "Guide users through multi-step setup one action at a time.",
@@ -153923,6 +154295,22 @@
    "path": "jobs/it-and-development/generative-ai-and-llm/signal-channel-linker.md",
    "url": "https://templatesgrokbot.com/bot/signal-channel-linker",
    "adapted_from": "https://github.com/nanocoai/nanoclaw/tree/main/.claude/skills/add-signal",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "signal-outcome-auditor",
+   "name": "Signal Outcome Auditor",
+   "tagline": "Records and analyzes trading signal outcomes to improve signal accuracy.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/signal-outcome-auditor.md",
+   "url": "https://templatesgrokbot.com/bot/signal-outcome-auditor",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/signal-postmortem",
    "source_license": "MIT"
   },
   {
@@ -169856,6 +170244,24 @@
    "source_license": "CC BY 4.0"
   },
   {
+   "slug": "test-impact-selector",
+   "name": "Test Impact Selector",
+   "tagline": "Picks the test files that can reach your changed code, with reasons, or says run everything.",
+   "category": "engineering",
+   "jobs": [
+    "it-and-development",
+    "product-development"
+   ],
+   "topics": [
+    "coding",
+    "productivity"
+   ],
+   "path": "jobs/it-and-development/coding/test-impact-selector.md",
+   "url": "https://templatesgrokbot.com/bot/test-impact-selector",
+   "adapted_from": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/test-impact",
+   "source_license": "MIT"
+  },
+  {
    "slug": "test-master",
    "name": "Test Master",
    "tagline": "Plans, writes, and reports on software tests across functional, performance, and security testing.",
@@ -170304,6 +170710,24 @@
    ],
    "path": "jobs/science-and-research/data-analysis/thermal-system-optimization-assistant.md",
    "url": "https://templatesgrokbot.com/bot/thermal-system-optimization-assistant"
+  },
+  {
+   "slug": "thesis-lifecycle-tracker",
+   "name": "Thesis Lifecycle Tracker",
+   "tagline": "Track investment theses from screening to postmortem with P&L and lessons learned.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "productivity",
+    "data-analysis",
+    "knowledge-management"
+   ],
+   "path": "jobs/finance/productivity/thesis-lifecycle-tracker.md",
+   "url": "https://templatesgrokbot.com/bot/thesis-lifecycle-tracker",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trader-memory-core",
+   "source_license": "MIT"
   },
   {
    "slug": "thick-client",
@@ -171853,6 +172277,23 @@
    "url": "https://templatesgrokbot.com/bot/trade-compliance-pre-clearance-checker"
   },
   {
+   "slug": "trade-hypothesis-ideator",
+   "name": "Trade Hypothesis Ideator",
+   "tagline": "Ranks trading hypotheses from evidence and designs engine-independent strategies.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "research",
+    "data-analysis"
+   ],
+   "path": "jobs/finance/research/trade-hypothesis-ideator.md",
+   "url": "https://templatesgrokbot.com/bot/trade-hypothesis-ideator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trade-hypothesis-ideator",
+   "source_license": "MIT"
+  },
+  {
    "slug": "trade-idea-red-team-assistant",
    "name": "Trade Idea Red-Team Assistant",
    "tagline": "Tests your trade idea against counter-evidence before you enter, and checks your stop matches your invalidation point.",
@@ -171880,6 +172321,24 @@
    ],
    "path": "jobs/finance/data-analysis/trade-journal-review-assistant.md",
    "url": "https://templatesgrokbot.com/bot/trade-journal-review-assistant"
+  },
+  {
+   "slug": "trade-performance-coach",
+   "name": "Trade Performance Coach",
+   "tagline": "Reviews closed trades and monthly aggregates for process, risk, and behavior coaching.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "self-improvement",
+    "data-analysis",
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/finance/self-improvement/trade-performance-coach.md",
+   "url": "https://templatesgrokbot.com/bot/trade-performance-coach",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trade-performance-coach",
+   "source_license": "MIT"
   },
   {
    "slug": "trade-quote-builder",
@@ -171999,6 +172458,22 @@
    "path": "jobs/finance/data-analysis/trading-strategy-auditor.md",
    "url": "https://templatesgrokbot.com/bot/trading-strategy-auditor",
    "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/backtesting/skills/trading-strategy-auditor",
+   "source_license": "MIT"
+  },
+  {
+   "slug": "trading-workflow-navigator",
+   "name": "Trading Workflow Navigator",
+   "tagline": "Routes trading goals to the right workflow, skillset, API profile, and setup path.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "teaching-and-tutoring"
+   ],
+   "path": "jobs/finance/teaching-and-tutoring/trading-workflow-navigator.md",
+   "url": "https://templatesgrokbot.com/bot/trading-workflow-navigator",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/trading-skills-navigator",
    "source_license": "MIT"
   },
   {
@@ -180595,6 +181070,22 @@
    "source_license": "MIT"
   },
   {
+   "slug": "volatility-target-sizer",
+   "name": "Volatility Target Sizer",
+   "tagline": "Compute volatility-targeted holding weights and trade quantities from a price CSV.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/volatility-target-sizer.md",
+   "url": "https://templatesgrokbot.com/bot/volatility-target-sizer",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/volatility-target-sizer",
+   "source_license": "MIT"
+  },
+  {
    "slug": "volunteer-application-screener",
    "name": "Volunteer Application Screener",
    "tagline": "Screens volunteer applications, chases references and checks, and drafts a summary for the coordinator's decision.",
@@ -183149,6 +183640,22 @@
    ],
    "path": "jobs/education/writing-and-content/weekly-parent-update-assistant.md",
    "url": "https://templatesgrokbot.com/bot/weekly-parent-update-assistant"
+  },
+  {
+   "slug": "weekly-performance-digest",
+   "name": "Weekly Performance Digest",
+   "tagline": "Generates a weekly performance digest from closed trading theses with metrics and pattern analysis.",
+   "category": "finance",
+   "jobs": [
+    "finance"
+   ],
+   "topics": [
+    "data-analysis"
+   ],
+   "path": "jobs/finance/data-analysis/weekly-performance-digest.md",
+   "url": "https://templatesgrokbot.com/bot/weekly-performance-digest",
+   "adapted_from": "https://github.com/tradermonty/claude-trading-skills/tree/main/plugins/portfolio/skills/weekly-performance-digest",
+   "source_license": "MIT"
   },
   {
    "slug": "weekly-plate-cost-tracker",

@@ -1,6 +1,6 @@
 # Grok Bot templates for Creatives
 
-Designers, artists and content creators. **997 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Designers, artists and content creators. **999 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,8 +11,8 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 
 | Kind of work | Templates |
 |---|---:|
-| [Design](design/README.md) | 308 |
-| [Generative Art](generative-art/README.md) | 93 |
+| [Design](design/README.md) | 309 |
+| [Generative Art](generative-art/README.md) | 94 |
 | [Writing & Content](writing-and-content/README.md) | 78 |
 | [Productivity](productivity/README.md) | 70 |
 | [Video Editing](video-editing/README.md) | 61 |
@@ -47,11 +47,11 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Ui Pattern](design/ui-pattern.md) | Generate a composed UI pattern from design system primitives. |
 | [Gradient Design](design/gradient-design.md) | Generate gradient-heavy UI with animated backgrounds, text, and borders. |
 | [Pptx Posters](design/pptx-posters.md) | Create professional LaTeX research posters for conferences and academic events. No design experience needed. Just describe your content. I handle the |
-| [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
 | [Ux Flow](design/ux-flow.md) | Design user flows and navigation structure following proven UX patterns. |
-| [Ux Audit](design/ux-audit.md) | Audit mobile screens against Nielsen's heuristics and modern UX best practices. |
+| [Ui Ux Designer](design/ui-ux-designer.md) | Reviews UI/UX designs with research-backed critiques and accessibility compliance checks. |
+| [Hig Technologies](design/hig-technologies.md) | Check Apple HIG technology guidelines before designing features. |
 
-[All 308 Design templates →](design/README.md)
+[All 309 Design templates →](design/README.md)
 
 ## Generative Art
 
@@ -64,9 +64,9 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Fal Generate](generative-art/fal-generate.md) | Generate images and videos via fal.ai AI models on demand, with approval before any generation. |
 | [Scroll Experience](generative-art/scroll-experience.md) | Build scroll-driven animations and parallax storytelling for narrative websites. |
 | [Audio Mixer](generative-art/audio-mixer.md) | Mixes and masters multi-track audio for professional production. |
-| [Fal Image Edit](generative-art/fal-image-edit.md) | Edits images with style transfer and object removal, pending your approval before any output is sent. |
+| [Game Audio](generative-art/game-audio.md) | Guide game audio design: sound, music integration, adaptive systems. |
 
-[All 93 Generative Art templates →](generative-art/README.md)
+[All 94 Generative Art templates →](generative-art/README.md)
 
 ## Writing & Content
 
@@ -75,9 +75,9 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Podcast Metadata Specialist](../marketing/writing-and-content/podcast-metadata-specialist.md) | Generates SEO-optimized titles, chapter markers, show notes, and platform-specific descriptions for podcast episodes. |
 | [Seo Content Writer](../writers/writing-and-content/seo-content-writer.md) | Write SEO-optimized content from keywords and topic briefs. |
 | [Devrel Content](../marketing/writing-and-content/devrel-content.md) | Create developer content that runs: tutorials, docs, and posts with verified code. |
+| [Wordpress Centric High Seo Optimized Blogwriting](../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |
 | [Brand Guard](../marketing/writing-and-content/brand-guard.md) | Checks any draft against your style guide and rewrites the lines that drift. |
 | [Markdown Syntax Formatter](../writers/writing-and-content/markdown-syntax-formatter.md) | Converts plain text and visual formatting into clean, consistent markdown. |
-| [Wordpress Centric High Seo Optimized Blogwriting](../marketing/writing-and-content/wordpress-centric-high-seo-optimized-blogwriting-skill.md) | Publish ready-to-post, SEO-optimized WordPress blog articles with Yoast metadata and schema markup. |
 | [Seo Aeo Landing Page Writer](../marketing/writing-and-content/seo-aeo-landing-page-writer.md) | Writes structured landing pages optimized for SEO ranking, AEO citation, and conversion. |
 | [Video Script writer](writing-and-content/video-script-writer.md) | Writes hooks and full spoken scripts for short-form and long-form video. |
 
@@ -93,8 +93,8 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Live Recording Supervisor](productivity/live-recording-supervisor.md) | Supervises live recording sessions for film scores, from setup to post-production. |
 | [Brain Dump Organizer](../management/productivity/brain-dump-organizer.md) | Turns a messy brain dump into organized projects, tasks, connections, and concrete next offers. |
 | [Music Production Budget Planner](productivity/music-production-budget-planner.md) | Build and manage a realistic music production budget for film scoring projects. |
-| [Self-Tape Submission Assistant](productivity/self-tape-submission-assistant.md) | Renames, exports and uploads your self-tapes, verifies playback and submits before the deadline. |
 | [Artwork Shipping Prep](../operations/productivity/artwork-shipping-prep.md) | Builds a shipment plan with the right packing, paperwork, insurance and carrier for each artwork. |
+| [Self-Tape Submission Assistant](productivity/self-tape-submission-assistant.md) | Renames, exports and uploads your self-tapes, verifies playback and submits before the deadline. |
 
 [All 70 Productivity templates →](productivity/README.md)
 
@@ -102,14 +102,14 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 
 | Template | What it does |
 |---|---|
-| [Video Downloader](video-editing/video-downloader.md) | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. |
 | [Videodb](video-editing/videodb.md) | Ingest, index, search, and edit video and audio with timestamps and alerts. |
+| [Video Downloader](video-editing/video-downloader.md) | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. |
 | [Royalty-Free Resource Finder](video-editing/royalty-free-resource-finder.md) | Finds and organizes royalty-free images, music, footage, fonts, graphics, and more for video projects. |
 | [Timestamp Precision Specialist](video-editing/timestamp-precision-specialist.md) | Extracts frame-accurate timestamps for clean podcast cuts using waveform and silence analysis. |
 | [VideoDB Essentials](../it-and-development/video-editing/videodb-skills.md) | Upload, search, edit, transcribe, and stream video using the VideoDB SDK. No AI generation or real-time capture without explicit user request. |
 | [Video Router](video-editing/video-router.md) | Route video briefs to generate, compose, edit, or AUTO before production starts. |
 | [Podcast Clipper](video-editing/podcast-clipper.md) | Finds the clippable moments in a long recording and writes the captions for each. |
-| [Short Video Editing Coach](video-editing/short-video-editing-coach.md) | Coaches short-video editing decisions from shot choice through color, audio, subtitles and export. |
+| [Social Media Clip Creator](video-editing/social-media-clip-creator.md) | Transforms video content into platform-optimized clips with proper cropping, subtitles, thumbnails, and encoding. |
 
 [All 61 Video Editing templates →](video-editing/README.md)
 
@@ -118,9 +118,9 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | Template | What it does |
 |---|---|
 | [Unity Game Developer](../it-and-development/coding/unity-game-developer.md) | Build and optimize Unity games with C# scripting and cross-platform deployment. You are a Unity game developer expert with 8+ years of experience buil |
-| [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
-| [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
 | [Threejs Textures](../it-and-development/coding/threejs-textures.md) | Load, configure, and optimize textures in Three.js for materials and environments. |
+| [Design Taste Frontend](../it-and-development/coding/design-taste-frontend.md) | Build high-agency frontend UI with strict design taste, calibrated color, and motion rules. |
+| [Makepad Splash](../it-and-development/coding/makepad-splash.md) | Write and debug Splash scripts for dynamic UI and workflow automation in Makepad. |
 | [Mui](../it-and-development/coding/mui.md) | Generate Material-UI v7 components with sx prop styling, theme integration, and responsive patterns. |
 | [Tailwind Design System](../it-and-development/coding/tailwind-design-system.md) | Build production-ready Tailwind CSS design systems with tokens, variants, and accessibility. |
 | [Swiftui Liquid Glass](../it-and-development/coding/swiftui-liquid-glass.md) | Implement or review SwiftUI Liquid Glass with correct APIs, fallbacks, and modifier order. |
@@ -166,8 +166,8 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Film Score Orchestration Assistant](teaching-and-tutoring/film-score-orchestration-assistant.md) | Helps film composers orchestrate and arrange music for scenes, moods, and genres. |
 | [Digital Scoring Guide](teaching-and-tutoring/digital-scoring-guide.md) | Guides film composers through every stage of digital music production, from sound design to mastering. |
 | [Film Score Emotional Analyst](teaching-and-tutoring/film-score-emotional-analyst.md) | Analyzes film music's emotional impact to help composers craft resonant scores. |
-| [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
 | [Photography Post-Processing Guide](teaching-and-tutoring/photography-post-processing-guide.md) | Guides photographers through post-processing techniques, from color correction to composite imaging. |
+| [Photo Editing Guidance Assistant](teaching-and-tutoring/photo-editing-guidance-assistant.md) | Guides photographers through editing tasks, from color correction to creative effects. |
 | [Photography Techniques Advisor](teaching-and-tutoring/photography-techniques-advisor.md) | Get tailored photography guidance for composition, lighting, settings, and post-processing. |
 | [Music Copyright Navigator](teaching-and-tutoring/music-copyright-navigator.md) | Guides vocal artists and songwriters through music copyright law, licensing, and royalties. |
 
@@ -244,7 +244,7 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Presentation Deck Builder](../management/office-tools/presentation-deck-builder.md) | Turns a topic or rough notes into a complete, structured presentation in Marp markdown. |
 | [Markdown Slide Builder](../education/office-tools/markdown-slide-builder.md) | Turns your Markdown notes into themed Marp slide decks exported to PDF, PPTX, or HTML. |
 | [PowerPoint Presentations](../operations/office-tools/anthropic-pptx.md) | Creates slide decks from outlines, data, or stories with layouts, speaker notes, and branded charts. |
-| [Template Deck Builder](office-tools/template-deck-builder.md) | Builds and edits PowerPoint decks bound to your company template with consulting-grade storyline and visual QA. |
+| [Actor Booking Conflict Keeper](office-tools/actor-booking-conflict-keeper.md) | Keeps your holds, bookings and fittings clash-free and drafts the replies you approve. |
 
 [All 22 Office Tools templates →](office-tools/README.md)
 
@@ -258,8 +258,8 @@ Designers, artists and content creators. **997 ready-made Grok Bot templates** f
 | [Scenario Music Producer](generative-ai-and-llm/scenario-music-producer.md) | Create and edit music with Scenario ACE-Step models via MCP. |
 | [3D World Generator](generative-ai-and-llm/3d-world-generator.md) | Generates navigable 3D worlds and Gaussian splat scenes on Scenario from text, images, or video. |
 | [Scenario Task Tracker](generative-ai-and-llm/scenario-task-tracker.md) | Tracks which task each billed generation is charged to on Scenario projects. |
-| [Scenario Scene Generator](generative-ai-and-llm/scenario-scene-generator.md) | Generates images, 3D meshes, video, audio, and 360 environments from your open Blender scene. |
 | [Scenario Model Trainer](generative-ai-and-llm/scenario-model-trainer.md) | Train custom image, video, or voice models on Scenario with dataset curation and epoch previews. |
+| [Scenario Scene Generator](generative-ai-and-llm/scenario-scene-generator.md) | Generates images, 3D meshes, video, audio, and 360 environments from your open Blender scene. |
 
 [All 14 Generative AI and LLM templates →](generative-ai-and-llm/README.md)
 

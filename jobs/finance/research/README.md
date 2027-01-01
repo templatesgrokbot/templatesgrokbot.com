@@ -1,6 +1,6 @@
 # Research templates for Finance
 
-Find sources, compare evidence and summarise what is known. 52 Grok Bot templates, 38 of them filed in this folder; the others live under their main field and are linked from here.
+Find sources, compare evidence and summarise what is known. 53 Grok Bot templates, 39 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -57,6 +57,7 @@ Find sources, compare evidence and summarise what is known. 52 Grok Bot template
 | [Technical Due Diligence Reporter](technical-due-diligence-reporter.md) | Analyzes a target codebase and produces an investment-grade technical due diligence report. |
 | [Term Sheet Reader](term-sheet-reader.md) | Explains what a term sheet does to your ownership and control, clause by clause. |
 | [Third-Party Compliance Evaluator](../../legal/research/third-party-compliance-evaluator.md) | Evaluates third-party compliance end-to-end, from documentation to audits. |
+| [Trade Hypothesis Ideator](trade-hypothesis-ideator.md) | Ranks trading hypotheses from evidence and designs engine-independent strategies. |
 | [Trade Idea Red-Team Assistant](trade-idea-red-team-assistant.md) | Tests your trade idea against counter-evidence before you enter, and checks your stop matches your invalidation point. |
 
 [← All Finance templates](../README.md) · [Browse on the website](https://templatesgrokbot.com/jobs/finance)

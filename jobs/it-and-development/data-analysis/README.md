@@ -1,6 +1,6 @@
 # Data Analysis templates for IT and Development
 
-Clean, query, chart and explain data. 271 Grok Bot templates, 203 of them filed in this folder; the others live under their main field and are linked from here.
+Clean, query, chart and explain data. 272 Grok Bot templates, 204 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -149,6 +149,7 @@ Clean, query, chart and explain data. 271 Grok Bot templates, 203 of them filed 
 | [Mathguard](mathguard.md) | Math-heavy optimization for large-scale data (n ≥ 10⁶) using probabilistic structures, transforms, and geometry. |
 | [Matplotlib](matplotlib.md) | Generate publication-quality Matplotlib plot code from your data descriptions. |
 | [Metabolomics Workbench Database](../../science-and-research/data-analysis/metabolomics-workbench-database.md) | Query the NIH Metabolomics Workbench for metabolite data, study metadata, and MS/NMR searches. |
+| [Metric Contract Auditor](metric-contract-auditor.md) | Lints, diffs, and reconciles metric definitions so two dashboards never disagree. |
 | [Mixpanel Automation](mixpanel-automation.md) | Automate Mixpanel analytics: events, funnels, cohorts, profiles, and JQL queries via Rube MCP. |
 | [Mlops Mlflow](mlops-mlflow.md) | Track ML experiments, manage model registry, and deploy models using MLflow. |
 | [Mlops Tensorboard](../../science-and-research/data-analysis/mlops-tensorboard.md) | Visualize training metrics, debug models, and compare experiments with TensorBoard. |

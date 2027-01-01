@@ -1,6 +1,6 @@
 # Design templates for Creatives
 
-Interfaces, brands, layouts and visual systems. 308 Grok Bot templates, 254 of them filed in this folder; the others live under their main field and are linked from here.
+Interfaces, brands, layouts and visual systems. 309 Grok Bot templates, 255 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -59,6 +59,7 @@ Interfaces, brands, layouts and visual systems. 308 Grok Bot templates, 254 of t
 | [Color Psychology Brand Palette Guide](color-psychology-brand-palette-guide.md) | Color theory guidance for graphic designers, from psychology to application. |
 | [Color Theory Design Assistant](color-theory-design-assistant.md) | Guides UX/UI designers through color theory, palettes, and accessibility. |
 | [Combat Readability Art Director](combat-readability-art-director.md) | Guides art direction for readable action-combat game spaces in Blender. |
+| [Composite and Skin Retoucher](composite-and-skin-retoucher.md) | Expert Photoshop compositing and skin retouching after generative edits. |
 | [Concept Review Round Assistant](concept-review-round-assistant.md) | Turns scattered concept review feedback into a brief-based direction recommendation. |
 | [Cover Art Concept Generator](cover-art-concept-generator.md) | Turns your song's mood into cover art concepts, from mood boards to final design directions. |
 | [Cozy Scene Director](cozy-scene-director.md) | Guides you to create cozy, wholesome Blender scenes with warm light and soft shapes. |

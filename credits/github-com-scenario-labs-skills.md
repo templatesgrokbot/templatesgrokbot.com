@@ -1,6 +1,6 @@
 # Credits: github.com/scenario-labs/skills
 
-167 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+169 TemplatesGrokBot templates are adapted from work published at [github.com/scenario-labs/skills](https://github.com/scenario-labs/skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -35,6 +35,7 @@
 | [Character Sculptor](../jobs/creatives/generative-art/character-sculptor.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/zbrush/scenario-zbrush-character-creature) | [MIT](../LICENSES/MIT.md) |
 | [Color Delivery Finisher](../jobs/creatives/video-editing/color-delivery-finisher.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/after-effects/scenario-after-effects-color-delivery) | [MIT](../LICENSES/MIT.md) |
 | [Comic Book Creator](../jobs/creatives/generative-art/comic-book-creator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-comic-creator) | [MIT](../LICENSES/MIT.md) |
+| [Composite and Skin Retoucher](../jobs/creatives/design/composite-and-skin-retoucher.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-compositing) | [MIT](../LICENSES/MIT.md) |
 | [Creative Direction Explorer](../jobs/creatives/design/creative-direction-explorer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-inspiration) | [MIT](../LICENSES/MIT.md) |
 | [Engine-Ready Exporter](../jobs/creatives/design/engine-ready-exporter.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-export) | [MIT](../LICENSES/MIT.md) |
 | [Fan Cam Creator](../jobs/creatives/generative-video/fan-cam-creator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-fan-cam) | [MIT](../LICENSES/MIT.md) |
@@ -80,6 +81,7 @@
 | [Orbit View Generator](../jobs/creatives/generative-art/orbit-view-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-orbit-views) | [MIT](../LICENSES/MIT.md) |
 | [PATINA PBR Retexturer](../jobs/creatives/generative-art/patina-pbr-retexturer.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-patina-retexture) | [MIT](../LICENSES/MIT.md) |
 | [Pet Sprite Sheet Creator](../jobs/creatives/generative-art/pet-sprite-sheet-creator.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-chatgpt-pet-create) | [MIT](../LICENSES/MIT.md) |
+| [Photoshop Generative Editor](../jobs/creatives/generative-art/photoshop-generative-editor.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/photoshop/scenario-photoshop-expert) | [MIT](../LICENSES/MIT.md) |
 | [Playable Ad Builder](../jobs/creatives/generative-code/playable-ad-builder.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/scenario-playable-ads) | [MIT](../LICENSES/MIT.md) |
 | [PR Squash Message Generator](../jobs/it-and-development/coding/pr-squash-message-generator.md) | [original](https://github.com/scenario-labs/skills/tree/main/.agents/skills/pr-squash-message) | [MIT](../LICENSES/MIT.md) |
 | [Previs Storyboard Assistant](../jobs/creatives/generative-video/previs-storyboard-assistant.md) | [original](https://github.com/scenario-labs/skills/tree/main/skills/dcc/blender/scenario-blender-previs-storyboard) | [MIT](../LICENSES/MIT.md) |

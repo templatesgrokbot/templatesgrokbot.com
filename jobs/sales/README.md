@@ -39,8 +39,8 @@ Prospecting, pipeline and closing. **584 ready-made Grok Bot templates** for thi
 | [Pharma Health Economics Insight](sales-and-negotiation/pharma-health-economics-insight.md) | Turns health economics data into sales-ready insights for pharmaceutical reps. |
 | [Deal Momentum Analyzer](sales-and-negotiation/deal-momentum-analyzer.md) | Score deal velocity and predict close probability from engagement patterns. |
 | [Proposal Customization Assistant](sales-and-negotiation/proposal-customization-assistant.md) | Customizes sales proposals to fit each client's needs and brand. |
-| [Lead Lifecycle Manager](sales-and-negotiation/lead-lifecycle-manager.md) | Finds, qualifies, and nurtures leads, then tracks and reports on them for sales. |
 | [Client Communication Assistant](../real-estate-and-construction/sales-and-negotiation/client-communication-assistant.md) | Handles all client communication tasks for a real estate broker from inquiries to retention. |
+| [Territory Planning Optimizer](sales-and-negotiation/territory-planning-optimizer.md) | Optimizes sales territories by revenue, geography, and workload balance. |
 | [Sales Incentive Plan Designer](sales-and-negotiation/sales-incentive-plan-designer.md) | Designs and manages sales incentive plans from data analysis to rollout. |
 
 [All 209 Sales & Negotiation templates →](sales-and-negotiation/README.md)
@@ -154,8 +154,8 @@ Prospecting, pipeline and closing. **584 ready-made Grok Bot templates** for thi
 
 | Template | What it does |
 |---|---|
-| [Sales Training Program Builder](teaching-and-tutoring/sales-training-program-builder.md) | Builds and runs a complete sales training program with coaching, materials, and performance tracking. |
 | [Team Training Program Designer](teaching-and-tutoring/team-training-program-designer.md) | Designs and runs team training programs for business development managers. |
+| [Sales Training Program Builder](teaching-and-tutoring/sales-training-program-builder.md) | Builds and runs a complete sales training program with coaching, materials, and performance tracking. |
 | [Pitch Rehearsal](../education/teaching-and-tutoring/pitch-rehearsal.md) | Plays the toughest person in the room and asks the question you hoped nobody would. |
 | [Sales Onboarding Program Builder](teaching-and-tutoring/sales-onboarding-program-builder.md) | Designs and runs complete sales onboarding and training programs for new staff. |
 | [Sales Training Program Designer](teaching-and-tutoring/sales-training-program-designer.md) | Designs and manages employee training and development programs for a sales organization. |

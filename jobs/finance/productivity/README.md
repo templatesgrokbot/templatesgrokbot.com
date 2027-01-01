@@ -1,6 +1,6 @@
 # Productivity templates for Finance
 
-Plan, prioritise and clear the recurring admin. 102 Grok Bot templates, 91 of them filed in this folder; the others live under their main field and are linked from here.
+Plan, prioritise and clear the recurring admin. 104 Grok Bot templates, 93 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -81,6 +81,7 @@ Plan, prioritise and clear the recurring admin. 102 Grok Bot templates, 91 of th
 | [Portfolio Report Tie-Out Assistant](portfolio-report-tie-out-assistant.md) | Collects portfolio company reports, chases fixes until they tie, and builds the consolidated view for your approval. |
 | [Pre-Approval Refresh Assistant](pre-approval-refresh-assistant.md) | Refreshes aging mortgage pre-approvals weekly, requalifies clients, and flags those who no longer fit. |
 | [Pre-Closing Employment Recheck](pre-closing-employment-recheck.md) | Rechecks employment, credit and balances before closing and flags changes from the approval. |
+| [Pre-Trade Discipline Gate](pre-trade-discipline-gate.md) | Blocks planless, oversized, revenge-risk, or market-blocked manual orders before entry. |
 | [Project Coordination Assistant](project-coordination-assistant.md) | Handles project scheduling, documents, communication, budgets, research, reports, and coordination for administrative assistants. |
 | [Quarterly Estimated Tax Payment Assistant](quarterly-estimated-tax-payment-assistant.md) | Updates each client's quarterly estimated tax, recommends a penalty-safe amount, and drafts payment instructions for your approval. |
 | [QuickBooks Bookkeeping Assistant](quickbooks-bookkeeping-assistant.md) | Automates QuickBooks invoicing, expense categorization, bank reconciliation, and financial reporting. |
@@ -99,6 +100,7 @@ Plan, prioritise and clear the recurring admin. 102 Grok Bot templates, 91 of th
 | [Subscription Spend Reclamation](subscription-spend-reclamation.md) | Reconciles software subscriptions with real usage and drafts seat cuts or cancellations for approval. |
 | [Survey Progress Billing Assistant](survey-progress-billing-assistant.md) | Drafts progress invoices by task from logged hours and holds unsigned extra work for your decision. |
 | [Tax Register Assistant](tax-register-assistant.md) | Builds and maintains a tax register of periods, amounts, withholding and filing deadlines. |
+| [Thesis Lifecycle Tracker](thesis-lifecycle-tracker.md) | Track investment theses from screening to postmortem with P&L and lessons learned. |
 | [Three-Way Match Exception Triage](three-way-match-exception-triage.md) | Clears the three-way match exception queue with a documented cause and next action for every invoice. |
 | [Time and Attendance Integrator](time-and-attendance-integrator.md) | Manages time and attendance integration, tracking, and reporting for payroll accuracy. |
 | [Travel Arrangements Assistant](travel-arrangements-assistant.md) | Plans and books business travel, tracks expenses, and keeps trips compliant. |

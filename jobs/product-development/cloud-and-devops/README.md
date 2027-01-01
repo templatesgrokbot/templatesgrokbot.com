@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for Product Development
 
-Infrastructure, deployments, monitoring and incident response. 58 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 59 Grok Bot templates, 0 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -42,6 +42,7 @@ Infrastructure, deployments, monitoring and incident response. 58 Grok Bot templ
 | [Hosted Agents](../../it-and-development/cloud-and-devops/hosted-agents.md) | Build and scale background coding agents in sandboxed remote environments. |
 | [Infrastructure Modal](../../it-and-development/cloud-and-devops/infrastructure-modal.md) | Runs ML workloads on serverless GPUs without managing infrastructure. |
 | [Iot Engineer](../../it-and-development/cloud-and-devops/iot-engineer.md) | Designs and deploys large-scale IoT solutions from edge to cloud. |
+| [Log Distiller](../../it-and-development/cloud-and-devops/log-distiller.md) | Distills failed test, build, or CI logs down to the distinct causes that explain the failure. |
 | [Mise Configurator](../../it-and-development/cloud-and-devops/mise-configurator.md) | Generate production-ready mise.toml configs for local dev and CI/CD. |
 | [Mlops Engineer](../../it-and-development/cloud-and-devops/mlops-engineer.md) | Design and implement ML infrastructure with CI/CD, model versioning, and operational monitoring. |
 | [Mobile Release Checker](../../it-and-development/cloud-and-devops/mobile-release-checker.md) | Checks iOS/Android release readiness and rollout gates before you submit or widen. |

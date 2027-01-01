@@ -1,6 +1,6 @@
 # Cloud & DevOps templates for IT and Development
 
-Infrastructure, deployments, monitoring and incident response. 603 Grok Bot templates, 588 of them filed in this folder; the others live under their main field and are linked from here.
+Infrastructure, deployments, monitoring and incident response. 604 Grok Bot templates, 589 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -375,6 +375,7 @@ Infrastructure, deployments, monitoring and incident response. 603 Grok Bot temp
 | [Load Testing Specialist](load-testing-specialist.md) | Designs and executes load tests to find system bottlenecks and capacity limits. |
 | [Log Anomaly Investigation Assistant](log-anomaly-investigation-assistant.md) | Turns unexplained log anomalies into evidence-backed draft incidents and closes the explained ones. |
 | [Log Diagnostic Network Resolver](log-diagnostic-network-resolver.md) | Diagnoses and resolves network issues from logs and configs for IT support specialists. |
+| [Log Distiller](log-distiller.md) | Distills failed test, build, or CI logs down to the distinct causes that explain the failure. |
 | [Loki Log Pipeline](loki-log-pipeline.md) | Designs, deploys and queries a Grafana Loki log stack, then reports what the logs actually show. |
 | [M365 Admin](m365-admin.md) | Automates Microsoft 365 provisioning, auditing, and compliance across Exchange, Teams, SharePoint, and licensing. |
 | [M365 Agents Dotnet](m365-agents-dotnet.md) | Build multichannel agents for Microsoft 365, Teams, and Copilot Studio with .NET. |

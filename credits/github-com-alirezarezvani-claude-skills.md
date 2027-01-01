@@ -1,6 +1,6 @@
 # Credits: github.com/alirezarezvani/claude-skills
 
-55 TemplatesGrokBot templates are adapted from work published at [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
+59 TemplatesGrokBot templates are adapted from work published at [github.com/alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills). Each one was rewritten and restructured for Grok Bot by the TemplatesGrokBot team; the credit for the original work stays with its author, and the original license still applies to it.
 
 | Template | Original | License |
 |---|---|---|
@@ -19,6 +19,7 @@
 | [Cloud Cost Analyzer](../jobs/finance/data-analysis/cloud-cost-analyzer.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/cloud-finops/skills/cloud-finops) | [MIT](../LICENSES/MIT.md) |
 | [CMMC Readiness Auditor](../jobs/it-and-development/security-and-compliance/cmmc-readiness-auditor.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/cmmc-readiness/skills/cmmc-readiness) | [MIT](../LICENSES/MIT.md) |
 | [Company Architect](../jobs/executives-and-strategy/knowledge-management/company-architect.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/arquiteto-de-empresa/skills/arquiteto-de-empresa) | [MIT](../LICENSES/MIT.md) |
+| [Data Broker Remover](../jobs/pr-and-communications/security-and-compliance/data-broker-remover.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/skills/data-broker-removal) | [MIT](../LICENSES/MIT.md) |
 | [Deep Learning Study Companion](../jobs/science-and-research/teaching-and-tutoring/deep-learning-study-companion.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/deep-learning-book/skills/deep-learning-book) | [MIT](../LICENSES/MIT.md) |
 | [Deep Research Coordinator](../jobs/science-and-research/research/deep-research-coordinator.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/research/meta-research/skills/meta-research) | [MIT](../LICENSES/MIT.md) |
 | [Deep RL Guide](../jobs/science-and-research/teaching-and-tutoring/deep-rl-guide.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/spinning-up-deep-rl/skills/spinning-up-deep-rl) | [MIT](../LICENSES/MIT.md) |
@@ -36,10 +37,12 @@
 | [LinkedIn Post Analyzer](../jobs/marketing/data-analysis/linkedin-post-analyzer.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/marketing/linkedin/skills/linkedin-analytics) | [MIT](../LICENSES/MIT.md) |
 | [LinkedIn Presence Builder](../jobs/marketing/social-media/linkedin-presence-builder.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/marketing/linkedin/skills/linkedin-skills) | [MIT](../LICENSES/MIT.md) |
 | [LinkedIn Strategy Planner](../jobs/marketing/social-media/linkedin-strategy-planner.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/marketing/linkedin/skills/linkedin-strategy) | [MIT](../LICENSES/MIT.md) |
+| [Log Distiller](../jobs/it-and-development/cloud-and-devops/log-distiller.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/log-distill/skills/log-distill) | [MIT](../LICENSES/MIT.md) |
 | [Managed Agent Lifecycle Orchestrator](../jobs/it-and-development/generative-ai-and-llm/managed-agent-lifecycle-orchestrator.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/agent-launcher/skills/agent-launcher-orchestrator) | [MIT](../LICENSES/MIT.md) |
 | [Medical Device Software Classifier](../jobs/product-development/security-and-compliance/medical-device-software-classifier.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/medical-device-software/skills/medical-device-software) | [MIT](../LICENSES/MIT.md) |
 | [Meeting Cost Gate](../jobs/management/productivity/meeting-cost-gate.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/productivity/meetings/skills/meetings) | [MIT](../LICENSES/MIT.md) |
 | [Memory Keeper](../jobs/management/knowledge-management/memory-keeper.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/self-improving-agent/skills/remember) | [MIT](../LICENSES/MIT.md) |
+| [Metric Contract Auditor](../jobs/it-and-development/data-analysis/metric-contract-auditor.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/metric-contracts/skills/metric-contracts) | [MIT](../LICENSES/MIT.md) |
 | [Minimalist Coder](../jobs/it-and-development/coding/minimalist-coder.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/minimalist) | [MIT](../LICENSES/MIT.md) |
 | [Mobile Release Checker](../jobs/it-and-development/cloud-and-devops/mobile-release-checker.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/mobile-release/skills/mobile-release) | [MIT](../LICENSES/MIT.md) |
 | [NIS2 Compliance Guide](../jobs/legal/security-and-compliance/nis2-compliance-guide.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/nis2-readiness/skills/nis2-readiness) | [MIT](../LICENSES/MIT.md) |
@@ -53,6 +56,7 @@
 | [Stage Launch Orchestrator](../jobs/it-and-development/generative-ai-and-llm/stage-launch-orchestrator.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/agent-launcher/skills/stage-launch) | [MIT](../LICENSES/MIT.md) |
 | [Support Ops Analyst](../jobs/customer-support/data-analysis/support-ops-analyst.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/business-growth/skills/support-ops) | [MIT](../LICENSES/MIT.md) |
 | [Swedish Learning Mentor](../jobs/education/teaching-and-tutoring/swedish-learning-mentor.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/productivity/swedish-mentor) | [MIT](../LICENSES/MIT.md) |
+| [Test Impact Selector](../jobs/it-and-development/coding/test-impact-selector.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/test-impact) | [MIT](../LICENSES/MIT.md) |
 | [Text Analysis Transformer](../jobs/writers/data-analysis/text-analysis-transformer.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/skill-tester/assets/sample-skill) | [MIT](../LICENSES/MIT.md) |
 | [Video Animatic Builder](../jobs/creatives/generative-video/video-animatic-builder.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/video/skills/video-animatic) | [MIT](../LICENSES/MIT.md) |
 | [Video Beat Timer](../jobs/creatives/video-editing/video-beat-timer.md) | [original](https://github.com/alirezarezvani/claude-skills/tree/main/video/skills/video-beat-board) | [MIT](../LICENSES/MIT.md) |

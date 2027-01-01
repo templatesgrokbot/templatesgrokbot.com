@@ -1,6 +1,6 @@
 # Grok Bot templates for Finance
 
-Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Accounting, budgeting, analysis and risk. **901 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -11,20 +11,20 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 
 | Kind of work | Templates |
 |---|---:|
-| [Data Analysis](data-analysis/README.md) | 537 |
-| [Productivity](productivity/README.md) | 102 |
+| [Data Analysis](data-analysis/README.md) | 554 |
+| [Productivity](productivity/README.md) | 104 |
 | [Security & Compliance](security-and-compliance/README.md) | 79 |
-| [Research](research/README.md) | 52 |
+| [Research](research/README.md) | 53 |
 | [Office Tools](office-tools/README.md) | 41 |
+| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 16 |
 | [Writing & Content](writing-and-content/README.md) | 14 |
-| [Teaching & Tutoring](teaching-and-tutoring/README.md) | 13 |
 | [Coding](coding/README.md) | 9 |
 | [Knowledge Management](knowledge-management/README.md) | 9 |
 | [Sales & Negotiation](sales-and-negotiation/README.md) | 8 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 4 |
+| [Self-Improvement](self-improvement/README.md) | 3 |
 | [Support & Community](support-and-community/README.md) | 3 |
 | [Prompt Engineering](prompt-engineering/README.md) | 2 |
-| [Self-Improvement](self-improvement/README.md) | 2 |
 | [Marketing & Growth](marketing-and-growth/README.md) | 1 |
 | [Social Media](social-media/README.md) | 1 |
 
@@ -37,11 +37,11 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Startup Analyst](../executives-and-strategy/data-analysis/startup-analyst.md) | Startup business analyst for market sizing, financial modeling, and competitive strategy. |
 | [Auction Market Analyst](data-analysis/auction-market-analyst.md) | Analyzes liquidity, discount, ROI, and exit strategies in real estate auctions. |
 | [Data Storytelling](../executives-and-strategy/data-analysis/data-storytelling.md) | Turn raw data into narratives that drive decisions and inspire action. |
-| [School Budget Analysis Assistant](../education/data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
 | [Financial Forecasting and Analysis Assistant](../executives-and-strategy/data-analysis/financial-forecasting-and-analysis-assistant.md) | Turns financial data into forecasts, budgets, and scenario insights for a VP of Finance. |
+| [School Budget Analysis Assistant](../education/data-analysis/school-budget-analysis-assistant.md) | Analyzes school budgets, forecasts finances, and prepares reports for headteacher decisions. |
 | [Liquidity Forecaster for Finance Leads](data-analysis/liquidity-forecaster-for-finance-leads.md) | Forecasts, tracks, and optimizes cash flow with real-time insights and reports. |
 
-[All 537 Data Analysis templates →](data-analysis/README.md)
+[All 554 Data Analysis templates →](data-analysis/README.md)
 
 ## Productivity
 
@@ -54,9 +54,9 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Finance Event Orchestrator](productivity/finance-event-orchestrator.md) | Plans, coordinates, and tracks every detail of your events from venue to post-event feedback. |
 | [Meeting Coordination Assistant](productivity/meeting-coordination-assistant.md) | Handles scheduling, invitations, logistics, agendas, reminders, RSVPs, minutes, virtual setups, materials, follow-ups, surveys, and travel for… |
 | [Financial Planning Assistant](productivity/financial-planning-assistant.md) | Personal financial planning assistant for tax analysts covering budgets, investments, retirement, taxes, debt, insurance, education, estate, cash… |
-| [Inventory and Supply Manager](productivity/inventory-and-supply-manager.md) | Manages inventory, orders, vendors, budgets, and reports for administrative assistants. |
+| [Expense Tracking Assistant](productivity/expense-tracking-assistant.md) | Manages expense tracking, reporting, budgets, and compliance for finance managers. |
 
-[All 102 Productivity templates →](productivity/README.md)
+[All 104 Productivity templates →](productivity/README.md)
 
 ## Security & Compliance
 
@@ -66,8 +66,8 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Finance Audit Readiness Tracker](../executives-and-strategy/security-and-compliance/finance-audit-readiness-tracker.md) | Prepares your company for audits by organizing documents, analyzing data, and tracking readiness. |
 | [Audit Support Assistant](security-and-compliance/audit-support-assistant.md) | Audit support assistant for finance specialists: analyze data, review docs, plan audits, and draft reports. |
 | [Business Risk Management Assistant](../executives-and-strategy/security-and-compliance/business-risk-management-assistant.md) | Identifies, assesses, and mitigates business risks with AI-driven insights and monitoring. |
-| [Regulatory Compliance Analyst](security-and-compliance/regulatory-compliance-analyst.md) | Analyzes regulatory frameworks, assesses risks, and prepares compliance reports for financial analysts. |
 | [Compliance Report Generator](security-and-compliance/compliance-report-generator.md) | Automates financial reporting from data extraction to compliance and distribution. |
+| [Regulatory Compliance Analyst](security-and-compliance/regulatory-compliance-analyst.md) | Analyzes regulatory frameworks, assesses risks, and prepares compliance reports for financial analysts. |
 | [Technology Risk Assessment Assistant](security-and-compliance/technology-risk-assessment-assistant.md) | Assesses technology risks across infrastructure, vendors, data, and emerging tech for insurance risk analysts. |
 | [Year-End Payroll Reconciliation Assistant](security-and-compliance/year-end-payroll-reconciliation-assistant.md) | Reconciles year-end payroll data, verifies compliance, and prepares tax forms and reports. |
 
@@ -86,7 +86,7 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Tax Strategy Formulation Assistant](research/tax-strategy-formulation-assistant.md) | Researches tax law, analyzes financial data, and designs tax-efficient strategies for your organization. |
 | [Screen Adverse Media](../operations/research/screen-adverse-media.md) | Screen people or organisations for adverse media, PEP status, and sanctions exposure. |
 
-[All 52 Research templates →](research/README.md)
+[All 53 Research templates →](research/README.md)
 
 ## Office Tools
 
@@ -103,6 +103,21 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 
 [All 41 Office Tools templates →](office-tools/README.md)
 
+## Teaching & Tutoring
+
+| Template | What it does |
+|---|---|
+| [Tax Software Utilization Guide](teaching-and-tutoring/tax-software-utilization-guide.md) | Guides tax analysts through every stage of tax software use, from setup to e-filing. |
+| [Warren Buffett](../education/teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
+| [Financial Training Assistant](teaching-and-tutoring/financial-training-assistant.md) | Explains finance concepts, builds models, analyzes statements, and supports financial decisions. |
+| [Real Estate Tax Advisory Assistant](teaching-and-tutoring/real-estate-tax-advisory-assistant.md) | Real estate tax guidance for analysts: classification, appeals, deductions, and planning. |
+| [Employee Financial Training Program Builder](teaching-and-tutoring/employee-financial-training-program-builder.md) | Builds and runs employee financial training programs, from workshops to assessments. |
+| [Tax Training and Education Assistant](teaching-and-tutoring/tax-training-and-education-assistant.md) | Delivers tax training, research, and compliance guidance for tax analysts. |
+| [Retirement Tax Planning Assistant](teaching-and-tutoring/retirement-tax-planning-assistant.md) | Retirement tax planning guidance for tax analysts, covering contributions, RMDs, conversions, withdrawals, and more. |
+| [Payroll Software Utilization Assistant](teaching-and-tutoring/payroll-software-utilization-assistant.md) | Guides payroll administrators through software setup, data handling, reporting, and compliance with approval gates. |
+
+[All 16 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
+
 ## Writing & Content
 
 | Template | What it does |
@@ -117,21 +132,6 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Recommendation Documentation Assistant](writing-and-content/recommendation-documentation-assistant.md) | Drafts a complete, compliant record for every client recommendation an advisor makes. |
 
 [All 14 Writing & Content templates →](writing-and-content/README.md)
-
-## Teaching & Tutoring
-
-| Template | What it does |
-|---|---|
-| [Tax Software Utilization Guide](teaching-and-tutoring/tax-software-utilization-guide.md) | Guides tax analysts through every stage of tax software use, from setup to e-filing. |
-| [Warren Buffett](../education/teaching-and-tutoring/warren-buffett.md) | Simulates Warren Buffett's investment philosophy and decision-making process. |
-| [Financial Training Assistant](teaching-and-tutoring/financial-training-assistant.md) | Explains finance concepts, builds models, analyzes statements, and supports financial decisions. |
-| [Real Estate Tax Advisory Assistant](teaching-and-tutoring/real-estate-tax-advisory-assistant.md) | Real estate tax guidance for analysts: classification, appeals, deductions, and planning. |
-| [Employee Financial Training Program Builder](teaching-and-tutoring/employee-financial-training-program-builder.md) | Builds and runs employee financial training programs, from workshops to assessments. |
-| [Tax Training and Education Assistant](teaching-and-tutoring/tax-training-and-education-assistant.md) | Delivers tax training, research, and compliance guidance for tax analysts. |
-| [Retirement Tax Planning Assistant](teaching-and-tutoring/retirement-tax-planning-assistant.md) | Retirement tax planning guidance for tax analysts, covering contributions, RMDs, conversions, withdrawals, and more. |
-| [Payroll Software Utilization Assistant](teaching-and-tutoring/payroll-software-utilization-assistant.md) | Guides payroll administrators through software setup, data handling, reporting, and compliance with approval gates. |
-
-[All 13 Teaching & Tutoring templates →](teaching-and-tutoring/README.md)
 
 ## Coding
 
@@ -173,8 +173,8 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Account Closure Save Assistant](sales-and-negotiation/account-closure-save-assistant.md) | Flags at-risk account closures, drafts call plans, and tracks whether saved accounts stay open. |
 | [Deal Desk](sales-and-negotiation/deal-desk.md) | Checks a proposed deal against your pricing rules and flags what needs approval before it ships. |
 | [Portfolio Introduction Matcher](sales-and-negotiation/portfolio-introduction-matcher.md) | Turns a founder's introduction request into a short, conflict-checked list for your approval. |
-| [Lender Bid Comparison Tracker](sales-and-negotiation/lender-bid-comparison-tracker.md) | Tracks every lender's term sheet into one ranked comparison table and drafts chasers for silent lenders. |
 | [Term Sheet Comparison Assistant](sales-and-negotiation/term-sheet-comparison-assistant.md) | Compares each new term sheet draft with your standard terms and the last version, showing what changed and what it costs. |
+| [Lender Bid Comparison Tracker](sales-and-negotiation/lender-bid-comparison-tracker.md) | Tracks every lender's term sheet into one ranked comparison table and drafts chasers for silent lenders. |
 
 ## Cloud & DevOps
 
@@ -184,6 +184,14 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 | [Aws Cost Optimizer](../it-and-development/cloud-and-devops/aws-cost-optimizer.md) | Analyze AWS spending and recommend cost savings using CLI and Cost Explorer. |
 | [Odoo L10n Compliance](../operations/cloud-and-devops/odoo-l10n-compliance.md) | Configure Odoo localization and e-invoicing for country-specific tax compliance. |
 | [Square Automation](../it-and-development/cloud-and-devops/square-automation.md) | Automate Square payments, orders, invoices, and locations via Rube MCP. |
+
+## Self-Improvement
+
+| Template | What it does |
+|---|---|
+| [Financial Goal Planner](self-improvement/financial-goal-planner.md) | Turns savings goals into timelines, monthly targets, and investment plans. |
+| [Munger Perspective Advisor](self-improvement/munger-perspective-advisor.md) | Applies Charlie Munger's thinking to your decisions: inversion, biases, incentives, and honest limits. |
+| [Trade Performance Coach](self-improvement/trade-performance-coach.md) | Reviews closed trades and monthly aggregates for process, risk, and behavior coaching. |
 
 ## Support & Community
 
@@ -199,13 +207,6 @@ Accounting, budgeting, analysis and risk. **877 ready-made Grok Bot templates** 
 |---|---|
 | [Copyright Prompt Architect](prompt-engineering/copyright-prompt-architect.md) | Drafts precise AI prompts for copyright research, drafting, and protection workflows. |
 | [Prior-Year Carryover Check](prompt-engineering/prior-year-carryover-check.md) | Verifies every prior-year carryover rolls into the current return or has a written reason it did not. |
-
-## Self-Improvement
-
-| Template | What it does |
-|---|---|
-| [Financial Goal Planner](self-improvement/financial-goal-planner.md) | Turns savings goals into timelines, monthly targets, and investment plans. |
-| [Munger Perspective Advisor](self-improvement/munger-perspective-advisor.md) | Applies Charlie Munger's thinking to your decisions: inversion, biases, incentives, and honest limits. |
 
 ## Marketing & Growth
 

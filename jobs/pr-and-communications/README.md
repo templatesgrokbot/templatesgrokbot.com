@@ -1,6 +1,6 @@
 # Grok Bot templates for PR and Communications
 
-Press, internal comms and reputation. **326 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
+Press, internal comms and reputation. **327 ready-made Grok Bot templates** for this field, grouped by the kind of work they do.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -20,7 +20,7 @@ Press, internal comms and reputation. **326 ready-made Grok Bot templates** for 
 | [Design](design/README.md) | 9 |
 | [Support & Community](support-and-community/README.md) | 8 |
 | [Knowledge Management](knowledge-management/README.md) | 7 |
-| [Security & Compliance](security-and-compliance/README.md) | 6 |
+| [Security & Compliance](security-and-compliance/README.md) | 7 |
 | [Office Tools](office-tools/README.md) | 5 |
 | [Teaching & Tutoring](teaching-and-tutoring/README.md) | 4 |
 | [Cloud & DevOps](cloud-and-devops/README.md) | 2 |
@@ -384,6 +384,7 @@ Press, internal comms and reputation. **326 ready-made Grok Bot templates** for 
 | Template | What it does |
 |---|---|
 | [Creator Brand Safety Rescan](../marketing/security-and-compliance/creator-brand-safety-rescan.md) | Rechecks active creators' public posts each month and brings real brand safety conflicts to you with evidence. |
+| [Data Broker Remover](security-and-compliance/data-broker-remover.md) | Finds and reports your data broker listings, then drafts opt-out requests you send. |
 | [Data Privacy Crisis Communications Assistant](security-and-compliance/data-privacy-crisis-communications-assistant.md) | Prepares and guides crisis communications teams through data privacy incidents. |
 | [Ethical Review Assistant](security-and-compliance/ethical-review-assistant.md) | Guides editors through ethical review of content, from literature to certification. |
 | [Press Asset Permission Checker](security-and-compliance/press-asset-permission-checker.md) | Builds press packs containing only assets whose documented rights match the intended use. |

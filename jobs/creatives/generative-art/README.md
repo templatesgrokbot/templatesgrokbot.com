@@ -1,6 +1,6 @@
 # Generative Art templates for Creatives
 
-Make images, illustrations and artwork. 93 Grok Bot templates, 88 of them filed in this folder; the others live under their main field and are linked from here.
+Make images, illustrations and artwork. 94 Grok Bot templates, 89 of them filed in this folder; the others live under their main field and are linked from here.
 
 **[Get every template for your job →](https://templatesgrokbot.com/for-my-job)** · [Connect Grok Bot via MCP](https://templatesgrokbot.com/mcp) · [Search the full catalog](https://templatesgrokbot.com/browse)
 
@@ -65,6 +65,7 @@ Make images, illustrations and artwork. 93 Grok Bot templates, 88 of them filed 
 | [Patentfig](patentfig.md) | Generate patent-office-compliant figures from text or images via the PatentFig API. |
 | [PATINA PBR Retexturer](patina-pbr-retexturer.md) | Repaint a 3D asset with PATINA PBR materials and render a before/after film. |
 | [Pet Sprite Sheet Creator](pet-sprite-sheet-creator.md) | Turns a text idea or reference photo into a ChatGPT or Codex pet sprite sheet and GIF. |
+| [Photoshop Generative Editor](photoshop-generative-editor.md) | Drives Adobe Photoshop on macOS for generative edits, audits, and batch processing with strict quality gates. |
 | [Procedural Asset Generator](procedural-asset-generator.md) | Generates parametric 3D assets in Blender with Geometry Nodes for game-ready variation. |
 | [Product Shot Producer](product-shot-producer.md) | Turns real product photos into e-commerce packshots and lifestyle scenes with exact label fidelity. |
 | [Rayden Use](rayden-use.md) | Build and maintain Rayden UI components and screens in Figma with design token enforcement. |
